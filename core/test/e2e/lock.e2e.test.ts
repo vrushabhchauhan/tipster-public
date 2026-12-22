@@ -8,12 +8,16 @@ import { spawn } from "node:child_process";
 import { setTimeout as delay } from "node:timers/promises";
 import { existsSync, readFileSync, writeFileSync, unlinkSync } from "node:fs";
 import path from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { describe, expect, it } from "vitest";
 import { JsonRpcClient } from "../support/json-rpc.js";
 import { BUNDLE, type Bundle, bundleEnv, getTrip, guardedNodeArgs, startBundle, tempRoot, tripFiles } from "./support.js";
 
 const ROUNDS = 20;
 const SAVES_PER_PROCESS = 6;
+
+/** Makes the rename onto one trip file never settle, so the process keeps the lock (TIP-512). */
+const HOLD_RENAME = pathToFileURL(fileURLToPath(new URL("../support/hold-trip-rename.mjs", import.meta.url))).href;
 
 const freshDataDir = () => path.join(tempRoot(), "data");
 
@@ -53,14 +57,16 @@ async function deadPid(): Promise<number> {
 }
 
 /**
- * Starts a real server on `dataDir`, sends it many saves and kills it with SIGKILL while its lock file
- * exists. Returns the lock text if the lock of the dead process is still there and is valid, else `null`
- * (the process died between two saves, or between the create and the write of the lock file).
+ * Starts a real server on `dataDir` that stops at the rename onto the trip file, which it does while it
+ * holds the lock. Sends it one save, waits until the save is at that rename (the preload writes a marker
+ * file) and the lock file names that process, and kills it with SIGKILL. Returns the lock text, or `null`
+ * when the two were not true together in time.
  */
 async function killWhileHoldingLock(dataDir: string, tripId: string): Promise<{ text: string; pid: number } | null> {
   const lock = lockPath(dataDir, tripId);
-  const child = spawn(process.execPath, guardedNodeArgs(BUNDLE), {
-    env: bundleEnv(dataDir, path.join(tempRoot(), "net-audit.json")),
+  const marker = path.join(tempRoot(), "rename-held");
+  const child = spawn(process.execPath, ["--import", HOLD_RENAME, ...guardedNodeArgs(BUNDLE)], {
+    env: { ...bundleEnv(dataDir, path.join(tempRoot(), "net-audit.json")), HOLD_RENAME_OF: `${tripId}.json`, HOLD_RENAME_MARKER: marker },
     stdio: "pipe",
   });
   child.stdin.on("error", () => undefined);
@@ -72,35 +78,29 @@ async function killWhileHoldingLock(dataDir: string, tripId: string): Promise<{ 
   try {
     const client = new JsonRpcClient(child.stdin, child.stdout);
     expect((await client.initialize()).error).toBeUndefined();
-    for (let index = 0; index < 30; index += 1) {
-      client
-        .request("tools/call", { name: "item_upsert", arguments: { trip_id: tripId, item: { type: "activity", title: `K${String(index)}` } } }, 30_000)
-        .catch(() => undefined);
+    client
+      .request("tools/call", { name: "item_upsert", arguments: { trip_id: tripId, item: { type: "activity", title: "Never saved" } } }, 30_000)
+      .catch(() => undefined);
+    const deadline = Date.now() + 20_000;
+    while (Date.now() < deadline) {
+      try {
+        // The marker is read first, so the lock is read while the save is at the rename.
+        readFileSync(marker);
+        const text = readFileSync(lock, "utf8");
+        const { pid } = JSON.parse(text) as { pid: number };
+        if (pid === child.pid) {
+          return { text, pid };
+        }
+      } catch {
+        // The save is not at the rename yet, or no complete lock file is there.
+      }
+      await delay(5);
     }
-    for (let wait = 0; wait < 5_000 && !existsSync(lock); wait += 1) {
-      await delay(1);
-    }
-    child.kill("SIGKILL");
-    await closed;
+    return null;
   } finally {
     child.kill("SIGKILL");
+    await closed;
   }
-  if (!existsSync(lock)) {
-    return null;
-  }
-  const text = readFileSync(lock, "utf8");
-  const parsed = (() => {
-    try {
-      return JSON.parse(text) as { pid?: unknown; started?: unknown };
-    } catch {
-      return null;
-    }
-  })();
-  if (parsed === null || typeof parsed.pid !== "number" || parsed.pid !== child.pid || typeof parsed.started !== "number") {
-    unlinkSync(lock);
-    return null;
-  }
-  return { text, pid: parsed.pid };
 }
 
 describe("E2E: the cross-process trip lock (TIP-320)", { timeout: 60_000 }, () => {
@@ -211,11 +211,7 @@ describe("E2E: the cross-process trip lock (TIP-320)", { timeout: 60_000 }, () =
     const tripId = (await bundle.ok("trip_upsert", { name: "Killed holder", destination: "Goa" })).subject_id as string;
     const file = path.join(dataDir, "trips", `${tripId}.json`);
 
-    // The kill must land while the lock file exists. A try can miss (between two saves), so try again.
-    let left: { text: string; pid: number } | null = null;
-    for (let attempt = 0; attempt < 10 && left === null; attempt += 1) {
-      left = await killWhileHoldingLock(dataDir, tripId);
-    }
+    const left = await killWhileHoldingLock(dataDir, tripId);
     expect(left).not.toBeNull();
     const started = (JSON.parse(left?.text ?? "{}") as { started: number }).started;
 

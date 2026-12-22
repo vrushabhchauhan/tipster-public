@@ -253,8 +253,13 @@ describe("item 2: two writers find the same stale lock at the same moment (round
 
   it("clears the lock once: one lock survives, both saves land, and no raw error reaches the caller", async () => {
     await seed();
+    // One fixed time for both writers, so a waiter never gives up because the holder's file work is slow (the
+    // test timeout is the limit). It is the real time, not START: a writer can read the other one's new break
+    // file while it is still empty, and the store then takes its age from the real file time. Against START
+    // that file is years in the future, so it counts as stale and the other writer moves it away (TIP-512).
+    const now = Date.now();
     // A lock of a live process that is 70 s old: stale because it is older than 60 s.
-    const text = JSON.stringify({ token: TOKEN, pid: 99_999, started: START - 70_000 });
+    const text = JSON.stringify({ token: TOKEN, pid: 99_999, started: now - 70_000 });
     await nodeFs.writeFile(lockFile, text);
     // Both writers must read the stale lock at the same moment. This barrier has a long limit, and the test checks that it met.
     let met = 0;
@@ -297,16 +302,8 @@ describe("item 2: two writers find the same stale lock at the same moment (round
         }) as LockFs["unlink"],
       };
     };
-    // One fake clock for both writers. A wait is a short real pause that moves the fake clock by 10 ms, so
-    // a waiter keeps waiting for its 2 s of fake time however slow the PC is.
-    const clock = { now: START };
-    const real = {
-      sleep: async (ms: number) => {
-        await new Promise((resolve) => setTimeout(resolve, 2));
-        clock.now += Math.min(ms, 10);
-      },
-    };
-    const lock = { nowMs: () => clock.now, isProcessAlive: () => true };
+    const real = { sleep: () => defaultSleep(2) };
+    const lock = { nowMs: () => now, isProcessAlive: () => true };
     const first = makeStore(dir, { ...real, lock: { ...lock, fs: gated() } });
     const second = makeStore(dir, { ...real, lock: { ...lock, fs: gated() } });
     const results = await Promise.all([first.update(TRIP_ID, rename("First")), second.update(TRIP_ID, rename("Second"))]);
