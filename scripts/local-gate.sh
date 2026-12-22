@@ -12,7 +12,7 @@
 #   which the test setup already treats as offline (fixture mode).
 # - Secret scan: gitleaks is not installed here, so a pattern scan checks the
 #   tracked files for real-looking Firecrawl, SerpApi and Google keys.
-# - markdownlint-cli2 is a pinned dev dependency (0.18.1, the version CI uses).
+# - markdownlint-cli2 is a pinned dev dependency (0.24.2, the version CI uses).
 set -uo pipefail
 
 root="$(cd "${1:-.}" && pwd)"

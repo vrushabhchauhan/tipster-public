@@ -88,6 +88,12 @@ export default defineConfig(
     },
   },
   {
+    // TIP-514: tests cast objects that are not real instances to class types on purpose
+    // (for example `{} as BudgetGuard`), so this rule is off here. It stays on everywhere else.
+    files: ["test/**/*.ts"],
+    rules: { "@typescript-eslint/no-unsafe-class-instance-assignment": "off" },
+  },
+  {
     files: ["src/**/*.ts"],
     rules: {
       "no-restricted-globals": ["error", ...SRC_GLOBALS],

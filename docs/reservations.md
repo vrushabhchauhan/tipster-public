@@ -2,7 +2,7 @@
 
 This page explains how Tipster helps with a table at a restaurant or cafe: the online path (District, with two yeses), the hand-off to Swiggy, and call to book. It says what Tipster never does.
 
-Table help is in development (milestone M4 in [ROADMAP.md](../ROADMAP.md)). It is not in v0.1.0. No live booking has run yet. Every figure on this page comes from the code, from test data and from read-only checks of District. Facts that nobody could check are marked **(unverified)**.
+Table help is milestone M4 in [ROADMAP.md](../ROADMAP.md). The code is on the `main` branch and is not in a public release. Some exit checks of the milestone are still open. No live booking has run yet. Every figure on this page comes from the code, from test data and from read-only checks of District. Facts that nobody could check are marked **(unverified)**.
 
 ## The online path (District)
 
@@ -18,7 +18,7 @@ For a table request with a place, a date, a time and a party size, the `reservat
 
 One table request uses at most 6 District read calls, 1 cart call for each summary that the user said yes to, and at most 3 `act` calls. At the cap, Tipster stops and offers the Swiggy hand-off or the call to book.
 
-When District has no free table or has no such restaurant, and Swiggy Dineout is connected, Tipster finds the place with the two Swiggy read tools and tells the user to book in the Swiggy app. Tipster never calls a Swiggy booking tool and never says that a Swiggy table is booked.
+When District is not connected, has no free table or does not have the restaurant, and Swiggy Dineout is connected, Tipster finds the place with the two Swiggy read tools and tells the user to book in the Swiggy app. Tipster never calls a Swiggy booking tool and never says that a Swiggy table is booked.
 
 ## What the booking hook asks
 

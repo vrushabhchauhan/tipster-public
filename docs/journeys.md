@@ -2,7 +2,7 @@
 
 These journeys describe what Tipster must do for a user. Tests, ADRs and notes cite them by ID (J1 to J8).
 
-Version 0.1.0 covers J2, J3 and J4: the offline trip ledger. The other journeys are planned. See [ROADMAP.md](../ROADMAP.md).
+The code for all eight journeys is on `main`, and offline tests cover each one, with two gaps. J6 is tested for Goa only. For an online booking in J7, the tests check only the skill text and the booking hook. The table gives the goal, so a detail can differ from what the code does today. J8 holds only in part: with no provider keys, Tipster gives no phone number and no call script. J5 has run live with a maintainer's keys. No complete live run of J1, J6, J7 or J8 is on record. [ROADMAP.md](../ROADMAP.md) says what is still open.
 
 The names and amounts are examples. J4 shows the exact balances and settle-up that the J2 updates give.
 

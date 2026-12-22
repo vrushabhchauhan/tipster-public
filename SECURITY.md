@@ -1,6 +1,6 @@
 # Security
 
-Tipster is pre-release software with no public release yet. The `main` branch has the offline trip ledger, and also price, trend and reservation lookups that are not released. Only the `main` branch gets security fixes.
+Tipster is pre-release software with no public release yet. The `main` branch has the offline trip ledger, and also prices, trends, table help with District booking, and a trip planner. None of them is in a public release. Only the `main` branch gets security fixes.
 
 ## Report a vulnerability
 
@@ -30,7 +30,7 @@ The project has no fixed response time at this stage.
 
 ## Rules that Tipster follows
 
-These rules apply to all Tipster code. A ticket that breaks a rule does not merge. In v0.1.0 these rules are build requirements. Canary tests enforce SEC-2: they check that no key value appears in tool output (TIP-003 for `health`, TIP-108 for the ledger tools) and that no trip content appears in error messages (TIP-111). A PreToolUse hook asks you before each District and Swiggy booking, cart, payment and confirm tool. A different hook asks you before each trip delete and each export (M1-CEO-8). The full text is in [docs/decisions.md](docs/decisions.md).
+These rules apply to all Tipster code. A ticket that breaks a rule does not merge. The rules cover every part that is on `main`, also a part that is not released. Canary tests enforce SEC-2: they check that no key value appears in tool output (TIP-003 for `health`, TIP-108 for the ledger tools) and that no trip content appears in error messages (TIP-111). A PreToolUse hook is built to ask you before each District and Swiggy booking, cart, payment and confirm tool ([SEC-1](#sec-1-booking-gate) lists its limits). A different hook asks you before each trip delete and each export (M1-CEO-8). The full text is in [docs/decisions.md](docs/decisions.md).
 
 ### SEC-1: Booking gate
 
@@ -108,7 +108,7 @@ Enter keys only in the plugin settings. A key that you type in the chat goes int
 Tipster keeps trip data (trip and member names, items, amounts, who paid and statuses) in local files on your computer. Tipster's own code never sends trip data to any network service. Two limits apply:
 
 - Your chat with Claude passes through your own Claude session. This includes what you type about the trip and the tool results that Tipster gives back, for example the checklist and the balances.
-- A price or place lookup is designed to send only the search (for example a city and dates) to the provider whose key you added.
+- A price, trend or place lookup is designed to send only the search to the provider: for example the city, the dates, the number of travellers and, for a stay, the age of each child. [Your data in a price search](docs/prices.md#your-data-in-a-price-search) has the full list for prices.
 
 If Tipster sends trip data to a network service, report it as a vulnerability.
 

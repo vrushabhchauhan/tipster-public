@@ -130,7 +130,7 @@ trvl is a separate program that searches Google Flights and Google Hotels with n
 
 - trvl uses the PolyForm Noncommercial license. Tipster does not include it. Install it only from its official project, <https://github.com/MikkoParkkola/trvl>.
 - Tipster runs trvl only when trvl is installed and both **Enable trvl fallback** and **Live prices** are on.
-- trvl sends the route, the dates and the number of travellers to Google and the other sites that it searches.
+- trvl sends the route or the city, the dates, the number of travellers, the stay type and the currency to Google and the other sites that it searches. Tipster gives it no ages of children.
 - Tipster always starts trvl with its telemetry off and with browser cookie reads off. Tipster gives trvl none of your API keys.
 - trvl keeps its own data in the `.trvl` and `.revaluator` folders in your home folder.
 - On Windows, the file must be `trvl.exe` in an absolute `PATH` folder.
@@ -218,7 +218,7 @@ Quota notes for Firecrawl:
 Quota notes for SerpApi:
 
 - The SerpApi pricing page lists a free plan with 250 searches a month and 50 searches an hour.
-- The SerpApi Google Flights API and Google Hotels API pages both show the free plan (250 searches a month). The first live search confirms that the free plan answers both **(unverified until then)**.
+- The SerpApi Google Flights API and Google Hotels API pages both show the free plan (250 searches a month). In live searches on 2026-12-05, the free plan answered both.
 - Whether the free plan needs a card is **(unverified)**.
 - One flight search is 1 SerpApi search for a one-way flight, and 2 for a round trip. One stay search is 1 SerpApi search.
 - Tipster's fixed limit of 250 a month matches the free plan. Tipster warns at 200.
@@ -268,7 +268,7 @@ Claude Code stores the keys outside `settings.json`. On Windows they are in a pl
 
 ### Check the setup
 
-Ask Claude "Is Tipster working?". The `tipster` skill calls the `health` tool and shows the result. Every check is `true` or `false`, and `version` is text. The result never holds a key.
+Ask Claude "Is Tipster working?". The `tipster` skill calls the `health` tool and shows the result. Every check is `true` or `false`, `version` is text, and `settings.google_daily_cap` is a number. The result never holds a key.
 
 | Field | Meaning |
 |---|---|
@@ -276,6 +276,7 @@ Ask Claude "Is Tipster working?". The `tipster` skill calls the `health` tool an
 | `live_prices` | The Live prices setting is on. |
 | `live_calls` | Live provider calls are allowed now. |
 | `settings_fallback` | At least one setting had a value that is not valid, so Tipster uses its safe value. |
+| `settings.google_daily_cap` | The Google daily request cap that Tipster uses. |
 
 If `live_prices` and `live_calls` do not show what you expect, start a new session and check again. A key that the provider refuses shows only during a search: Tipster then says that the price site did not accept the key.
 
@@ -288,19 +289,19 @@ The tool output in this section is real output from the Tipster server. See [How
 With the shipped defaults and no keys:
 
 ```text
-{"ok":true,"data":{"version":"0.1.0","keys_present":{"firecrawl":false,"google_places":false,"serpapi":false},"data_dir_set":true,"fixture_mode":false,"live_prices":false,"live_calls":false,"settings_fallback":false}}
+{"ok":true,"data":{"version":"0.1.0","keys_present":{"firecrawl":false,"google_places":false,"serpapi":false},"data_dir_set":true,"fixture_mode":false,"live_prices":false,"live_calls":false,"settings_fallback":false,"settings":{"google_daily_cap":30}}}
 ```
 
 With a SerpApi key and Live prices on:
 
 ```text
-{"ok":true,"data":{"version":"0.1.0","keys_present":{"firecrawl":false,"google_places":false,"serpapi":true},"data_dir_set":true,"fixture_mode":false,"live_prices":true,"live_calls":true,"settings_fallback":false}}
+{"ok":true,"data":{"version":"0.1.0","keys_present":{"firecrawl":false,"google_places":false,"serpapi":true},"data_dir_set":true,"fixture_mode":false,"live_prices":true,"live_calls":true,"settings_fallback":false,"settings":{"google_daily_cap":30}}}
 ```
 
 With the plan cap set to `12.5`, which is not a whole number:
 
 ```text
-{"ok":true,"data":{"version":"0.1.0","keys_present":{"firecrawl":false,"google_places":false,"serpapi":false},"data_dir_set":true,"fixture_mode":false,"live_prices":false,"live_calls":false,"settings_fallback":true}}
+{"ok":true,"data":{"version":"0.1.0","keys_present":{"firecrawl":false,"google_places":false,"serpapi":false},"data_dir_set":true,"fixture_mode":false,"live_prices":false,"live_calls":false,"settings_fallback":true,"settings":{"google_daily_cap":30}}}
 ```
 
 ### Live prices off
@@ -367,13 +368,19 @@ The stay search ran 45 minutes after the provider time, so its prices are aging.
 
 On 2026-12-05 a script started the built server, `plugin/dist/tipster-core.mjs`, and sent it MCP tool calls over stdio. A guard blocked every network socket.
 
-- **Health checks, Live prices off and the train link:** the script set the env values that Claude Code passes for the shipped defaults. For the second health check it set a placeholder SerpApi key and Live prices on, and called only `health`. For the third it set the plan cap to `12.5`. The text is the text output of each call.
+- **Health checks, Live prices off and the train link:** the script set the env values that Claude Code passes for the shipped defaults. For the second health check it set a placeholder SerpApi key and Live prices on, and called only `health`. For the third it set the plan cap to `12.5`. The text is the text output of each call. The health checks ran again on 2026-12-22, because `health` now also returns `settings`.
 - **Flights, stays and keeps:** the built server cannot replay saved provider responses. So these results come from the same server code in process, in fixture mode. The run used the synthetic J5 test data for SerpApi Google Flights and Google Hotels. The prices eval suite of the `prices` skill keeps these results in `plugin/evals/prices/mocks/` and `plugin/evals/prices/outputs/`. A test checks that the files equal the output of a new run. That test passed on 2026-12-05.
 - The flight search ran 5 minutes after the provider time, and the stay search 45 minutes after it.
 
 ## Your data in a price search
 
-A price search sends only the search to the provider: the places, the dates, the number of travellers, the stay type and the currency. It does not send member names, amounts, who paid or statuses.
+A price search sends the search to the provider. It does not send member names, amounts, who paid or statuses. These are the parts of a search:
+
+- **Flights:** the airports, the dates, the number of adults, children and infants, the cabin class (always economy) and the currency. It sends no ages. To get the return flights of a round trip, it also sends back the code that the provider gave for the outbound flight.
+- **Stays:** the city, the dates, the number of adults and children, **the age of each child**, the number of rooms, the stay type and the currency. Not every provider gets every part: Agoda gets no stay type, and SerpApi gets no number of rooms.
+- **Both:** fixed values such as the country, the language, the sort order and the number of results.
+
+Train and bus links are built on your computer, so a train or bus search sends nothing.
 
 Tipster keeps two kinds of files in its data folder for prices:
 
@@ -384,7 +391,7 @@ Tipster keeps two kinds of files in its data folder for prices:
 
 - The provider facts that are marked **(unverified)** can be wrong.
 - Stays, trains and buses cover Mumbai, Goa and Bengaluru only.
-- Goa stays on Booking.com search the whole state of Goa. Whether Booking.com takes this region search is (unverified) until the TIP-209 price recording.
+- Goa stays on Booking.com search the whole state of Goa. A recorded live search on 2026-12-05 returned hostels in Goa for this region.
 - Train and bus links have no timings and no fares.
 - Google Flights links open a search page, not the exact fare. Google Hotels links open without your dates and guests.
 - The plan cap starts again at 0 in each new session.

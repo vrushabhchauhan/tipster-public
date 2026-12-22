@@ -1,6 +1,6 @@
 # Contributing to Tipster
 
-Tipster is at version 0.1.0. It ships only the offline trip ledger. The plan for version 1 is in [ROADMAP.md](ROADMAP.md). The rules that the code follows are in [docs/decisions.md](docs/decisions.md), and the user journeys are in [docs/journeys.md](docs/journeys.md). Read them before you start work.
+Tipster is pre-release software. The `main` branch has the offline trip ledger, prices, trends, table help and a trip planner. [README.md](README.md#status-pre-release) says what has run live and what has not. The plan for version 1 is in [ROADMAP.md](ROADMAP.md). The rules that the code follows are in [docs/decisions.md](docs/decisions.md), and the user journeys are in [docs/journeys.md](docs/journeys.md). Read them before you start work.
 
 To report a security problem, do not open an issue. Follow [SECURITY.md](SECURITY.md).
 
@@ -19,7 +19,7 @@ Write the test before the code.
 3. Write the code.
 4. Run the test and see it pass.
 
-A change to `core/` without a test does not merge. The test tools (vitest, fast-check and undici `MockAgent`) come in TIP-003 and TIP-004. ADR-001 lists the exact versions: [docs/adr/ADR-001-language-runtime.md](docs/adr/ADR-001-language-runtime.md).
+A change to `core/` without a test does not merge. The test tools are vitest, fast-check and undici `MockAgent`. `core/package.json` pins the exact versions, and [ADR-001](docs/adr/ADR-001-language-runtime.md) explains the choice.
 
 ## Fixtures only
 
@@ -42,7 +42,7 @@ Before you commit a fixture, remove these items from it:
 ## No live network calls in tests or CI
 
 - Tests and CI must never call a live service.
-- A network guard blocks live calls in tests. It comes in TIP-004.
+- A network guard blocks live calls in tests.
 - Do not record or refresh a fixture with a paid key. Only the Founder approves a recording run, because it spends credits.
 
 ## No real keys in commits

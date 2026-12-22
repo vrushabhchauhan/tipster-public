@@ -19,7 +19,8 @@
 // - Every UUID, as "OPAQUE-REMOVED-" and 10 digits from a hash (the same UUID, the same token), the segment after
 //   "/app/t/" in a link, and the value of a property named feedbackRef (TIP-510).
 // - WhatsApp links (wa.me/<digits>, whatsapp.com/send?phone=<digits>), tel: links and
-//   a 10 to 15 digit phone-shaped run in a URL path, as "[PHONE]" (TIP-510).
+//   a 10 to 15 digit phone-shaped run in a URL path, as "[PHONE]" (TIP-510). These links
+//   and "/app/t/" links also match when their separators are escaped ("\/", "\u002f") (TIP-515).
 // - The text of every property whose name has the word reviewer, author, user or host
 //   (for example user_name, hostName). Numbers and true or false values stay.
 // It scrubs property names as well as values.
@@ -109,6 +110,49 @@ const TEL_LINK = /(?<![A-Za-z0-9])((?:tel|callto|sms|smsto):)(\+?\d[\d\s().-]{4,
 const URL_TEXT = /\b[a-z][a-z0-9+.-]{0,30}:\/\/[^\s"'<>]+/gi;
 const PATH_DIGITS = /(?<=\/)\d{11,15}(?!\w|[.-]\d)/g;
 
+// TIP-515. The rules of pass 2: the same links with escaped separators. See scrubEscapedLinks().
+/**
+ * The one pattern for a link separator, given as the characters it can be. It also matches the
+ * separator in JSON text inside a string, escaped any number of times: "\/", "\\/", "\u002f".
+ * Put a literal or a look-behind before it, so a long run of backslashes is read once.
+ */
+function separator(chars: string): string {
+  const codes = Array.from(chars, (char) => char.charCodeAt(0).toString(16).padStart(4, "0"));
+  return `(?:\\\\*[${chars}]|\\\\+u(?:${codes.join("|")}))`;
+}
+const SLASH = separator("/");
+const COLON = separator(":");
+const PLUS = separator("+");
+// The start of a link word. An escape just before the word ("\n", "\u002f") can end in a letter or a digit.
+const LINK_START = "(?:(?<![A-Za-z0-9])|(?<=\\\\(?:[bfnrt]|u[0-9a-f]{4})))";
+// Pass 1 can replace a part of a number, so a placeholder of pass 1 is also a part of a number.
+const PART = "\\[(?:PHONE|IP)\\]";
+const DIGIT = `(?:\\d|${PART})`;
+const GAP = "(?:[\\s().+-]|%[0-9a-f]{2})*";
+// The number of a WhatsApp link goes in full, also with separators or URL-encoded ones: "44 20 7946 0000",
+// "+44%2020...". A run of 10 or more digits with no "+" is a whole number. After a placeholder, one more digit is
+// a count and stays ("[PHONE] 2 adults"). Two or more can be the rest of the number, so they go.
+const LINK_NUMBER = `(?:\\d{10,}(?![().-]*\\d)|(?:${PLUS}?\\(?\\d|(?:${PLUS}\\(?|\\()${PART}|${PART}${GAP}(?:${PART}|\\d${GAP}${DIGIT}))(?:${GAP}${DIGIT})*)`;
+const ESCAPED_WHATSAPP_ME = new RegExp(`(${LINK_START}wa\\.me${SLASH})${LINK_NUMBER}`, "gi");
+// The whole send link is read once, then ESCAPED_PHONE_VALUE finds its number. One pattern for both is
+// slow on a long run of backslashes. White space ends the link, but not before more of a number.
+const ESCAPED_WHATSAPP_SEND = new RegExp(
+  `${LINK_START}whatsapp(?:\\.com${SLASH}|${COLON}${SLASH}{2})send${SLASH}?${separator("?")}(?:[^\\s"'<>#]|\\s+(?=[\\d().+[-]))*`,
+  "gi",
+);
+const ESCAPED_PHONE_VALUE = new RegExp(`((?<=${separator("?&")})phone${separator("=")})${LINK_NUMBER}`, "gi");
+const ESCAPED_TEAM_PATH = new RegExp(`((?<=${SLASH})app${SLASH}{1,3}t${SLASH}{1,3})[^/\\\\\\s"'<>?#]+`, "gi");
+const ESCAPED_PHONE_QUERY = new RegExp(`((?<=${separator("?&;")})phone${separator("=")})${PLUS}?\\d{10,15}(?!\\d)`, "gi");
+// At least 5 characters, or a placeholder after some digits. A space ends the number once it has 10 digits.
+const ESCAPED_TEL_LINK = new RegExp(
+  `(${LINK_START}(?:tel|callto|sms|smsto)${COLON})${PLUS}?(?=\\d(?:[\\d\\s().-]{4}|[\\d\\s().-]{0,3}${PART}))` +
+    `\\d(?:[\\s().-]*${DIGIT}){0,9}(?:[().-]*${DIGIT})*`,
+  "gi",
+);
+const ESCAPED_URL_TEXT = new RegExp(`\\b[a-z][a-z0-9+.-]{0,30}${COLON}${SLASH}{2}[^\\s"'<>]+`, "gi");
+// Also 10 digits that start with 6 to 9: PHONE_PATTERNS does not see an Indian mobile number after "\u002f".
+const ESCAPED_PATH_DIGITS = new RegExp(`(?<=${SLASH})(?:\\d{11,15}|[6-9]\\d{9})(?!\\w|[.-]\\d)`, "gi");
+
 // A placeholder can create a new match: "+91 000000Authorization: x" has no word
 // boundary before "Authorization" until the phone becomes "[PHONE]". A URL-encoded
 // secret needs one pass per encoding layer. So scrubString repeats the pass until
@@ -194,6 +238,17 @@ function scrubPatterns(text: string): string {
   return out;
 }
 
+/** The rules of pass 2. Each one only replaces text with a placeholder. */
+function scrubEscapedLinks(text: string): string {
+  return text
+    .replace(ESCAPED_TEAM_PATH, `$1${REDACTED}`)
+    .replace(ESCAPED_WHATSAPP_ME, `$1${PHONE}`)
+    .replace(ESCAPED_WHATSAPP_SEND, (link) => link.replace(ESCAPED_PHONE_VALUE, `$1${PHONE}`))
+    .replace(ESCAPED_PHONE_QUERY, `$1${PHONE}`)
+    .replace(ESCAPED_TEL_LINK, `$1${PHONE}`)
+    .replace(ESCAPED_URL_TEXT, (url) => url.replace(ESCAPED_PATH_DIGITS, (digits) => (isPhoneShapedRun(digits) ? PHONE : digits)));
+}
+
 function decodeOnce(text: string): string {
   try {
     return decodeURIComponent(text);
@@ -215,15 +270,15 @@ function fullyDecoded(text: string): string {
 }
 
 /**
- * One pass. When a secret is visible only after URL decoding, the pass returns the
+ * One pass of one group of rules. When a secret is visible only after URL decoding, the pass returns the
  * text with one encoding layer removed, and a later pass scrubs it.
  */
-function scrubOnce(text: string): string {
-  const out = scrubPatterns(text);
+function scrubOnce(text: string, rules: (text: string) => string): string {
+  const out = rules(text);
   const decoded = decodeOnce(out);
   if (decoded !== out) {
     const deep = fullyDecoded(decoded);
-    if (scrubPatterns(deep) !== deep) {
+    if (rules(deep) !== deep) {
       return decoded;
     }
   }
@@ -234,10 +289,10 @@ interface Status {
   settled: boolean;
 }
 
-function scrubStringStatus(text: string, status: Status): string {
+function settle(text: string, status: Status, scrub: (text: string) => string): string {
   let current = text;
   for (let pass = 0; pass < MAX_PASSES; pass++) {
-    const next = scrubOnce(current);
+    const next = scrub(current);
     if (next === current) {
       return next;
     }
@@ -245,6 +300,26 @@ function scrubStringStatus(text: string, status: Status): string {
   }
   status.settled = false;
   return current;
+}
+
+function scrubPlainStatus(text: string, status: Status): string {
+  return settle(text, status, (current) => scrubOnce(current, scrubPatterns));
+}
+
+/**
+ * Pass 1: only the rules that do not read escaped separators, until nothing changes. scrubString()
+ * runs pass 2 on this result, so pass 2 can only remove more (TIP-515). Exported for the tests.
+ */
+export function scrubPlainString(text: string): string {
+  return scrubPlainStatus(text, { settled: true });
+}
+
+function scrubStringStatus(text: string, status: Status): string {
+  // A placeholder of pass 2 can create a new match for pass 1, so pass 1 runs again after each pass 2.
+  return settle(scrubPlainStatus(text, status), status, (current) => {
+    const next = scrubOnce(current, scrubEscapedLinks);
+    return next === current ? current : scrubPlainStatus(next, status);
+  });
 }
 
 /** Scrubs one string. Idempotent when it settles. Otherwise returns the last pass. */

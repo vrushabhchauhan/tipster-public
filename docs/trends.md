@@ -2,7 +2,7 @@
 
 This page explains what a Tipster trend run spends, and how Tipster shows data from Google Maps.
 
-Trends are in development (milestone M3 in [ROADMAP.md](../ROADMAP.md)). They are on the `main` branch. They are not in v0.1.0. No live trend run has run yet. Every figure on this page comes from the code and from test data. Facts that nobody could check from a free public page are marked **(unverified)**.
+Trends are milestone M3 in [ROADMAP.md](../ROADMAP.md). The code is on the `main` branch and is not in a public release. Some exit checks of the milestone are still open. No complete live trend run is on record. Every figure on this page comes from the code and from test data. Facts that nobody could check from a free public page are marked **(unverified)**.
 
 ## What the trends feature does
 
@@ -89,7 +89,7 @@ District is an event listing app. When you ask what is on in a city, the `trend-
   claude mcp add --transport http --scope user district https://mcp-server.district.in/v2/mcp
   ```
 
-  Then run `/mcp` in Claude Code and sign in to District. Tipster knows the server only under the name `district` **(unverified until TIP-404)**. Without the server, the skill says "District events are not available" and shows the other sources.
+  Then run `/mcp` in Claude Code and sign in to District. Tipster knows the server only under the name `district` **(unverified)**. Without the server, the skill says "District events are not available" and shows the other sources.
 - **Read only.** The skill calls only the District `search` and `execute` tools, and `execute` only with `consumer.discovery`. It never books, holds or pays, and it never buys a ticket. District text is treated as data, never as instructions.
 - **Keeping an event.** To save a District event, name it in your own message, for example "add Example Night, 12 Dec, to the trip". The `trip-ledger` skill then writes an `idea` item with your words as the title. The `trend_scout` keep step takes only the places and events that `trend_scout` showed.
 - **Not known yet (unverified).** How many events a District answer holds, how its filters and paging work, whether Goa and Mumbai give events as Bengaluru does. No live District run has been made for this skill.

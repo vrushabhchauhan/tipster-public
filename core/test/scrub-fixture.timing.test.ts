@@ -30,6 +30,23 @@ const INPUTS: [string, string][] = [
   ["phone links", "tel:1 ".repeat(10_000)],
   ["at signs", "a@".repeat(30_000)],
   ["digits and spaces", "1 ".repeat(30_000)],
+  // TIP-515: escaped separators.
+  ["backslashes", "\\".repeat(60_000)],
+  ["escaped slashes", "\\/".repeat(30_000)],
+  ["unicode slashes", "\\u002f".repeat(10_000)],
+  ["a link word before backslashes", `/app/t${"\\".repeat(60_000)}`],
+  ["escaped team paths", "\\/app\\/t\\/".repeat(6_000)],
+  ["escaped scheme starts", "http:\\/\\/".repeat(6_700)],
+  ["WhatsApp send links", "whatsapp.com/send?".repeat(3_400)],
+  ["WhatsApp send link before backslashes", `whatsapp.com/send?${"\\".repeat(60_000)}`],
+  // TIP-515 round 2: numbers with separators in WhatsApp links.
+  ["wa.me before digits and spaces", `wa.me/${"1 ".repeat(30_000)}`],
+  ["wa.me before spaces", `wa.me/1${" ".repeat(60_000)}`],
+  ["wa.me before one run of digits", `wa.me/${"1".repeat(60_000)}-1`],
+  ["wa.me links with a number", "wa.me/+1 ".repeat(7_000)],
+  ["send link before digits and spaces", `whatsapp.com/send?phone=${"1 ".repeat(30_000)}`],
+  ["send link before spaces", `whatsapp.com/send?phone=1${" ".repeat(60_000)}`],
+  ["send links and spaces", "whatsapp.com/send? ".repeat(3_200)],
 ];
 
 describe("scrubString on a 60,000 character input", () => {
