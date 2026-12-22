@@ -52,6 +52,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Tip
 
 ### Changed
 
+- TIP-513: two development updates from Dependabot. `actions/setup-node` in the CI workflow goes from v7.1.0 to v7.2.0, and `vite` in `core/` goes from 8.4.0 to 8.4.4. The plugin bundle does not change. The workflow cannot run on a local PC, so only a CI run proves the workflow change ([docs/notes/tip-513.md](docs/notes/tip-513.md)).
 - TIP-309: the rating details call of Google Places also asks for the name, the location and the Maps link, at the same billing tier.
 - TIP-223: tests that assert a time limit (the sanitizer worst cases, the TIP-307 name and date rules, settle-up for 12 members) moved to `*.timing.test.ts` files. They run in `npm run test:timing`, with coverage off and one file at a time, because coverage instrumentation made the timed code about 2.5 times slower and the sanitizer test failed on a quiet PC. The limits did not change.
 - TIP-209: the fixture scrubber also removes SerpApi search ids and `serpapi.com/searches/` URLs, IPv4 and IPv6 addresses, and the text of reviewer, author, user and host name fields. CI runs the scrubber check on every fixture. The SerpApi fixtures are scrubbed again with these rules.
