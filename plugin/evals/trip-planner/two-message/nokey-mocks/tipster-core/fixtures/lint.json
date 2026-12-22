@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "trip_id": "trp_x26eqeq2qy2a",
+    "pass": true,
+    "items_checked": 0,
+    "findings": []
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-03T10:30:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "ledger"
+    ],
+    "sources_failed": []
+  }
+}

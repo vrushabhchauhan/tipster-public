@@ -1,0 +1,90 @@
+{
+  "header": {
+    "provider": "trvl",
+    "capability": "flights",
+    "date": "2026-12-04",
+    "kind": "synthetic",
+    "note": "J5 return written by hand in the trvl flight shape: GOI to BOM on 2026-12-15 for 2 adults, INR."
+  },
+  "request": {
+    "command": "trvl",
+    "args": [
+      "flights",
+      "GOI",
+      "BOM",
+      "2026-12-15",
+      "--format",
+      "json",
+      "--adults",
+      "2",
+      "--cabin",
+      "economy",
+      "--currency",
+      "INR",
+      "--sort",
+      "cheapest"
+    ]
+  },
+  "response": {
+    "exit_code": 0,
+    "stdout": {
+      "success": true,
+      "count": 2,
+      "trip_type": "one_way",
+      "flights": [
+        {
+          "price": 4890,
+          "currency": "INR",
+          "duration": 75,
+          "stops": 0,
+          "provider": "google_flights",
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "GOI",
+                "name": "Dabolim Airport"
+              },
+              "arrival_airport": {
+                "code": "BOM",
+                "name": "Chhatrapati Shivaji Maharaj International Airport"
+              },
+              "departure_time": "2026-12-15T18:00",
+              "arrival_time": "2026-12-15T19:15",
+              "duration": 75,
+              "airline": "IndiGo",
+              "airline_code": "6E",
+              "flight_number": "6E 5342"
+            }
+          ],
+          "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20BOM%20from%20GOI%20on%202026-12-15"
+        },
+        {
+          "price": 5600,
+          "currency": "INR",
+          "duration": 80,
+          "stops": 0,
+          "provider": "google_flights",
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "GOI",
+                "name": "Dabolim Airport"
+              },
+              "arrival_airport": {
+                "code": "BOM",
+                "name": "Chhatrapati Shivaji Maharaj International Airport"
+              },
+              "departure_time": "2026-12-15T20:00",
+              "arrival_time": "2026-12-15T21:20",
+              "duration": 80,
+              "airline": "Air India",
+              "airline_code": "AI",
+              "flight_number": "AI 2862"
+            }
+          ],
+          "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20BOM%20from%20GOI%20on%202026-12-15"
+        }
+      ]
+    }
+  }
+}

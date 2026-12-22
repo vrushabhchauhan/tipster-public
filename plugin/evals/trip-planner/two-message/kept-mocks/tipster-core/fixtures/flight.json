@@ -1,0 +1,206 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "plan_id": "plan_5e0a1c2b3d4f",
+    "region": "in",
+    "kind": "flight",
+    "currency": "INR",
+    "offers": [
+      {
+        "offer_id": "ofr_56eab3368632",
+        "title": "<untrusted source=\"serpapi:google_flights\">Akasa Air · QP 1101 BOM→GOI 13:05</untrusted>",
+        "price": {
+          "amount_minor": 864300,
+          "currency": "INR",
+          "basis": "unknown",
+          "tax_included": true,
+          "raw_amount": 8643
+        },
+        "source": {
+          "backend": "serpapi",
+          "provider": "google_flights",
+          "label": "Google Flights via SerpApi"
+        },
+        "fetched_at": "2026-12-03T09:55:00.000Z",
+        "fetched_at_local": "2026-12-03T15:25:00+05:30",
+        "provider_time": {
+          "field": "search_metadata.processed_at",
+          "raw": "2026-12-03 09:55:00 UTC"
+        },
+        "freshness": "fresh",
+        "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=TFS-REMOVED&tfu=EgIIAQ",
+        "link_kind": "search",
+        "logged_by_user": false,
+        "warnings": [
+          "TAX_UNVERIFIED",
+          "PRICE_BASIS_UNKNOWN",
+          "CURRENCY_ASSUMED"
+        ],
+        "text_flags": [],
+        "kind": "flight",
+        "details": {
+          "direction": "one_way",
+          "origin": "BOM",
+          "destination": "GOI",
+          "depart_local": "2026-12-12T13:05",
+          "arrive_local": "2026-12-12T14:20",
+          "stops": 0,
+          "duration_min": 75,
+          "carriers": [
+            "QP"
+          ],
+          "flight_numbers": [
+            "QP1101"
+          ],
+          "cabin": "economy"
+        },
+        "notes": [
+          "Taxes are taken to be included. The site did not confirm it.",
+          "It is not known if this price covers the whole group and the whole stay. Keeping it saves no price.",
+          "The site did not state the currency. The price is taken to be in the currency asked for."
+        ],
+        "keep_saves_price": false
+      },
+      {
+        "offer_id": "ofr_df750e1fb70f",
+        "title": "<untrusted source=\"serpapi:google_flights\">IndiGo · 6E 5341 BOM→GOI 06:10</untrusted>",
+        "price": {
+          "amount_minor": 919800,
+          "currency": "INR",
+          "basis": "unknown",
+          "tax_included": true,
+          "raw_amount": 9198
+        },
+        "source": {
+          "backend": "serpapi",
+          "provider": "google_flights",
+          "label": "Google Flights via SerpApi"
+        },
+        "fetched_at": "2026-12-03T09:55:00.000Z",
+        "fetched_at_local": "2026-12-03T15:25:00+05:30",
+        "provider_time": {
+          "field": "search_metadata.processed_at",
+          "raw": "2026-12-03 09:55:00 UTC"
+        },
+        "freshness": "fresh",
+        "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=TFS-REMOVED&tfu=EgIIAQ",
+        "link_kind": "search",
+        "logged_by_user": false,
+        "warnings": [
+          "TAX_UNVERIFIED",
+          "PRICE_BASIS_UNKNOWN",
+          "CURRENCY_ASSUMED"
+        ],
+        "text_flags": [],
+        "kind": "flight",
+        "details": {
+          "direction": "one_way",
+          "origin": "BOM",
+          "destination": "GOI",
+          "depart_local": "2026-12-12T06:10",
+          "arrive_local": "2026-12-12T07:25",
+          "stops": 0,
+          "duration_min": 75,
+          "carriers": [
+            "6E"
+          ],
+          "flight_numbers": [
+            "6E5341"
+          ],
+          "cabin": "economy"
+        },
+        "notes": [
+          "Taxes are taken to be included. The site did not confirm it.",
+          "It is not known if this price covers the whole group and the whole stay. Keeping it saves no price.",
+          "The site did not state the currency. The price is taken to be in the currency asked for."
+        ],
+        "keep_saves_price": false
+      },
+      {
+        "offer_id": "ofr_eedbcadb4fa4",
+        "title": "<untrusted source=\"serpapi:google_flights\">Air India · AI 2621 BOM→GOI 08:40</untrusted>",
+        "price": {
+          "amount_minor": 1045000,
+          "currency": "INR",
+          "basis": "unknown",
+          "tax_included": true,
+          "raw_amount": 10450
+        },
+        "source": {
+          "backend": "serpapi",
+          "provider": "google_flights",
+          "label": "Google Flights via SerpApi"
+        },
+        "fetched_at": "2026-12-03T09:55:00.000Z",
+        "fetched_at_local": "2026-12-03T15:25:00+05:30",
+        "provider_time": {
+          "field": "search_metadata.processed_at",
+          "raw": "2026-12-03 09:55:00 UTC"
+        },
+        "freshness": "fresh",
+        "link": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=TFS-REMOVED&tfu=EgIIAQ",
+        "link_kind": "search",
+        "logged_by_user": false,
+        "warnings": [
+          "TAX_UNVERIFIED",
+          "PRICE_BASIS_UNKNOWN",
+          "CURRENCY_ASSUMED"
+        ],
+        "text_flags": [],
+        "kind": "flight",
+        "details": {
+          "direction": "one_way",
+          "origin": "BOM",
+          "destination": "GOI",
+          "depart_local": "2026-12-12T08:40",
+          "arrive_local": "2026-12-12T09:55",
+          "stops": 0,
+          "duration_min": 75,
+          "carriers": [
+            "AI"
+          ],
+          "flight_numbers": [
+            "AI2621"
+          ],
+          "cabin": "economy"
+        },
+        "notes": [
+          "Taxes are taken to be included. The site did not confirm it.",
+          "It is not known if this price covers the whole group and the whole stay. Keeping it saves no price.",
+          "The site did not state the currency. The price is taken to be in the currency asked for."
+        ],
+        "keep_saves_price": false
+      }
+    ],
+    "route_links": [],
+    "saved_item_ids": [],
+    "kept": [],
+    "change": null,
+    "warnings": [],
+    "budget_warnings": [],
+    "skipped": 0,
+    "cost": {
+      "firecrawl_credits": 0,
+      "serpapi_searches": 0
+    }
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-03T10:00:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "serpapi:google_flights"
+    ],
+    "sources_failed": [],
+    "sources_skipped": [
+      {
+        "source": "firecrawl:flights-google-com",
+        "code": "AUTH_MISSING"
+      }
+    ],
+    "serpapi_searches": 0,
+    "warnings": []
+  }
+}

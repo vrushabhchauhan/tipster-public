@@ -1,0 +1,181 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "agoda-com-hotels-suggest",
+    "date": "2026-12-05",
+    "kind": "recorded",
+    "note": "Recorded by scripts/record-prices.ts (TIP-209) on 2026-12-05. Phase ids, step ids-agoda-com-goa: Agoda city id of Goa, -, -. Call 1 of 1, 1 HTTP attempts. Settled cost of the step: 5 credits, 0 searches. Catalogue version 9f0c0c67... (catalog search on 2026-12-05). Scrubbed with scripts/scrub-fixture.ts. 5 high-entropy tokens replaced by OPAQUE-REMOVED-n. The CEO reviews this file before it is committed. Re-scrubbed on 2026-12-21 (TIP-510): the feedbackRef value is redacted."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "authorization": "[REDACTED]",
+      "content-type": "application/json",
+      "accept": "application/json"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "success": true,
+      "scrape_id": "OPAQUE-REMOVED-10",
+      "data": {
+        "alexandria": [
+          {
+            "provider": "agoda-com",
+            "capability": "hotels/suggest",
+            "creditsCost": 5,
+            "data": {
+              "count": 6,
+              "observed_at_ms": 1796464500704,
+              "origin": "IN",
+              "query": "Goa",
+              "results": [
+                {
+                  "category": "Airport",
+                  "city_id": 16584,
+                  "city_name": "Genoa",
+                  "country_code": "IT",
+                  "country_id": 205,
+                  "geo_hierarchy": "Genoa",
+                  "image_url": null,
+                  "is_property": false,
+                  "kind": "airport",
+                  "name": "Genoa Cristoforo Colombo Airport",
+                  "object_id": 15795,
+                  "object_type_id": 16,
+                  "page_type_id": 12,
+                  "property_count": 72,
+                  "search_type": 3,
+                  "search_url": "https://www.agoda.com/search?city=16584&poi=15795"
+                },
+                {
+                  "category": "City",
+                  "city_id": 11304,
+                  "city_name": "Goa",
+                  "country_code": "IN",
+                  "country_id": 35,
+                  "geo_hierarchy": "India",
+                  "image_url": null,
+                  "is_property": false,
+                  "kind": "city",
+                  "name": "Goa",
+                  "object_id": 11304,
+                  "object_type_id": 1,
+                  "page_type_id": 5,
+                  "property_count": 9254,
+                  "search_type": 1,
+                  "search_url": "https://www.agoda.com/search?city=11304"
+                },
+                {
+                  "category": null,
+                  "city_id": null,
+                  "city_name": null,
+                  "country_code": "IN",
+                  "country_id": 35,
+                  "geo_hierarchy": "India",
+                  "image_url": null,
+                  "is_property": false,
+                  "kind": "other",
+                  "name": "Old Goa",
+                  "object_id": 5957,
+                  "object_type_id": 3,
+                  "page_type_id": 14,
+                  "property_count": 9254,
+                  "search_type": 20,
+                  "search_url": "https://www.agoda.com/search?poi=5957"
+                },
+                {
+                  "category": null,
+                  "city_id": null,
+                  "city_name": null,
+                  "country_code": "IN",
+                  "country_id": 35,
+                  "geo_hierarchy": "India",
+                  "image_url": null,
+                  "is_property": false,
+                  "kind": "other",
+                  "name": "North Goa",
+                  "object_id": 5523,
+                  "object_type_id": 3,
+                  "page_type_id": 14,
+                  "property_count": 9254,
+                  "search_type": 20,
+                  "search_url": "https://www.agoda.com/search?poi=5523"
+                },
+                {
+                  "category": null,
+                  "city_id": null,
+                  "city_name": null,
+                  "country_code": "IN",
+                  "country_id": 35,
+                  "geo_hierarchy": "India",
+                  "image_url": null,
+                  "is_property": false,
+                  "kind": "other",
+                  "name": "Goa beaches",
+                  "object_id": 5161,
+                  "object_type_id": 3,
+                  "page_type_id": 14,
+                  "property_count": 9254,
+                  "search_type": 20,
+                  "search_url": "https://www.agoda.com/search?poi=5161"
+                },
+                {
+                  "category": "City",
+                  "city_id": 18262,
+                  "city_name": "Sankt Goar",
+                  "country_code": "DE",
+                  "country_id": 101,
+                  "geo_hierarchy": "Germany",
+                  "image_url": null,
+                  "is_property": false,
+                  "kind": "city",
+                  "name": "Sankt Goar",
+                  "object_id": 18262,
+                  "object_type_id": 1,
+                  "page_type_id": 5,
+                  "property_count": 31,
+                  "search_type": 1,
+                  "search_url": "https://www.agoda.com/search?city=18262"
+                }
+              ],
+              "source_url": "https://www.agoda.com/api/cronos/search/GetUnifiedSuggestResult/3/1/1/0/en-us/?searchText=Goa&origin=IN&cid=-1&pageTypeId=1&logTypeId=1&isHotelLandSearch=true&lastSearchedCity=0"
+            },
+            "workflow": {
+              "version": "1.0.0",
+              "digest": "sha256:OPAQUE-REMOVED-4"
+            },
+            "records": 6,
+            "upstreamStatus": 200,
+            "alexandriaId": "OPAQUE-REMOVED-11",
+            "providerRequestId": "OPAQUE-REMOVED-12",
+            "workflowRunId": "OPAQUE-REMOVED-12",
+            "feedbackToken": "[REDACTED]",
+            "feedbackRef": "[REDACTED]",
+            "nextStep": {
+              "instruction": "Next step: before you answer the user, rate this result with POST /v2/feedback (good, partial or bad, and what was missing). It refunds 1 credit, once per call, up to a daily limit.",
+              "request": "POST /v2/feedback",
+              "body": {
+                "endpoint": "alexandria",
+                "rating": "<good|partial|bad>",
+                "requestedWebsite": {
+                  "url": "<website the data is about>",
+                  "requestedFunctionality": "<what you needed from it>"
+                },
+                "objective": "<the underlying goal>",
+                "rationale": "<what was right, wrong or missing>",
+                "tokens": "[REDACTED]"
+              }
+            }
+          }
+        ],
+        "creditsCost": 5
+      }
+    }
+  }
+}

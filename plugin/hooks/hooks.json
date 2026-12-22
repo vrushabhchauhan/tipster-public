@@ -1,0 +1,31 @@
+{
+  "description": "Tipster safety gate (M1-CEO-8): trip_delete and trip_export always ask the user before they run. This hook never allows a call by itself. The booking tools of District and Swiggy Dineout always ask too, and the District login tools, under any server name (SEC-1, ADR-004).",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__plugin_tipster_tipster-core__trip_delete|mcp__plugin_tipster_tipster-core__trip_export",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/ask-user.mjs"],
+            "timeout": 10,
+            "onFailure": "block"
+          }
+        ]
+      },
+      {
+        "matcher": "^mcp__.+__(?:act|pay|cancel_payment|book_table|create_cart|confirm_order|check_payment_status|generate_otp|validate_otp|resend_otp|execute)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/booking-gate.mjs"],
+            "timeout": 10,
+            "onFailure": "block"
+          }
+        ]
+      }
+    ]
+  }
+}

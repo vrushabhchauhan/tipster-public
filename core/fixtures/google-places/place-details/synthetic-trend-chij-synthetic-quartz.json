@@ -1,0 +1,42 @@
+{
+  "header": {
+    "provider": "google-places",
+    "capability": "place-details",
+    "date": "2026-12-07",
+    "kind": "synthetic",
+    "note": "Written for TIP-309 (J6 in fixture mode). Not real data: every post, name, id and number is made up. The request is the exact request that tipster-core sends."
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://places.googleapis.com/v1/places/ChIJ_synthetic_quartz?languageCode=en&regionCode=IN",
+    "headers": {
+      "X-Goog-Api-Key": "[REDACTED]",
+      "X-Goog-FieldMask": "id,attributions,rating,userRatingCount,regularOpeningHours,displayName,location,googleMapsUri"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "id": "ChIJ_synthetic_quartz",
+      "displayName": {
+        "text": "Official Beta Rooms"
+      },
+      "location": {
+        "latitude": 15.5123456,
+        "longitude": 73.8123456
+      },
+      "rating": 4.3,
+      "userRatingCount": 987654,
+      "regularOpeningHours": {
+        "weekdayDescriptions": [
+          "Monday: Zzhours 9 to 5"
+        ]
+      },
+      "attributions": [
+        {
+          "provider": "Example Data Provider"
+        }
+      ]
+    }
+  }
+}

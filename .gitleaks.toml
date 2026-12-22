@@ -1,0 +1,53 @@
+# gitleaks config for Tipster (TIP-005). CI runs `gitleaks git --config .gitleaks.toml`.
+# It keeps every default gitleaks rule and adds rules for the three provider keys
+# that Tipster users bring. See docs/notes/tip-005.md.
+
+title = "Tipster gitleaks config"
+
+[extend]
+useDefault = true
+
+# Google API key, for example a Google Places key: "AIza" and 35 more characters.
+[[rules]]
+id = "tipster-google-api-key"
+description = "Google API key (AIza prefix)"
+regex = '''\b(AIza[0-9A-Za-z_-]{35})(?:[^0-9A-Za-z_-]|$)'''
+secretGroup = 1
+keywords = ["aiza"]
+
+# Firecrawl API key: "fc-" and 32 hexadecimal characters.
+[[rules]]
+id = "tipster-firecrawl-api-key"
+description = "Firecrawl API key (fc- prefix)"
+regex = '''(?i)\b(fc-[0-9a-f]{32})\b'''
+secretGroup = 1
+keywords = ["fc-"]
+
+# SerpApi API key: 64 hexadecimal characters after "api_key=" (a URL query or a
+# form value) or after an "api_key" JSON or YAML key.
+[[rules]]
+id = "tipster-serpapi-api-key"
+description = "SerpApi API key (api_key value)"
+regex = '''(?i)\bapi_key["']?\s*[=:]\s*["']?([0-9a-f]{64})\b'''
+secretGroup = 1
+keywords = ["api_key"]
+
+# Synthetic canaries from the tests. They are not keys. They prove that the
+# server and the fixture scrubber never output a key (SEC-2, TIP-003, TIP-004).
+[[allowlists]]
+description = "Synthetic test canaries"
+regexTarget = "match"
+regexes = [
+  '''CANARY-[A-Z]+-[0-9a-f]{4}''',
+  # Canary keys of the TIP-209 recording tool tests (core/test/scripts/record-prices.test.ts).
+  '''canary-(?:firecrawl|serpapi)-key-[0-9]{4}''',
+  # High-entropy test token for the recorder's fixture check (same file).
+  '''a1B2c3D4e5F6g7H8i9J0k1L2m3N4o5P6q7R8''',
+  '''fc-TESTKEY123''',
+  '''fc-test_KEY-123abc''',
+  '''TESTSERPKEY456''',
+  '''TEST-GOOG-KEY-123''',
+  '''TESTBEARERTOKEN789''',
+  # High-entropy test tokens for findSuspectTokens (core/test/scrub-fixture-review.test.ts).
+  '''Zx81Qw72Er63Ty54(?:Ui45Op36As27Df18Gh09)?''',
+]

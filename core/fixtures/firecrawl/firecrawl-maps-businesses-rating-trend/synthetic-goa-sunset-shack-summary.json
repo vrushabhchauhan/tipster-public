@@ -1,0 +1,72 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "firecrawl-maps-businesses-rating-trend",
+    "date": "2026-12-07",
+    "kind": "synthetic",
+    "note": "Written by hand for TIP-317. Not real data: the places, names, feature ids, place ids and counts are made up. Goa (region in): country in, language en, the centre of the Goa box and half its diagonal as the radius. Rating trend whose sample size is only in summary (60) and that has no oldest review time, so the first complete month is the month after the oldest listed month (2026-09 cut, complete from 2026-10)."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "firecrawl-maps",
+        "capability": "businesses/rating_trend",
+        "options": {
+          "feature_id": "0x3bbfc0aa00000005:0x1a2b3c4d00000005",
+          "language": "en"
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "provider": "firecrawl-maps",
+            "capability": "businesses/rating_trend",
+            "creditsCost": 10,
+            "data": {
+              "feature_id": "0x3bbfc0aa00000005:0x1a2b3c4d00000005",
+              "months": [
+                {
+                  "month": "2026-11",
+                  "review_count": 25,
+                  "average_rating": 4.3,
+                  "owner_responses": 2
+                },
+                {
+                  "month": "2026-10",
+                  "review_count": 20,
+                  "average_rating": 4.1,
+                  "owner_responses": 1
+                },
+                {
+                  "month": "2026-09",
+                  "review_count": 15,
+                  "average_rating": 4,
+                  "owner_responses": 0
+                }
+              ],
+              "summary": {
+                "sample_size": 60
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

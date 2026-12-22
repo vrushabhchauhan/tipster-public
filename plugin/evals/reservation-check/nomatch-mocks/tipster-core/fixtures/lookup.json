@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "plan_id": "plan_000000231003",
+    "city": "bengaluru",
+    "match": "none",
+    "match_score": null,
+    "place": null,
+    "candidates": [],
+    "attribution": "Google Maps",
+    "attributions": [],
+    "budget_warnings": [],
+    "google_calls": {
+      "text_search_pro": 1,
+      "place_details_enterprise": 0
+    }
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-07T10:00:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "google_places:text_search"
+    ],
+    "sources_failed": [],
+    "warnings": []
+  }
+}

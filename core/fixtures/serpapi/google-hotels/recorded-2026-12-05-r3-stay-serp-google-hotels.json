@@ -1,0 +1,3466 @@
+{
+  "header": {
+    "provider": "serpapi",
+    "capability": "google-hotels",
+    "date": "2026-12-05",
+    "kind": "recorded",
+    "note": "Recorded by scripts/record-prices.ts (TIP-209) on 2026-12-05. Phase prices, step r3-stay-serp-google-hotels: stays in Bengaluru, 2026-12-21 to 2026-12-23, 2 adults, 1 room. Call 1 of 1, 1 HTTP attempts. Settled cost of the step: 0 credits, 1 searches. Scrubbed with scripts/scrub-fixture.ts. 285 high-entropy tokens replaced by OPAQUE-REMOVED-n. The CEO reviews this file before it is committed."
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search?engine=google_hotels&q=Bengaluru%2C+India&check_in_date=2026-12-21&check_out_date=2026-12-23&adults=2&children=0&currency=INR&gl=in&hl=en&sort_by=3&output=json&api_key=[REDACTED]",
+    "headers": {
+      "accept": "application/json"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "[REDACTED]",
+        "status": "Success",
+        "json_endpoint": "https://serpapi.com/searches/[REDACTED]",
+        "markdown_endpoint": "https://serpapi.com/searches/[REDACTED]",
+        "created_at": "2026-12-05T10:30:47.415Z",
+        "processed_at": "2026-12-05T10:30:47.416Z",
+        "google_hotels_url": "https://www.google.com/travel/search?q=Bengaluru%2C+India&hl=en&gl=in",
+        "raw_html_file": "https://serpapi.com/searches/[REDACTED]",
+        "prettify_html_file": "https://serpapi.com/searches/[REDACTED]",
+        "total_time_taken": {
+          "float": 1.2596497535705566
+        }
+      },
+      "search_parameters": {
+        "engine": "google_hotels",
+        "q": "Bengaluru, India",
+        "gl": "in",
+        "hl": "en",
+        "currency": "INR",
+        "check_in_date": "2026-12-21",
+        "check_out_date": "2026-12-23",
+        "adults": 2,
+        "children": 0,
+        "sort_by": "3"
+      },
+      "search_information": {
+        "total_results": 4179
+      },
+      "brands": [
+        {
+          "id": 33,
+          "name": "Accor Live Limitless",
+          "children": [
+            {
+              "id": 101,
+              "name": "Grand Mercure"
+            },
+            {
+              "id": 21,
+              "name": "Ibis"
+            },
+            {
+              "id": 47,
+              "name": "Novotel"
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "name": "Best Western International",
+          "children": [
+            {
+              "id": 291,
+              "name": "Aiden"
+            }
+          ]
+        },
+        {
+          "id": 516,
+          "name": "Bloom Hotels"
+        },
+        {
+          "id": 20,
+          "name": "Choice Hotels",
+          "children": [
+            {
+              "id": 29,
+              "name": "Clarion"
+            },
+            {
+              "id": 82,
+              "name": "Quality Inn"
+            }
+          ]
+        },
+        {
+          "id": 465,
+          "name": "FabHotels"
+        },
+        {
+          "id": 289,
+          "name": "Four Seasons"
+        },
+        {
+          "id": 28,
+          "name": "Hilton Honors",
+          "children": [
+            {
+              "id": 7,
+              "name": "Conrad"
+            },
+            {
+              "id": 151,
+              "name": "Curio Collection"
+            },
+            {
+              "id": 81,
+              "name": "DoubleTree by Hilton"
+            },
+            {
+              "id": 71,
+              "name": "Hilton Garden Inn"
+            },
+            {
+              "id": 54,
+              "name": "Hilton Hotels & Resorts"
+            },
+            {
+              "id": 294,
+              "name": "LXR"
+            },
+            {
+              "id": 406,
+              "name": "Spark"
+            }
+          ]
+        },
+        {
+          "id": 37,
+          "name": "Hyatt",
+          "children": [
+            {
+              "id": 119,
+              "name": "Hyatt Centric"
+            }
+          ]
+        },
+        {
+          "id": 202,
+          "name": "IHCL",
+          "children": [
+            {
+              "id": 342,
+              "name": "Ginger"
+            },
+            {
+              "id": 203,
+              "name": "Taj Hotels"
+            },
+            {
+              "id": 204,
+              "name": "Vivanta"
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "name": "IHG Hotels & Resorts",
+          "children": [
+            {
+              "id": 64,
+              "name": "Holiday Inn"
+            },
+            {
+              "id": 56,
+              "name": "Holiday Inn Express"
+            }
+          ]
+        },
+        {
+          "id": 474,
+          "name": "ITC Hotels Limited",
+          "children": [
+            {
+              "id": 477,
+              "name": "Fortune Hotels"
+            },
+            {
+              "id": 475,
+              "name": "Welcomhotel"
+            }
+          ]
+        },
+        {
+          "id": 479,
+          "name": "Lemon Tree Hotel Group",
+          "children": [
+            {
+              "id": 483,
+              "name": "Keys Select by Lemon Tree Hotels"
+            },
+            {
+              "id": 481,
+              "name": "Lemon Tree Hotels"
+            },
+            {
+              "id": 480,
+              "name": "Lemon Tree Premier Hotels"
+            }
+          ]
+        },
+        {
+          "id": 243,
+          "name": "Louvre Hotels",
+          "children": [
+            {
+              "id": 248,
+              "name": "Sarovar"
+            },
+            {
+              "id": 250,
+              "name": "Tulip Inn"
+            }
+          ]
+        },
+        {
+          "id": 46,
+          "name": "Marriott Bonvoy",
+          "children": [
+            {
+              "id": 60,
+              "name": "Aloft Hotels"
+            },
+            {
+              "id": 86,
+              "name": "Courtyard by Marriott"
+            },
+            {
+              "id": 58,
+              "name": "Fairfield Inn by Marriott"
+            },
+            {
+              "id": 135,
+              "name": "Four Points by Sheraton"
+            },
+            {
+              "id": 26,
+              "name": "JW Marriott Hotels"
+            },
+            {
+              "id": 257,
+              "name": "Marriott Executive Apartments"
+            },
+            {
+              "id": 61,
+              "name": "Marriott Hotels & Resorts"
+            },
+            {
+              "id": 131,
+              "name": "Renaissance Hotels"
+            },
+            {
+              "id": 3,
+              "name": "Ritz-Carlton Hotel Company"
+            },
+            {
+              "id": 508,
+              "name": "Series"
+            },
+            {
+              "id": 12,
+              "name": "Sheraton Hotels and Resorts"
+            },
+            {
+              "id": 143,
+              "name": "The Luxury Collection"
+            }
+          ]
+        },
+        {
+          "id": 471,
+          "name": "Oberoi Hotels & Resorts Group",
+          "children": [
+            {
+              "id": 472,
+              "name": "Oberoi Hotels & Resorts"
+            }
+          ]
+        },
+        {
+          "id": 353,
+          "name": "OYO",
+          "children": [
+            {
+              "id": 390,
+              "name": "Capital O"
+            },
+            {
+              "id": 401,
+              "name": "Collection O"
+            },
+            {
+              "id": 404,
+              "name": "Flagship"
+            },
+            {
+              "id": 400,
+              "name": "Hotel O"
+            },
+            {
+              "id": 352,
+              "name": "OYO Home"
+            },
+            {
+              "id": 99,
+              "name": "OYO Rooms"
+            },
+            {
+              "id": 350,
+              "name": "OYO Townhouse"
+            },
+            {
+              "id": 402,
+              "name": "Spot On"
+            }
+          ]
+        },
+        {
+          "id": 80,
+          "name": "Radisson Hotel Group",
+          "children": [
+            {
+              "id": 25,
+              "name": "Country Inns & Suites"
+            },
+            {
+              "id": 132,
+              "name": "Park Inn by Radisson"
+            },
+            {
+              "id": 76,
+              "name": "Radisson"
+            },
+            {
+              "id": 79,
+              "name": "Radisson Blu"
+            },
+            {
+              "id": 391,
+              "name": "Radisson Individuals"
+            }
+          ]
+        },
+        {
+          "id": 315,
+          "name": "Shangri-La Hotels and Resorts Group",
+          "children": [
+            {
+              "id": 316,
+              "name": "Shangri-La Hotels and Resorts"
+            }
+          ]
+        },
+        {
+          "id": 470,
+          "name": "The Leela"
+        },
+        {
+          "id": 489,
+          "name": "The Park Hotels",
+          "children": [
+            {
+              "id": 490,
+              "name": "The Park"
+            },
+            {
+              "id": 491,
+              "name": "Zone By The Park"
+            }
+          ]
+        },
+        {
+          "id": 485,
+          "name": "Treebo Club",
+          "children": [
+            {
+              "id": 486,
+              "name": "Itsy Hotels"
+            },
+            {
+              "id": 488,
+              "name": "Treebo Hotels"
+            },
+            {
+              "id": 487,
+              "name": "Treebo Premium Hotels"
+            }
+          ]
+        },
+        {
+          "id": 53,
+          "name": "Wyndham Hotels & Resorts",
+          "children": [
+            {
+              "id": 38,
+              "name": "Howard Johnson"
+            },
+            {
+              "id": 283,
+              "name": "Ramada Encore"
+            },
+            {
+              "id": 150,
+              "name": "Wyndham"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "type": "hotel",
+          "name": "Green's Residency",
+          "link": "https://greensresidency99467.bookmystay.io/?utm_source=gmb&utm_campaign=website_buttton",
+          "property_token": "[REDACTED]",
+          "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-12-21&check_out_date=2026-12-23&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=[REDACTED]&q=Bengaluru%2C+India&sort_by=3",
+          "gps_coordinates": {
+            "latitude": 12.9595521,
+            "longitude": 77.57780079999999
+          },
+          "check_in_time": "12:00 PM",
+          "check_out_time": "11:00 AM",
+          "rate_per_night": {
+            "display_price": "₹560",
+            "extracted_display_price": 560,
+            "lowest": "₹560",
+            "extracted_lowest": 560
+          },
+          "total_rate": {
+            "display_price": "₹1,120",
+            "extracted_display_price": 1120,
+            "lowest": "₹1,120",
+            "extracted_lowest": 1120
+          },
+          "nearby_places": [
+            {
+              "name": "Bengaluru Fort",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "7 min"
+                }
+              ]
+            },
+            {
+              "name": "KR Market (Kalasipalya)",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "3 min"
+                }
+              ]
+            },
+            {
+              "name": "Kempegowda International Airport Bengaluru",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "58 min"
+                },
+                {
+                  "type": "Public transport",
+                  "duration": "2 hr 3 min"
+                }
+              ]
+            },
+            {
+              "name": "Lama Restaurant",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "1 min"
+                }
+              ]
+            }
+          ],
+          "hotel_class": "3-star hotel",
+          "extracted_hotel_class": 3,
+          "images": [
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-385",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-386"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-387",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-388"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-389",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-390"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-391",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-392"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-393",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-394"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-395",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-396"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-397",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-398"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-399",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-400"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-401",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-402"
+            }
+          ],
+          "overall_rating": 3.3,
+          "reviews": 514,
+          "ratings": [
+            {
+              "stars": 5,
+              "count": 147
+            },
+            {
+              "stars": 4,
+              "count": 109
+            },
+            {
+              "stars": 3,
+              "count": 116
+            },
+            {
+              "stars": 2,
+              "count": 51
+            },
+            {
+              "stars": 1,
+              "count": 91
+            }
+          ],
+          "location_rating": 4.2,
+          "reviews_breakdown": [
+            {
+              "name": "Bathroom",
+              "description": "Bathroom and toiletries",
+              "total_mentioned": 24,
+              "positive": 4,
+              "negative": 18,
+              "neutral": 2,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Property",
+              "description": "Property",
+              "total_mentioned": 74,
+              "positive": 34,
+              "negative": 31,
+              "neutral": 9,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Location",
+              "description": "Location",
+              "total_mentioned": 20,
+              "positive": 11,
+              "negative": 4,
+              "neutral": 5,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Transport",
+              "description": "Public transit",
+              "total_mentioned": 8,
+              "positive": 5,
+              "negative": 0,
+              "neutral": 3,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Service",
+              "description": "Service",
+              "total_mentioned": 44,
+              "positive": 32,
+              "negative": 11,
+              "neutral": 1,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Safety",
+              "description": "Safety",
+              "total_mentioned": 5,
+              "positive": 2,
+              "negative": 2,
+              "neutral": 1,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            }
+          ],
+          "amenities": [
+            "Breakfast ($)",
+            "Free Wi-Fi",
+            "Parking ($)",
+            "Pool",
+            "Air conditioning",
+            "Restaurant",
+            "Room service",
+            "Kitchen in some rooms",
+            "Airport shuttle",
+            "Full-service laundry"
+          ],
+          "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=[REDACTED]",
+          "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=[REDACTED]"
+        },
+        {
+          "type": "hotel",
+          "name": "Prestige Residency",
+          "property_token": "[REDACTED]",
+          "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-12-21&check_out_date=2026-12-23&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=[REDACTED]&q=Bengaluru%2C+India&sort_by=3",
+          "gps_coordinates": {
+            "latitude": 12.973329399999999,
+            "longitude": 77.5773074
+          },
+          "check_in_time": "12:00 AM",
+          "check_out_time": "12:00 AM",
+          "rate_per_night": {
+            "display_price": "₹564",
+            "extracted_display_price": 564,
+            "lowest": "₹564",
+            "extracted_lowest": 564
+          },
+          "total_rate": {
+            "display_price": "₹1,127",
+            "extracted_display_price": 1127,
+            "lowest": "₹1,127",
+            "extracted_lowest": 1127
+          },
+          "nearby_places": [
+            {
+              "name": "Karnataka State Tourism Development Corporation",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "8 min"
+                }
+              ]
+            },
+            {
+              "name": "Narthaki Theatre",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "6 min"
+                }
+              ]
+            },
+            {
+              "name": "Kempegowda International Airport Bengaluru",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "50 min"
+                },
+                {
+                  "type": "Public transport",
+                  "duration": "1 hr 51 min"
+                }
+              ]
+            },
+            {
+              "name": "Kempegowda Restaurant",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "3 min"
+                }
+              ]
+            }
+          ],
+          "hotel_class": "3-star hotel",
+          "extracted_hotel_class": 3,
+          "images": [
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-403",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-404"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-405",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-406"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-407",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-408"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-409",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-410"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-411",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-412"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-413",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-414"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-415",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-416"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-417",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-418"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-419",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-420"
+            }
+          ],
+          "overall_rating": 3.1,
+          "reviews": 702,
+          "ratings": [
+            {
+              "stars": 5,
+              "count": 205
+            },
+            {
+              "stars": 4,
+              "count": 116
+            },
+            {
+              "stars": 3,
+              "count": 129
+            },
+            {
+              "stars": 2,
+              "count": 59
+            },
+            {
+              "stars": 1,
+              "count": 193
+            }
+          ],
+          "location_rating": 4.6,
+          "reviews_breakdown": [
+            {
+              "name": "Bathroom",
+              "description": "Bathroom and toiletries",
+              "total_mentioned": 38,
+              "positive": 3,
+              "negative": 35,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Service",
+              "description": "Service",
+              "total_mentioned": 76,
+              "positive": 27,
+              "negative": 48,
+              "neutral": 1,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Cleanliness",
+              "description": "Cleanliness",
+              "total_mentioned": 40,
+              "positive": 12,
+              "negative": 28,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Property",
+              "description": "Property",
+              "total_mentioned": 88,
+              "positive": 38,
+              "negative": 42,
+              "neutral": 8,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Sleep",
+              "description": "Sleep",
+              "total_mentioned": 17,
+              "positive": 2,
+              "negative": 12,
+              "neutral": 3,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Safety",
+              "description": "Safety",
+              "total_mentioned": 6,
+              "positive": 1,
+              "negative": 5,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            }
+          ],
+          "amenities": [
+            "Wi-Fi",
+            "Room service",
+            "Full-service laundry"
+          ],
+          "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=[REDACTED]",
+          "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=[REDACTED]"
+        },
+        {
+          "type": "hotel",
+          "name": "BLR PODS",
+          "link": "https://www.blrpods.com/",
+          "property_token": "[REDACTED]",
+          "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-12-21&check_out_date=2026-12-23&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=[REDACTED]&q=Bengaluru%2C+India&sort_by=3",
+          "gps_coordinates": {
+            "latitude": 12.9624419,
+            "longitude": 77.7166949
+          },
+          "check_in_time": "2:00 PM",
+          "check_out_time": "10:00 AM",
+          "rate_per_night": {
+            "display_price": "₹565",
+            "extracted_display_price": 565,
+            "lowest": "₹565",
+            "extracted_lowest": 565
+          },
+          "total_rate": {
+            "display_price": "₹1,130",
+            "extracted_display_price": 1130,
+            "lowest": "₹1,130",
+            "extracted_lowest": 1130
+          },
+          "nearby_places": [
+            {
+              "name": "B.E.M.L Layout",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "2 min"
+                }
+              ]
+            },
+            {
+              "name": "Kempegowda International Airport Bengaluru",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "1 hr 12 min"
+                },
+                {
+                  "type": "Public transport",
+                  "duration": "2 hr 22 min"
+                }
+              ]
+            },
+            {
+              "name": "Imperio Restaurant Brookfield",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "1 min"
+                }
+              ]
+            }
+          ],
+          "images": [
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-421",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-422"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/OPAQUE-REMOVED-423",
+              "original_image": "https://photos.hotelbeds.com/giata/original/10/1053178/1053178a_hb_w_015_20250316_001933.jpg?20250316011933"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-424",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-425"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-426",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-427"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-428",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-429"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-430",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-431"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-432",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-433"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-434",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-435"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-436",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-437"
+            }
+          ],
+          "overall_rating": 4.6,
+          "reviews": 736,
+          "ratings": [
+            {
+              "stars": 5,
+              "count": 574
+            },
+            {
+              "stars": 4,
+              "count": 94
+            },
+            {
+              "stars": 3,
+              "count": 28
+            },
+            {
+              "stars": 2,
+              "count": 15
+            },
+            {
+              "stars": 1,
+              "count": 25
+            }
+          ],
+          "location_rating": 4.1,
+          "reviews_breakdown": [
+            {
+              "name": "Bathroom",
+              "description": "Bathroom and toiletries",
+              "total_mentioned": 74,
+              "positive": 38,
+              "negative": 26,
+              "neutral": 10,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Cleanliness",
+              "description": "Cleanliness",
+              "total_mentioned": 101,
+              "positive": 84,
+              "negative": 17,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Sleep",
+              "description": "Sleep",
+              "total_mentioned": 37,
+              "positive": 23,
+              "negative": 11,
+              "neutral": 3,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Service",
+              "description": "Service",
+              "total_mentioned": 135,
+              "positive": 122,
+              "negative": 11,
+              "neutral": 2,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Safety",
+              "description": "Safety",
+              "total_mentioned": 19,
+              "positive": 16,
+              "negative": 3,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Room",
+              "description": "Room amenities",
+              "total_mentioned": 34,
+              "positive": 26,
+              "negative": 6,
+              "neutral": 2,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            }
+          ],
+          "amenities": [
+            "Free Wi-Fi",
+            "Free parking",
+            "Air conditioning",
+            "Accessible"
+          ],
+          "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=[REDACTED]",
+          "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=[REDACTED]"
+        },
+        {
+          "type": "hotel",
+          "name": "SPOT ON Hotel Sri Thirumala Paradise",
+          "description": "Unpretentious rooms, some offering a/c & Wi-Fi, in a no-nonsense budget hotel near the station.",
+          "link": "https://www.oyorooms.com/59954/",
+          "property_token": "[REDACTED]",
+          "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-12-21&check_out_date=2026-12-23&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=[REDACTED]&q=Bengaluru%2C+India&sort_by=3",
+          "gps_coordinates": {
+            "latitude": 12.972511,
+            "longitude": 77.568908
+          },
+          "check_in_time": "12:00 PM",
+          "check_out_time": "11:00 AM",
+          "rate_per_night": {
+            "display_price": "₹577",
+            "extracted_display_price": 577,
+            "lowest": "₹577",
+            "extracted_lowest": 577
+          },
+          "total_rate": {
+            "display_price": "₹1,154",
+            "extracted_display_price": 1154,
+            "lowest": "₹1,154",
+            "extracted_lowest": 1154
+          },
+          "nearby_places": [
+            {
+              "name": "Sri Chamarajendra Park",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "9 min"
+                }
+              ]
+            },
+            {
+              "name": "Nadaprabhu Kempegowda Metro Station, Majestic",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "9 min"
+                }
+              ]
+            },
+            {
+              "name": "Kempegowda International Airport Bengaluru",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "48 min"
+                },
+                {
+                  "type": "Public transport",
+                  "duration": "1 hr 50 min"
+                }
+              ]
+            },
+            {
+              "name": "Olivo Multicuisine family restaurant",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "4 min"
+                }
+              ]
+            }
+          ],
+          "images": [
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-438",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-439"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/OPAQUE-REMOVED-440",
+              "original_image": "https://cdn.worldota.net/t/1024x768/content/7b/7f/OPAQUE-REMOVED-441.jpeg"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-442",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-443"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-444",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-445"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-446",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-447"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-448",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-449"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-450",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-451"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-452",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-453"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-454",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-455"
+            }
+          ],
+          "overall_rating": 2.5,
+          "reviews": 1124,
+          "ratings": [
+            {
+              "stars": 5,
+              "count": 227
+            },
+            {
+              "stars": 4,
+              "count": 123
+            },
+            {
+              "stars": 3,
+              "count": 133
+            },
+            {
+              "stars": 2,
+              "count": 99
+            },
+            {
+              "stars": 1,
+              "count": 542
+            }
+          ],
+          "location_rating": 4.2,
+          "reviews_breakdown": [
+            {
+              "name": "Sleep",
+              "description": "Sleep",
+              "total_mentioned": 72,
+              "positive": 0,
+              "negative": 68,
+              "neutral": 4,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Cleanliness",
+              "description": "Cleanliness",
+              "total_mentioned": 153,
+              "positive": 16,
+              "negative": 137,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Bathroom",
+              "description": "Bathroom and toiletries",
+              "total_mentioned": 76,
+              "positive": 4,
+              "negative": 72,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Property",
+              "description": "Property",
+              "total_mentioned": 233,
+              "positive": 40,
+              "negative": 185,
+              "neutral": 8,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Service",
+              "description": "Service",
+              "total_mentioned": 164,
+              "positive": 27,
+              "negative": 130,
+              "neutral": 7,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Transport",
+              "description": "Public transit",
+              "total_mentioned": 16,
+              "positive": 10,
+              "negative": 2,
+              "neutral": 4,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            }
+          ],
+          "amenities": [
+            "Breakfast",
+            "Wi-Fi",
+            "Air conditioning",
+            "Restaurant",
+            "Room service",
+            "Kid-friendly",
+            "Smoke-free property"
+          ],
+          "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=[REDACTED]",
+          "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=[REDACTED]"
+        },
+        {
+          "type": "hotel",
+          "name": "iNest Suites",
+          "property_token": "[REDACTED]",
+          "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-12-21&check_out_date=2026-12-23&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=[REDACTED]&q=Bengaluru%2C+India&sort_by=3",
+          "gps_coordinates": {
+            "latitude": 12.925703299999999,
+            "longitude": 77.6176119
+          },
+          "check_in_time": "2:00 PM",
+          "check_out_time": "11:00 AM",
+          "rate_per_night": {
+            "display_price": "₹612",
+            "extracted_display_price": 612,
+            "lowest": "₹612",
+            "extracted_lowest": 612
+          },
+          "total_rate": {
+            "display_price": "₹1,224",
+            "extracted_display_price": 1224,
+            "lowest": "₹1,224",
+            "extracted_lowest": 1224
+          },
+          "deal": "54% less than usual",
+          "deal_description": "Great Deal",
+          "nearby_places": [
+            {
+              "name": "Madiwala - IntrCity Lounge",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "1 min"
+                }
+              ]
+            },
+            {
+              "name": "Kempegowda International Airport Bengaluru",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "1 hr 12 min"
+                },
+                {
+                  "type": "Public transport",
+                  "duration": "2 hr 11 min"
+                }
+              ]
+            },
+            {
+              "name": "Kairali Restaurant",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "6 min"
+                }
+              ]
+            }
+          ],
+          "hotel_class": "2-star hotel",
+          "extracted_hotel_class": 2,
+          "images": [
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-456",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-457"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-458",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-459"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-460",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-461"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-462",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-463"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-464",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-465"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-466",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-467"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-468",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-469"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-470",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-471"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-472",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-473"
+            }
+          ],
+          "overall_rating": 3.7,
+          "reviews": 1008,
+          "ratings": [
+            {
+              "stars": 5,
+              "count": 364
+            },
+            {
+              "stars": 4,
+              "count": 291
+            },
+            {
+              "stars": 3,
+              "count": 173
+            },
+            {
+              "stars": 2,
+              "count": 61
+            },
+            {
+              "stars": 1,
+              "count": 119
+            }
+          ],
+          "location_rating": 4.6,
+          "reviews_breakdown": [
+            {
+              "name": "Property",
+              "description": "Property",
+              "total_mentioned": 207,
+              "positive": 131,
+              "negative": 56,
+              "neutral": 20,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Bathroom",
+              "description": "Bathroom and toiletries",
+              "total_mentioned": 46,
+              "positive": 4,
+              "negative": 38,
+              "neutral": 4,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Cleanliness",
+              "description": "Cleanliness",
+              "total_mentioned": 83,
+              "positive": 46,
+              "negative": 30,
+              "neutral": 7,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Service",
+              "description": "Service",
+              "total_mentioned": 115,
+              "positive": 76,
+              "negative": 38,
+              "neutral": 1,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Sleep",
+              "description": "Sleep",
+              "total_mentioned": 28,
+              "positive": 4,
+              "negative": 22,
+              "neutral": 2,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Air Conditioning",
+              "description": "Air conditioning",
+              "total_mentioned": 15,
+              "positive": 2,
+              "negative": 12,
+              "neutral": 1,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            }
+          ],
+          "amenities": [
+            "Free breakfast",
+            "Free Wi-Fi",
+            "Air conditioning",
+            "Room service",
+            "Kitchen in some rooms",
+            "Full-service laundry",
+            "Kid-friendly"
+          ],
+          "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=[REDACTED]",
+          "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=[REDACTED]"
+        },
+        {
+          "type": "hotel",
+          "name": "Shobha Lodge",
+          "property_token": "[REDACTED]",
+          "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-12-21&check_out_date=2026-12-23&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=[REDACTED]&q=Bengaluru%2C+India&sort_by=3",
+          "gps_coordinates": {
+            "latitude": 12.978498,
+            "longitude": 77.576961
+          },
+          "rate_per_night": {
+            "display_price": "₹631",
+            "extracted_display_price": 631,
+            "lowest": "₹631",
+            "extracted_lowest": 631
+          },
+          "total_rate": {
+            "display_price": "₹1,263",
+            "extracted_display_price": 1263,
+            "lowest": "₹1,263",
+            "extracted_lowest": 1263
+          },
+          "nearby_places": [
+            {
+              "name": "Sri Chamarajendra Park",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "9 min"
+                }
+              ]
+            },
+            {
+              "name": "Ananda Rao Circle",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "5 min"
+                }
+              ]
+            },
+            {
+              "name": "Kempegowda International Airport Bengaluru",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "46 min"
+                },
+                {
+                  "type": "Public transport",
+                  "duration": "1 hr 46 min"
+                }
+              ]
+            },
+            {
+              "name": "Café Amudham Restaurant Gandhinagar",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "1 min"
+                }
+              ]
+            }
+          ],
+          "images": [
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-474",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-475"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-476",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-477"
+            },
+            {
+              "thumbnail": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=vgvsixU-4IMGD-zAvQd8YQ&cb_client=search.estubs.grass&w=287&h=192&yaw=224.70306&pitch=0.5108941&thumbfov=100&scale=2",
+              "original_image": "https://lh5.googleusercontent.com/p/vgvsixU-4IMGD-zAvQd8YQ=s10000"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-478",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-479"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-480",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-481"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-482",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-483"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-484",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-485"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-486",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-487"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-488",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-489"
+            }
+          ],
+          "overall_rating": 3.9,
+          "reviews": 389,
+          "ratings": [
+            {
+              "stars": 5,
+              "count": 163
+            },
+            {
+              "stars": 4,
+              "count": 102
+            },
+            {
+              "stars": 3,
+              "count": 64
+            },
+            {
+              "stars": 2,
+              "count": 32
+            },
+            {
+              "stars": 1,
+              "count": 28
+            }
+          ],
+          "location_rating": 4.6,
+          "reviews_breakdown": [
+            {
+              "name": "Service",
+              "description": "Service",
+              "total_mentioned": 22,
+              "positive": 19,
+              "negative": 2,
+              "neutral": 1,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Property",
+              "description": "Property",
+              "total_mentioned": 20,
+              "positive": 17,
+              "negative": 0,
+              "neutral": 3,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Cleanliness",
+              "description": "Cleanliness",
+              "total_mentioned": 8,
+              "positive": 8,
+              "negative": 0,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Location",
+              "description": "Location",
+              "total_mentioned": 5,
+              "positive": 5,
+              "negative": 0,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            }
+          ],
+          "amenities": [
+            "Wi-Fi",
+            "Parking",
+            "Room service",
+            "Kitchen in some rooms",
+            "Full-service laundry"
+          ],
+          "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=[REDACTED]",
+          "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=[REDACTED]"
+        },
+        {
+          "type": "hotel",
+          "name": "Hotel Balaji rooms",
+          "link": "http://www.hotelbalajirooms.com/",
+          "property_token": "[REDACTED]",
+          "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-12-21&check_out_date=2026-12-23&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=[REDACTED]&q=Bengaluru%2C+India&sort_by=3",
+          "gps_coordinates": {
+            "latitude": 13.0175965,
+            "longitude": 77.6523713
+          },
+          "check_in_time": "12:00 PM",
+          "check_out_time": "11:00 AM",
+          "rate_per_night": {
+            "display_price": "₹683",
+            "extracted_display_price": 683,
+            "lowest": "₹683",
+            "extracted_lowest": 683
+          },
+          "total_rate": {
+            "display_price": "₹1,365",
+            "extracted_display_price": 1365,
+            "lowest": "₹1,365",
+            "extracted_lowest": 1365
+          },
+          "deal": "17% less than usual",
+          "deal_description": "Deal",
+          "nearby_places": [
+            {
+              "name": "Indira Canteen (DESI MASALA)",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "1 min"
+                }
+              ]
+            },
+            {
+              "name": "Kempegowda International Airport Bengaluru",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "47 min"
+                },
+                {
+                  "type": "Public transport",
+                  "duration": "1 hr 49 min"
+                }
+              ]
+            },
+            {
+              "name": "Narmada Restaurant | Kammanahalli",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "9 min"
+                }
+              ]
+            }
+          ],
+          "images": [
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-490",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-491"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-492",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-493"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-494",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-495"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-496",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-497"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-498",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-499"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-500",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-501"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-502",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-503"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-504",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-505"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-506",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-507"
+            }
+          ],
+          "overall_rating": 4.6,
+          "reviews": 51,
+          "ratings": [
+            {
+              "stars": 5,
+              "count": 44
+            },
+            {
+              "stars": 4,
+              "count": 1
+            },
+            {
+              "stars": 3,
+              "count": 1
+            },
+            {
+              "stars": 2,
+              "count": 2
+            },
+            {
+              "stars": 1,
+              "count": 3
+            }
+          ],
+          "location_rating": 3.2,
+          "amenities": [
+            "Free breakfast",
+            "Free Wi-Fi",
+            "Free parking",
+            "Air conditioning",
+            "Restaurant",
+            "Room service",
+            "Kitchen in some rooms",
+            "Airport shuttle",
+            "Full-service laundry",
+            "Smoke-free property"
+          ],
+          "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=[REDACTED]",
+          "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=[REDACTED]"
+        },
+        {
+          "type": "hotel",
+          "name": "Z Express Marydale",
+          "property_token": "[REDACTED]",
+          "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-12-21&check_out_date=2026-12-23&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=[REDACTED]&q=Bengaluru%2C+India&sort_by=3",
+          "gps_coordinates": {
+            "latitude": 13.036831999999999,
+            "longitude": 77.6190453
+          },
+          "check_in_time": "2:00 PM",
+          "check_out_time": "11:00 AM",
+          "rate_per_night": {
+            "display_price": "₹712",
+            "extracted_display_price": 712,
+            "lowest": "₹712",
+            "extracted_lowest": 712
+          },
+          "total_rate": {
+            "display_price": "₹1,424",
+            "extracted_display_price": 1424,
+            "lowest": "₹1,424",
+            "extracted_lowest": 1424
+          },
+          "nearby_places": [
+            {
+              "name": "Manyatha Tech Park",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "8 min"
+                }
+              ]
+            },
+            {
+              "name": "Kempegowda International Airport Bengaluru",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "39 min"
+                },
+                {
+                  "type": "Public transport",
+                  "duration": "1 hr 37 min"
+                }
+              ]
+            },
+            {
+              "name": "Paakashala @ Nagavara | Restaurants Near Manyata Tech Park",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "8 min"
+                }
+              ]
+            }
+          ],
+          "images": [
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-508",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-509"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-510",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-511"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-512",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-513"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-514",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-515"
+            },
+            {
+              "thumbnail": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=10xgownMjnn_kyo_HP4uyg&cb_client=search.estubs.grass&w=287&h=192&yaw=16.068466&pitch=0&thumbfov=100&scale=2",
+              "original_image": "https://lh5.googleusercontent.com/p/10xgownMjnn_kyo_HP4uyg=s10000"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-516",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-517"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-518",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-519"
+            }
+          ],
+          "overall_rating": 4.5,
+          "reviews": 43,
+          "ratings": [
+            {
+              "stars": 5,
+              "count": 30
+            },
+            {
+              "stars": 4,
+              "count": 6
+            },
+            {
+              "stars": 3,
+              "count": 7
+            },
+            {
+              "stars": 2,
+              "count": 0
+            },
+            {
+              "stars": 1,
+              "count": 0
+            }
+          ],
+          "location_rating": 4,
+          "reviews_breakdown": [
+            {
+              "name": "Property",
+              "description": "Property",
+              "total_mentioned": 5,
+              "positive": 5,
+              "negative": 0,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            }
+          ],
+          "amenities": [
+            "Wi-Fi",
+            "Room service",
+            "Kitchen in some rooms",
+            "Full-service laundry"
+          ],
+          "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=[REDACTED]",
+          "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=[REDACTED]"
+        },
+        {
+          "type": "hotel",
+          "name": "Hotel Suryatej",
+          "property_token": "[REDACTED]",
+          "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-12-21&check_out_date=2026-12-23&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=[REDACTED]&q=Bengaluru%2C+India&sort_by=3",
+          "gps_coordinates": {
+            "latitude": 13.0678378,
+            "longitude": 77.62799439999999
+          },
+          "rate_per_night": {
+            "display_price": "₹737",
+            "extracted_display_price": 737,
+            "lowest": "₹737",
+            "extracted_lowest": 737
+          },
+          "total_rate": {
+            "display_price": "₹1,474",
+            "extracted_display_price": 1474,
+            "lowest": "₹1,474",
+            "extracted_lowest": 1474
+          },
+          "nearby_places": [
+            {
+              "name": "Dr.Shivaramakaranth Nagara",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "2 min"
+                }
+              ]
+            },
+            {
+              "name": "Kempegowda International Airport Bengaluru",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "35 min"
+                },
+                {
+                  "type": "Public transport",
+                  "duration": "1 hr 37 min"
+                }
+              ]
+            },
+            {
+              "name": "Kuku Duku Family Restaurant",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "1 min"
+                }
+              ]
+            }
+          ],
+          "images": [
+            {
+              "thumbnail": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=3vvM00YRWDPe-52i1Wi1Sw&cb_client=search.estubs.grass&w=287&h=192&yaw=285.1154&pitch=0&thumbfov=100&scale=2",
+              "original_image": "https://lh5.googleusercontent.com/p/3vvM00YRWDPe-52i1Wi1Sw=s10000"
+            }
+          ],
+          "overall_rating": 5,
+          "reviews": 4,
+          "ratings": [
+            {
+              "stars": 5,
+              "count": 4
+            },
+            {
+              "stars": 4,
+              "count": 0
+            },
+            {
+              "stars": 3,
+              "count": 0
+            },
+            {
+              "stars": 2,
+              "count": 0
+            },
+            {
+              "stars": 1,
+              "count": 0
+            }
+          ],
+          "location_rating": 3.1,
+          "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=[REDACTED]",
+          "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=[REDACTED]"
+        },
+        {
+          "type": "hotel",
+          "name": "VeeKay Residency",
+          "property_token": "[REDACTED]",
+          "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-12-21&check_out_date=2026-12-23&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=[REDACTED]&q=Bengaluru%2C+India&sort_by=3",
+          "gps_coordinates": {
+            "latitude": 13.023086,
+            "longitude": 77.55279070000002
+          },
+          "check_in_time": "2:00 PM",
+          "check_out_time": "12:00 PM",
+          "rate_per_night": {
+            "display_price": "₹739",
+            "extracted_display_price": 739,
+            "lowest": "₹739",
+            "extracted_lowest": 739
+          },
+          "total_rate": {
+            "display_price": "₹1,477",
+            "extracted_display_price": 1477,
+            "lowest": "₹1,477",
+            "extracted_lowest": 1477
+          },
+          "nearby_places": [
+            {
+              "name": "ISKCON Bangalore",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "10 min"
+                }
+              ]
+            },
+            {
+              "name": "Old Railway Station Yeshwanthapura",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "2 min"
+                }
+              ]
+            },
+            {
+              "name": "Kempegowda International Airport Bengaluru",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "46 min"
+                },
+                {
+                  "type": "Public transport",
+                  "duration": "1 hr 45 min"
+                }
+              ]
+            },
+            {
+              "name": "Annapurna Restaurant",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "1 min"
+                }
+              ]
+            }
+          ],
+          "images": [
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/OPAQUE-REMOVED-520",
+              "original_image": "https://pix8.agoda.net/geo/poi/1443155/2_1443155.jpg?ca=6&ce=1"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-521",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-522"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-523",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-524"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-525",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-526"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-527",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-528"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-529",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-530"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-531",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-532"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-533",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-534"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/OPAQUE-REMOVED-535",
+              "original_image": "https://cdn.ostrovok.ru/t/1024x768/content/57/77/OPAQUE-REMOVED-536.jpeg"
+            }
+          ],
+          "overall_rating": 3.6,
+          "reviews": 258,
+          "ratings": [
+            {
+              "stars": 5,
+              "count": 122
+            },
+            {
+              "stars": 4,
+              "count": 41
+            },
+            {
+              "stars": 3,
+              "count": 24
+            },
+            {
+              "stars": 2,
+              "count": 13
+            },
+            {
+              "stars": 1,
+              "count": 58
+            }
+          ],
+          "location_rating": 3.7,
+          "reviews_breakdown": [
+            {
+              "name": "Bathroom",
+              "description": "Bathroom and toiletries",
+              "total_mentioned": 18,
+              "positive": 0,
+              "negative": 18,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Service",
+              "description": "Service",
+              "total_mentioned": 54,
+              "positive": 35,
+              "negative": 17,
+              "neutral": 2,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Sleep",
+              "description": "Sleep",
+              "total_mentioned": 13,
+              "positive": 3,
+              "negative": 8,
+              "neutral": 2,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Cleanliness",
+              "description": "Cleanliness",
+              "total_mentioned": 22,
+              "positive": 7,
+              "negative": 15,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Property",
+              "description": "Property",
+              "total_mentioned": 45,
+              "positive": 30,
+              "negative": 11,
+              "neutral": 4,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "TV",
+              "description": "Room entertainment",
+              "total_mentioned": 5,
+              "positive": 0,
+              "negative": 5,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            }
+          ],
+          "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=[REDACTED]",
+          "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=[REDACTED]"
+        },
+        {
+          "type": "hotel",
+          "name": "Hotel O by OYO SJ Comfort",
+          "link": "https://www.oyorooms.com/263709/",
+          "property_token": "[REDACTED]",
+          "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-12-21&check_out_date=2026-12-23&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=[REDACTED]&q=Bengaluru%2C+India&sort_by=3",
+          "gps_coordinates": {
+            "latitude": 12.9573855,
+            "longitude": 77.5521393
+          },
+          "check_in_time": "12:00 PM",
+          "rate_per_night": {
+            "display_price": "₹742",
+            "extracted_display_price": 742,
+            "lowest": "₹742",
+            "extracted_lowest": 742
+          },
+          "total_rate": {
+            "display_price": "₹1,483",
+            "extracted_display_price": 1483,
+            "lowest": "₹1,483",
+            "extracted_lowest": 1483
+          },
+          "deal": "24% less than usual",
+          "deal_description": "Deal",
+          "nearby_places": [
+            {
+              "name": "Sattelite Bus Stand",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "1 min"
+                }
+              ]
+            },
+            {
+              "name": "Kempegowda International Airport Bengaluru",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "59 min"
+                },
+                {
+                  "type": "Public transport",
+                  "duration": "1 hr 57 min"
+                }
+              ]
+            },
+            {
+              "name": "Uff Urban food factory",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "9 min"
+                }
+              ]
+            }
+          ],
+          "images": [
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-537",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-538"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-539",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-540"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-541",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-542"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-543",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-544"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-545",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-546"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-547",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-548"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-549",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-550"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/OPAQUE-REMOVED-551",
+              "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/bd/b0/32/caption.jpg?w=2100&h=1400&s=1"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/OPAQUE-REMOVED-552",
+              "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/bd/b0/33/caption.jpg?w=2100&h=1400&s=1"
+            }
+          ],
+          "overall_rating": 4.1,
+          "reviews": 19,
+          "ratings": [
+            {
+              "stars": 5,
+              "count": 12
+            },
+            {
+              "stars": 4,
+              "count": 2
+            },
+            {
+              "stars": 3,
+              "count": 2
+            },
+            {
+              "stars": 2,
+              "count": 1
+            },
+            {
+              "stars": 1,
+              "count": 2
+            }
+          ],
+          "location_rating": 3.1,
+          "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=[REDACTED]",
+          "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=[REDACTED]"
+        },
+        {
+          "type": "hotel",
+          "name": "Shri Manjunatha Residency",
+          "property_token": "[REDACTED]",
+          "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-12-21&check_out_date=2026-12-23&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=[REDACTED]&q=Bengaluru%2C+India&sort_by=3",
+          "gps_coordinates": {
+            "latitude": 12.9427632,
+            "longitude": 77.5447939
+          },
+          "check_out_time": "11:00 AM",
+          "rate_per_night": {
+            "display_price": "₹743",
+            "extracted_display_price": 743,
+            "lowest": "₹743",
+            "extracted_lowest": 743
+          },
+          "total_rate": {
+            "display_price": "₹1,487",
+            "extracted_display_price": 1487,
+            "lowest": "₹1,487",
+            "extracted_lowest": 1487
+          },
+          "nearby_places": [
+            {
+              "name": "Girinagara",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "1 min"
+                }
+              ]
+            },
+            {
+              "name": "Kempegowda International Airport Bengaluru",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "1 hr 7 min"
+                },
+                {
+                  "type": "Public transport",
+                  "duration": "2 hr 20 min"
+                }
+              ]
+            },
+            {
+              "name": "Sri Krishna Vaibhava",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "1 min"
+                }
+              ]
+            }
+          ],
+          "images": [
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-553",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-554"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/OPAQUE-REMOVED-555",
+              "original_image": "https://photos.hotelbeds.com/giata/original/10/1098197/1098197a_hb_l_003_20260303_031713.jpg"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-556",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-557"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-558",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-559"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-560",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-561"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-562",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-563"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-564",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-565"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/OPAQUE-REMOVED-566",
+              "original_image": "https://images.trvl-media.com/lodging/118000000/117320000/117316500/117316437/3277802a.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-567",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-568"
+            }
+          ],
+          "overall_rating": 4.4,
+          "reviews": 38,
+          "ratings": [
+            {
+              "stars": 5,
+              "count": 27
+            },
+            {
+              "stars": 4,
+              "count": 5
+            },
+            {
+              "stars": 3,
+              "count": 3
+            },
+            {
+              "stars": 2,
+              "count": 0
+            },
+            {
+              "stars": 1,
+              "count": 3
+            }
+          ],
+          "location_rating": 3.1,
+          "amenities": [
+            "Wi-Fi",
+            "Air conditioning",
+            "Room service",
+            "Kitchen in some rooms",
+            "Full-service laundry"
+          ],
+          "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=[REDACTED]",
+          "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=[REDACTED]"
+        },
+        {
+          "type": "hotel",
+          "name": "HOTEL SHIVA GANGA DELUXE LODGE",
+          "description": "Simply furnished rooms in a down-to-earth hotel set on a bustling downtown street.",
+          "property_token": "[REDACTED]",
+          "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-12-21&check_out_date=2026-12-23&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=[REDACTED]&q=Bengaluru%2C+India&sort_by=3",
+          "gps_coordinates": {
+            "latitude": 12.973346999999999,
+            "longitude": 77.574922
+          },
+          "check_in_time": "12:00 AM",
+          "check_out_time": "12:00 AM",
+          "rate_per_night": {
+            "display_price": "₹750",
+            "extracted_display_price": 750,
+            "lowest": "₹750",
+            "extracted_lowest": 750
+          },
+          "total_rate": {
+            "display_price": "₹1,501",
+            "extracted_display_price": 1501,
+            "lowest": "₹1,501",
+            "extracted_lowest": 1501
+          },
+          "deal": "17% less than usual",
+          "deal_description": "Deal",
+          "nearby_places": [
+            {
+              "name": "Sri Chamarajendra Park",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "9 min"
+                }
+              ]
+            },
+            {
+              "name": "Kempegowda International Airport Bengaluru",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "49 min"
+                },
+                {
+                  "type": "Public transport",
+                  "duration": "1 hr 48 min"
+                }
+              ]
+            },
+            {
+              "name": "Hotel Navayuga",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "6 min"
+                }
+              ]
+            }
+          ],
+          "hotel_class": "2-star hotel",
+          "extracted_hotel_class": 2,
+          "images": [
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-569",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-570"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/OPAQUE-REMOVED-571",
+              "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/60/c4/45/shiva-ganga-hotel.jpg?w=1400&h=1000&s=1"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/OPAQUE-REMOVED-572",
+              "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/5f/6a/5d/shiva-ganga-hotel.jpg?w=1400&h=1000&s=1"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-573",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-574"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-575",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-576"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/OPAQUE-REMOVED-577",
+              "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/60/c5/10/shiva-ganga-hotel.jpg?w=1400&h=1000&s=1"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/OPAQUE-REMOVED-578",
+              "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/5f/6e/f8/shiva-ganga-hotel.jpg?w=1400&h=1000&s=1"
+            },
+            {
+              "thumbnail": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=OmCtUbee9Dq588ASwOKz8A&cb_client=search.estubs.grass&w=287&h=192&yaw=295.97122&pitch=0&thumbfov=100&scale=2",
+              "original_image": "https://lh5.googleusercontent.com/p/OmCtUbee9Dq588ASwOKz8A=s10000"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-579",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-580"
+            }
+          ],
+          "overall_rating": 3.7,
+          "reviews": 272,
+          "ratings": [
+            {
+              "stars": 5,
+              "count": 103
+            },
+            {
+              "stars": 4,
+              "count": 59
+            },
+            {
+              "stars": 3,
+              "count": 56
+            },
+            {
+              "stars": 2,
+              "count": 23
+            },
+            {
+              "stars": 1,
+              "count": 31
+            }
+          ],
+          "location_rating": 3.7,
+          "reviews_breakdown": [
+            {
+              "name": "Transport",
+              "description": "Public transit",
+              "total_mentioned": 10,
+              "positive": 9,
+              "negative": 0,
+              "neutral": 1,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Property",
+              "description": "Property",
+              "total_mentioned": 36,
+              "positive": 25,
+              "negative": 8,
+              "neutral": 3,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Location",
+              "description": "Location",
+              "total_mentioned": 15,
+              "positive": 13,
+              "negative": 1,
+              "neutral": 1,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Family",
+              "description": "Family friendly",
+              "total_mentioned": 6,
+              "positive": 4,
+              "negative": 2,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Service",
+              "description": "Service",
+              "total_mentioned": 23,
+              "positive": 18,
+              "negative": 5,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Cleanliness",
+              "description": "Cleanliness",
+              "total_mentioned": 14,
+              "positive": 6,
+              "negative": 7,
+              "neutral": 1,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            }
+          ],
+          "amenities": [
+            "Wi-Fi",
+            "Parking",
+            "Kitchen in some rooms",
+            "Full-service laundry",
+            "Kid-friendly"
+          ],
+          "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=[REDACTED]",
+          "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=[REDACTED]"
+        },
+        {
+          "type": "hotel",
+          "name": "Z Express Marquis",
+          "property_token": "[REDACTED]",
+          "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-12-21&check_out_date=2026-12-23&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=[REDACTED]&q=Bengaluru%2C+India&sort_by=3",
+          "gps_coordinates": {
+            "latitude": 12.904373,
+            "longitude": 77.6891429
+          },
+          "check_in_time": "12:00 PM",
+          "check_out_time": "11:00 AM",
+          "rate_per_night": {
+            "display_price": "₹763",
+            "extracted_display_price": 763,
+            "lowest": "₹763",
+            "extracted_lowest": 763
+          },
+          "total_rate": {
+            "display_price": "₹1,526",
+            "extracted_display_price": 1526,
+            "lowest": "₹1,526",
+            "extracted_lowest": 1526
+          },
+          "deal": "15% less than usual",
+          "deal_description": "Deal",
+          "nearby_places": [
+            {
+              "name": "Kempegowda International Airport Bengaluru",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "1 hr 27 min"
+                },
+                {
+                  "type": "Public transport",
+                  "duration": "2 hr 45 min"
+                }
+              ]
+            },
+            {
+              "name": "Chulha Chauki da Dhaba | Sarjapur Rd Restaurant",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "7 min"
+                }
+              ]
+            }
+          ],
+          "images": [
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-581",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-582"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-583",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-584"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-585",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-586"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-587",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-588"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-589",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-590"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-591",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-592"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-593",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-594"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-595",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-596"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-597",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-598"
+            }
+          ],
+          "overall_rating": 3.8,
+          "reviews": 37,
+          "ratings": [
+            {
+              "stars": 5,
+              "count": 21
+            },
+            {
+              "stars": 4,
+              "count": 6
+            },
+            {
+              "stars": 3,
+              "count": 0
+            },
+            {
+              "stars": 2,
+              "count": 2
+            },
+            {
+              "stars": 1,
+              "count": 8
+            }
+          ],
+          "location_rating": 2.7,
+          "reviews_breakdown": [
+            {
+              "name": "Property",
+              "description": "Property",
+              "total_mentioned": 10,
+              "positive": 7,
+              "negative": 3,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            }
+          ],
+          "amenities": [
+            "Free Wi-Fi",
+            "Fitness center",
+            "Room service",
+            "Smoke-free property"
+          ],
+          "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=[REDACTED]",
+          "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=[REDACTED]"
+        },
+        {
+          "type": "hotel",
+          "name": "Parkwood Inn Executive Rooms",
+          "property_token": "[REDACTED]",
+          "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-12-21&check_out_date=2026-12-23&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=[REDACTED]&q=Bengaluru%2C+India&sort_by=3",
+          "gps_coordinates": {
+            "latitude": 12.9448964,
+            "longitude": 77.5950237
+          },
+          "check_in_time": "12:00 AM",
+          "check_out_time": "12:00 AM",
+          "rate_per_night": {
+            "display_price": "₹765",
+            "extracted_display_price": 765,
+            "lowest": "₹765",
+            "extracted_lowest": 765
+          },
+          "total_rate": {
+            "display_price": "₹1,531",
+            "extracted_display_price": 1531,
+            "lowest": "₹1,531",
+            "extracted_lowest": 1531
+          },
+          "nearby_places": [
+            {
+              "name": "Lalbagh Botanical Garden",
+              "transportations": [
+                {
+                  "type": "Public transport",
+                  "duration": "10 min"
+                }
+              ]
+            },
+            {
+              "name": "Wilson Garden 10th Cross",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "4 min"
+                }
+              ]
+            },
+            {
+              "name": "Kempegowda International Airport Bengaluru",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "1 hr 4 min"
+                },
+                {
+                  "type": "Public transport",
+                  "duration": "1 hr 56 min"
+                }
+              ]
+            },
+            {
+              "name": "Kolkata Restaurant",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "1 min"
+                }
+              ]
+            }
+          ],
+          "images": [
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-599",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-600"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-601",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-602"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-603",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-604"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-605",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-606"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-607",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-608"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-609",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-610"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-611",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-612"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-613",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-614"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-615",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-616"
+            }
+          ],
+          "overall_rating": 3.5,
+          "reviews": 738,
+          "ratings": [
+            {
+              "stars": 5,
+              "count": 243
+            },
+            {
+              "stars": 4,
+              "count": 171
+            },
+            {
+              "stars": 3,
+              "count": 136
+            },
+            {
+              "stars": 2,
+              "count": 67
+            },
+            {
+              "stars": 1,
+              "count": 121
+            }
+          ],
+          "location_rating": 3.5,
+          "reviews_breakdown": [
+            {
+              "name": "Property",
+              "description": "Property",
+              "total_mentioned": 115,
+              "positive": 65,
+              "negative": 34,
+              "neutral": 16,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Bathroom",
+              "description": "Bathroom and toiletries",
+              "total_mentioned": 26,
+              "positive": 4,
+              "negative": 22,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Location",
+              "description": "Location",
+              "total_mentioned": 35,
+              "positive": 24,
+              "negative": 5,
+              "neutral": 6,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Cleanliness",
+              "description": "Cleanliness",
+              "total_mentioned": 38,
+              "positive": 14,
+              "negative": 24,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Sleep",
+              "description": "Sleep",
+              "total_mentioned": 15,
+              "positive": 1,
+              "negative": 14,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Service",
+              "description": "Service",
+              "total_mentioned": 47,
+              "positive": 28,
+              "negative": 19,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            }
+          ],
+          "amenities": [
+            "Wi-Fi",
+            "Air conditioning",
+            "Room service",
+            "Kitchen in some rooms",
+            "Airport shuttle",
+            "Full-service laundry",
+            "Kid-friendly"
+          ],
+          "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=[REDACTED]",
+          "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=[REDACTED]"
+        },
+        {
+          "type": "hotel",
+          "name": "City Towers lodge",
+          "property_token": "[REDACTED]",
+          "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-12-21&check_out_date=2026-12-23&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=[REDACTED]&q=Bengaluru%2C+India&sort_by=3",
+          "gps_coordinates": {
+            "latitude": 12.958644999999999,
+            "longitude": 77.576281
+          },
+          "check_in_time": "12:00 PM",
+          "check_out_time": "11:00 AM",
+          "rate_per_night": {
+            "display_price": "₹770",
+            "extracted_display_price": 770,
+            "lowest": "₹770",
+            "extracted_lowest": 770
+          },
+          "total_rate": {
+            "display_price": "₹1,540",
+            "extracted_display_price": 1540,
+            "lowest": "₹1,540",
+            "extracted_lowest": 1540
+          },
+          "nearby_places": [
+            {
+              "name": "Tipu Sultan's Summer Palace",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "6 min"
+                }
+              ]
+            },
+            {
+              "name": "KR Market (Kalasipalya)",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "3 min"
+                }
+              ]
+            },
+            {
+              "name": "Kempegowda International Airport Bengaluru",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "58 min"
+                },
+                {
+                  "type": "Public transport",
+                  "duration": "2 hr 1 min"
+                }
+              ]
+            },
+            {
+              "name": "New Thalassery Restaurant( Kerala food)",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "1 min"
+                }
+              ]
+            }
+          ],
+          "hotel_class": "2-star hotel",
+          "extracted_hotel_class": 2,
+          "images": [
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/OPAQUE-REMOVED-617",
+              "original_image": "https://images.trvl-media.com/lodging/139000000/138770000/138767600/138767575/840c3782.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-618",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-619"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-620",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-621"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-622",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-623"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-624",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-625"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-626",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-627"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-628",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-629"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-630",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-631"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-632",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-633"
+            }
+          ],
+          "overall_rating": 3.9,
+          "reviews": 422,
+          "ratings": [
+            {
+              "stars": 5,
+              "count": 170
+            },
+            {
+              "stars": 4,
+              "count": 111
+            },
+            {
+              "stars": 3,
+              "count": 84
+            },
+            {
+              "stars": 2,
+              "count": 33
+            },
+            {
+              "stars": 1,
+              "count": 24
+            }
+          ],
+          "location_rating": 4.2,
+          "reviews_breakdown": [
+            {
+              "name": "Transport",
+              "description": "Public transit",
+              "total_mentioned": 9,
+              "positive": 7,
+              "negative": 1,
+              "neutral": 1,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Property",
+              "description": "Property",
+              "total_mentioned": 40,
+              "positive": 27,
+              "negative": 7,
+              "neutral": 6,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Location",
+              "description": "Location",
+              "total_mentioned": 16,
+              "positive": 12,
+              "negative": 2,
+              "neutral": 2,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Cleanliness",
+              "description": "Cleanliness",
+              "total_mentioned": 17,
+              "positive": 12,
+              "negative": 2,
+              "neutral": 3,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Service",
+              "description": "Service",
+              "total_mentioned": 24,
+              "positive": 17,
+              "negative": 7,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Bathroom",
+              "description": "Bathroom and toiletries",
+              "total_mentioned": 6,
+              "positive": 2,
+              "negative": 4,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            }
+          ],
+          "amenities": [
+            "Free Wi-Fi",
+            "Free parking",
+            "Air conditioning",
+            "Room service",
+            "Full-service laundry",
+            "Kid-friendly",
+            "Smoke-free property"
+          ],
+          "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=[REDACTED]",
+          "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=[REDACTED]"
+        },
+        {
+          "type": "hotel",
+          "name": "Tulip inn hotel",
+          "link": "http://www.hoteltulipinn.co.in/",
+          "property_token": "[REDACTED]",
+          "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-12-21&check_out_date=2026-12-23&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=[REDACTED]&q=Bengaluru%2C+India&sort_by=3",
+          "gps_coordinates": {
+            "latitude": 13.0491272,
+            "longitude": 77.6457089
+          },
+          "rate_per_night": {
+            "display_price": "₹774",
+            "extracted_display_price": 774,
+            "lowest": "₹774",
+            "extracted_lowest": 774
+          },
+          "total_rate": {
+            "display_price": "₹1,548",
+            "extracted_display_price": 1548,
+            "lowest": "₹1,548",
+            "extracted_lowest": 1548
+          },
+          "deal": "27% less than usual",
+          "deal_description": "Great Deal",
+          "nearby_places": [
+            {
+              "name": "Geddalahalli",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "2 min"
+                }
+              ]
+            },
+            {
+              "name": "Kempegowda International Airport Bengaluru",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "45 min"
+                },
+                {
+                  "type": "Public transport",
+                  "duration": "1 hr 10 min"
+                }
+              ]
+            }
+          ],
+          "images": [
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-634",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-635"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-636",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-637"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-638",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-639"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-640",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-641"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-642",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-643"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-644",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-645"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-646",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-647"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-648",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-649"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-650",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-651"
+            }
+          ],
+          "overall_rating": 4.5,
+          "reviews": 56,
+          "ratings": [
+            {
+              "stars": 5,
+              "count": 47
+            },
+            {
+              "stars": 4,
+              "count": 2
+            },
+            {
+              "stars": 3,
+              "count": 0
+            },
+            {
+              "stars": 2,
+              "count": 1
+            },
+            {
+              "stars": 1,
+              "count": 6
+            }
+          ],
+          "location_rating": 3,
+          "reviews_breakdown": [
+            {
+              "name": "Property",
+              "description": "Property",
+              "total_mentioned": 9,
+              "positive": 7,
+              "negative": 2,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            }
+          ],
+          "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=[REDACTED]",
+          "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=[REDACTED]"
+        },
+        {
+          "type": "hotel",
+          "name": "Super Collection O The Mass Residency By Dv",
+          "description": "Modest, simply furnished rooms featuring a/c in a straightforward hotel with Wi-Fi.",
+          "link": "https://www.oyorooms.com/215892/?utm_source=Google&utm_medium=GMB",
+          "property_token": "[REDACTED]",
+          "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-12-21&check_out_date=2026-12-23&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&property_token=[REDACTED]&q=Bengaluru%2C+India&sort_by=3",
+          "gps_coordinates": {
+            "latitude": 12.9255392,
+            "longitude": 77.6167468
+          },
+          "check_in_time": "12:00 PM",
+          "rate_per_night": {
+            "display_price": "₹783",
+            "extracted_display_price": 783,
+            "lowest": "₹783",
+            "extracted_lowest": 783
+          },
+          "total_rate": {
+            "display_price": "₹1,567",
+            "extracted_display_price": 1567,
+            "lowest": "₹1,567",
+            "extracted_lowest": 1567
+          },
+          "nearby_places": [
+            {
+              "name": "Bengaluru - Madiwala (N)",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "3 min"
+                }
+              ]
+            },
+            {
+              "name": "Kempegowda International Airport Bengaluru",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "1 hr 14 min"
+                },
+                {
+                  "type": "Public transport",
+                  "duration": "2 hr 15 min"
+                }
+              ]
+            },
+            {
+              "name": "ZEEBA RESTAURANT",
+              "transportations": [
+                {
+                  "type": "Walking",
+                  "duration": "2 min"
+                }
+              ]
+            }
+          ],
+          "images": [
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-652",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-653"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-654",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-655"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-656",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-657"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-658",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-659"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-660",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-661"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-662",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-663"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-664",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-665"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-666",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-667"
+            },
+            {
+              "thumbnail": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-668",
+              "original_image": "https://lh3.googleusercontent.com/grass-cs/OPAQUE-REMOVED-669"
+            }
+          ],
+          "overall_rating": 3.8,
+          "reviews": 147,
+          "ratings": [
+            {
+              "stars": 5,
+              "count": 77
+            },
+            {
+              "stars": 4,
+              "count": 26
+            },
+            {
+              "stars": 3,
+              "count": 14
+            },
+            {
+              "stars": 2,
+              "count": 3
+            },
+            {
+              "stars": 1,
+              "count": 27
+            }
+          ],
+          "location_rating": 4.4,
+          "reviews_breakdown": [
+            {
+              "name": "Bathroom",
+              "description": "Bathroom and toiletries",
+              "total_mentioned": 11,
+              "positive": 4,
+              "negative": 7,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Service",
+              "description": "Service",
+              "total_mentioned": 31,
+              "positive": 23,
+              "negative": 7,
+              "neutral": 1,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Cleanliness",
+              "description": "Cleanliness",
+              "total_mentioned": 14,
+              "positive": 10,
+              "negative": 4,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Property",
+              "description": "Property",
+              "total_mentioned": 23,
+              "positive": 17,
+              "negative": 5,
+              "neutral": 1,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Room",
+              "description": "Room amenities",
+              "total_mentioned": 5,
+              "positive": 3,
+              "negative": 2,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            },
+            {
+              "name": "Sleep",
+              "description": "Sleep",
+              "total_mentioned": 5,
+              "positive": 0,
+              "negative": 5,
+              "neutral": 0,
+              "category_token": "[REDACTED]",
+              "serpapi_link": "https://serpapi.com/search.json?category_token=[REDACTED]&engine=google_hotels_reviews&hl=en&property_token=[REDACTED]"
+            }
+          ],
+          "amenities": [
+            "Free breakfast",
+            "Wi-Fi",
+            "Parking",
+            "Pool",
+            "Air conditioning",
+            "Room service",
+            "Smoke-free property"
+          ],
+          "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=[REDACTED]",
+          "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=[REDACTED]"
+        }
+      ],
+      "serpapi_pagination": {
+        "current_from": 1,
+        "current_to": 18,
+        "next_page_token": "[REDACTED]",
+        "next": "https://serpapi.com/search.json?adults=2&check_in_date=2026-12-21&check_out_date=2026-12-23&children=0&currency=INR&engine=google_hotels&gl=in&hl=en&next_page_token=[REDACTED]&q=Bengaluru%2C+India&sort_by=3"
+      }
+    }
+  }
+}

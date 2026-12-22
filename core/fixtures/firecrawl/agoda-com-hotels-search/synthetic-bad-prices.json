@@ -1,0 +1,305 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "agoda-com-hotels-search",
+    "date": "2026-12-03",
+    "kind": "synthetic",
+    "note": "Written by hand for TIP-205. Not real data. The names, ids and prices are fictional. The J5 stay: 3 nights in Goa for 2 adults in 1 room, in INR, in the hotels/search shape. The Agoda city id 990001 is fictional: no Agoda id is known until TIP-209, so tests give Goa this id. Rows that must be dropped and counted: no price, not available, availability null (a sponsored row), sold out, another currency, a total of 0, a negative total, an amount above the AmountMinor limit, a price block with no total, a string property_id. The last row is valid."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "agoda-com",
+        "capability": "hotels/search",
+        "options": {
+          "city_id": 990001,
+          "check_in": "2026-12-12",
+          "nights": 3,
+          "adults": 2,
+          "children": 0,
+          "rooms": 1,
+          "currency": "INR",
+          "sort": "price_asc",
+          "page_size": 10
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "provider": "agoda-com",
+            "capability": "hotels/search",
+            "data": {
+              "adults": 2,
+              "check_in": "2026-12-12",
+              "check_out": "2026-12-15",
+              "children": 0,
+              "city_id": 990001,
+              "city_name": "Goa",
+              "count": 4,
+              "currency": "INR",
+              "is_complete": true,
+              "next_page": null,
+              "nights": 3,
+              "observed_at_ms": 1796291700000,
+              "page": 1,
+              "page_size": 10,
+              "properties": [
+                {
+                  "agoda_review_score": 8.7,
+                  "cancellation_type": "FreeCancellation",
+                  "city_id": 990001,
+                  "free_cancellation_until": "2026-12-10T00:00:00.000+05:30",
+                  "is_available": true,
+                  "is_ready": true,
+                  "is_sponsored": false,
+                  "name": "No Price Stay",
+                  "price": null,
+                  "property_id": 99000011,
+                  "property_type": "Hostel",
+                  "result_type": "NormalProperty",
+                  "url": "https://www.agoda.com/anjuna-bay-hostel/hotel/goa-in.html"
+                },
+                {
+                  "agoda_review_score": 8.7,
+                  "cancellation_type": "FreeCancellation",
+                  "city_id": 990001,
+                  "free_cancellation_until": "2026-12-10T00:00:00.000+05:30",
+                  "is_available": false,
+                  "is_ready": true,
+                  "is_sponsored": false,
+                  "name": "Not Available Stay",
+                  "price": {
+                    "currency": "INR",
+                    "per_night_exclusive": 1250,
+                    "per_night_inclusive": 1400,
+                    "total_exclusive": 3750,
+                    "total_inclusive": 4200,
+                    "total_inclusive_crossed_out": null
+                  },
+                  "property_id": 99000012,
+                  "property_type": "Hostel",
+                  "result_type": "NormalProperty",
+                  "url": "https://www.agoda.com/anjuna-bay-hostel/hotel/goa-in.html"
+                },
+                {
+                  "agoda_review_score": 8.7,
+                  "cancellation_type": "FreeCancellation",
+                  "city_id": 990001,
+                  "free_cancellation_until": "2026-12-10T00:00:00.000+05:30",
+                  "is_available": null,
+                  "is_ready": true,
+                  "is_sponsored": true,
+                  "name": "Unpriced Sponsored Stay",
+                  "price": {
+                    "currency": "INR",
+                    "per_night_exclusive": 1250,
+                    "per_night_inclusive": 1400,
+                    "total_exclusive": 3750,
+                    "total_inclusive": 4200,
+                    "total_inclusive_crossed_out": null
+                  },
+                  "property_id": 99000013,
+                  "property_type": "Hostel",
+                  "result_type": "NormalProperty",
+                  "url": "https://www.agoda.com/anjuna-bay-hostel/hotel/goa-in.html"
+                },
+                {
+                  "agoda_review_score": 8.7,
+                  "cancellation_type": "FreeCancellation",
+                  "city_id": 990001,
+                  "free_cancellation_until": "2026-12-10T00:00:00.000+05:30",
+                  "is_available": true,
+                  "is_ready": true,
+                  "is_sponsored": false,
+                  "name": "Sold Out Stay",
+                  "price": {
+                    "currency": "INR",
+                    "per_night_exclusive": 1250,
+                    "per_night_inclusive": 1400,
+                    "total_exclusive": 3750,
+                    "total_inclusive": 4200,
+                    "total_inclusive_crossed_out": null
+                  },
+                  "property_id": 99000014,
+                  "property_type": "Hostel",
+                  "result_type": "SoldOutProperty",
+                  "url": "https://www.agoda.com/anjuna-bay-hostel/hotel/goa-in.html"
+                },
+                {
+                  "agoda_review_score": 8.7,
+                  "cancellation_type": "FreeCancellation",
+                  "city_id": 990001,
+                  "free_cancellation_until": "2026-12-10T00:00:00.000+05:30",
+                  "is_available": true,
+                  "is_ready": true,
+                  "is_sponsored": false,
+                  "name": "Dollar Stay",
+                  "price": {
+                    "currency": "USD",
+                    "per_night_exclusive": 15,
+                    "per_night_inclusive": 16.67,
+                    "total_exclusive": 45,
+                    "total_inclusive": 50,
+                    "total_inclusive_crossed_out": null
+                  },
+                  "property_id": 99000015,
+                  "property_type": "Hostel",
+                  "result_type": "NormalProperty",
+                  "url": "https://www.agoda.com/anjuna-bay-hostel/hotel/goa-in.html"
+                },
+                {
+                  "agoda_review_score": 8.7,
+                  "cancellation_type": "FreeCancellation",
+                  "city_id": 990001,
+                  "free_cancellation_until": "2026-12-10T00:00:00.000+05:30",
+                  "is_available": true,
+                  "is_ready": true,
+                  "is_sponsored": false,
+                  "name": "Zero Stay",
+                  "price": {
+                    "currency": "INR",
+                    "per_night_exclusive": 0,
+                    "per_night_inclusive": 0,
+                    "total_exclusive": 0,
+                    "total_inclusive": 0,
+                    "total_inclusive_crossed_out": null
+                  },
+                  "property_id": 99000016,
+                  "property_type": "Hostel",
+                  "result_type": "NormalProperty",
+                  "url": "https://www.agoda.com/anjuna-bay-hostel/hotel/goa-in.html"
+                },
+                {
+                  "agoda_review_score": 8.7,
+                  "cancellation_type": "FreeCancellation",
+                  "city_id": 990001,
+                  "free_cancellation_until": "2026-12-10T00:00:00.000+05:30",
+                  "is_available": true,
+                  "is_ready": true,
+                  "is_sponsored": false,
+                  "name": "Negative Stay",
+                  "price": {
+                    "currency": "INR",
+                    "per_night_exclusive": -30,
+                    "per_night_inclusive": -33.33,
+                    "total_exclusive": -90,
+                    "total_inclusive": -100,
+                    "total_inclusive_crossed_out": null
+                  },
+                  "property_id": 99000017,
+                  "property_type": "Hostel",
+                  "result_type": "NormalProperty",
+                  "url": "https://www.agoda.com/anjuna-bay-hostel/hotel/goa-in.html"
+                },
+                {
+                  "agoda_review_score": 8.7,
+                  "cancellation_type": "FreeCancellation",
+                  "city_id": 990001,
+                  "free_cancellation_until": "2026-12-10T00:00:00.000+05:30",
+                  "is_available": true,
+                  "is_ready": true,
+                  "is_sponsored": false,
+                  "name": "Huge Stay",
+                  "price": {
+                    "currency": "INR",
+                    "per_night_exclusive": 300000000000,
+                    "per_night_inclusive": 333333333333.33,
+                    "total_exclusive": 900000000000,
+                    "total_inclusive": 1000000000000,
+                    "total_inclusive_crossed_out": null
+                  },
+                  "property_id": 99000018,
+                  "property_type": "Hostel",
+                  "result_type": "NormalProperty",
+                  "url": "https://www.agoda.com/anjuna-bay-hostel/hotel/goa-in.html"
+                },
+                {
+                  "agoda_review_score": 8.7,
+                  "cancellation_type": "FreeCancellation",
+                  "city_id": 990001,
+                  "free_cancellation_until": "2026-12-10T00:00:00.000+05:30",
+                  "is_available": true,
+                  "is_ready": true,
+                  "is_sponsored": false,
+                  "name": "Empty Price Stay",
+                  "price": {
+                    "currency": "INR",
+                    "per_night_exclusive": null,
+                    "per_night_inclusive": null,
+                    "total_exclusive": null,
+                    "total_inclusive": null,
+                    "total_inclusive_crossed_out": null
+                  },
+                  "property_id": 99000019,
+                  "property_type": "Hostel",
+                  "result_type": "NormalProperty",
+                  "url": "https://www.agoda.com/anjuna-bay-hostel/hotel/goa-in.html"
+                },
+                {
+                  "agoda_review_score": 8.7,
+                  "cancellation_type": "FreeCancellation",
+                  "city_id": 990001,
+                  "free_cancellation_until": "2026-12-10T00:00:00.000+05:30",
+                  "is_available": true,
+                  "is_ready": true,
+                  "is_sponsored": false,
+                  "name": "String Id Stay",
+                  "price": {
+                    "currency": "INR",
+                    "per_night_exclusive": 1250,
+                    "per_night_inclusive": 1400,
+                    "total_exclusive": 3750,
+                    "total_inclusive": 4200,
+                    "total_inclusive_crossed_out": null
+                  },
+                  "property_id": "99000020",
+                  "property_type": "Hostel",
+                  "result_type": "NormalProperty",
+                  "url": "https://www.agoda.com/anjuna-bay-hostel/hotel/goa-in.html"
+                },
+                {
+                  "agoda_review_score": 8.7,
+                  "cancellation_type": "FreeCancellation",
+                  "city_id": 990001,
+                  "free_cancellation_until": "2026-12-10T00:00:00.000+05:30",
+                  "is_available": true,
+                  "is_ready": true,
+                  "is_sponsored": false,
+                  "name": "Fine Stay",
+                  "price": {
+                    "currency": "INR",
+                    "per_night_exclusive": 1000,
+                    "per_night_inclusive": 1111.11,
+                    "total_exclusive": 3000,
+                    "total_inclusive": 3333.335,
+                    "total_inclusive_crossed_out": null
+                  },
+                  "property_id": 99000021,
+                  "property_type": "Hostel",
+                  "result_type": "NormalProperty",
+                  "url": "https://www.agoda.com/anjuna-bay-hostel/hotel/goa-in.html"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

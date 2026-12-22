@@ -1,0 +1,38 @@
+{
+  "ok": false,
+  "partial": false,
+  "data": null,
+  "errors": [
+    {
+      "code": "AUTH_MISSING",
+      "source": "firecrawl:booking-com",
+      "message": "firecrawl:booking-com: No API key is set for this source.",
+      "retryable": false
+    },
+    {
+      "code": "AUTH_MISSING",
+      "source": "firecrawl:agoda-com",
+      "message": "firecrawl:agoda-com: No API key is set for this source.",
+      "retryable": false
+    },
+    {
+      "code": "AUTH_MISSING",
+      "source": "serpapi:google_hotels",
+      "message": "serpapi:google_hotels: No API key is set for this source.",
+      "retryable": false
+    }
+  ],
+  "meta": {
+    "fetched_at": "2026-12-03T10:00:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [],
+    "sources_failed": [
+      "firecrawl:booking-com",
+      "firecrawl:agoda-com",
+      "serpapi:google_hotels"
+    ],
+    "serpapi_searches": 0,
+    "warnings": []
+  }
+}

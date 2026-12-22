@@ -1,0 +1,25 @@
+{
+  "header": {
+    "provider": "serpapi",
+    "capability": "google-hotels",
+    "date": "2026-12-03",
+    "kind": "synthetic",
+    "note": "Written by hand for a TIP-213 contract test. Not real data. Fault case. HTTP 429 that says that no searches are left: BUDGET_EXCEEDED, not retried. The wording is (unverified)."
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search?engine=google_hotels&q=hostels+in+Goa%2C+India&check_in_date=2026-12-12&check_out_date=2026-12-15&adults=2&children=0&currency=INR&gl=in&hl=en&sort_by=3&output=json&api_key=[REDACTED]",
+    "headers": {
+      "accept": "application/json"
+    }
+  },
+  "response": {
+    "status": 429,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "error": "Your account has run out of searches."
+    }
+  }
+}

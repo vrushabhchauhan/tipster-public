@@ -1,0 +1,58 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "anyapi-instagram-location-posts",
+    "date": "2026-12-07",
+    "kind": "synthetic",
+    "note": "Written for TIP-309 (J6 in fixture mode). Not real data: every post, name, id and number is made up. The request is the exact request that tipster-core sends."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "anyapi",
+        "capability": "instagram/location-posts",
+        "options": {
+          "locationId": "222",
+          "sort": "recent",
+          "max_items": 50
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "data": {
+              "output": {
+                "data": [
+                  {
+                    "shortcode": "j6loc20xxxx",
+                    "caption": "",
+                    "taken_at": 1796630400,
+                    "location": {
+                      "id": "222",
+                      "name": "Quartz Lantern"
+                    }
+                  }
+                ],
+                "found": true
+              }
+            },
+            "creditsCost": 5
+          }
+        ]
+      }
+    }
+  }
+}

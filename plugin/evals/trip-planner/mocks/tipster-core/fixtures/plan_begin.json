@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "plan_id": "plan_5e0a1c2b3d4f",
+    "expires_at": "2026-12-03T12:30:00.000Z",
+    "credit_cap": 350
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-03T10:30:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "plan"
+    ],
+    "sources_failed": []
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "header": {
+    "provider": "serpapi",
+    "capability": "google-flights",
+    "date": "2026-12-03",
+    "kind": "synthetic",
+    "note": "Written by hand for a TIP-213 contract test. Not real data. Top-level drift: best_flights is a string and other_flights is missing."
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search?engine=google_flights&departure_id=BOM&arrival_id=GOI&outbound_date=2026-12-12&type=2&adults=2&children=0&infants_on_lap=0&travel_class=1&currency=INR&gl=in&hl=en&output=json&api_key=[REDACTED]",
+    "headers": {
+      "accept": "application/json"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "[REDACTED]",
+        "status": "Success",
+        "json_endpoint": "https://serpapi.com/searches/[REDACTED]",
+        "created_at": "2026-12-03 09:54:58 UTC",
+        "processed_at": "2026-12-03 09:55:00 UTC",
+        "total_time_taken": 1.2,
+        "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=TFS-REMOVED&tfu=EgIIAQ"
+      },
+      "best_flights": "none"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "plan_id": "plan_5e0a1c2b3d4f",
+    "kept": [
+      {
+        "result_id": "ChIJ_synthetic_zephyr",
+        "item_id": "itm_1eei6umi2m2m",
+        "title": "<untrusted source=\"trend_scout\">Zephyr Orchard</untrusted>",
+        "duplicate": false,
+        "note": null
+      }
+    ],
+    "saved_item_ids": [
+      "itm_1eei6umi2m2m"
+    ],
+    "change": {
+      "trip_id": "trp_5eaiiaeu22iu",
+      "version": 2,
+      "summary": "Added 1 idea from trends.",
+      "changed": true
+    },
+    "undo": "Say 'undo' to revert."
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-07T10:00:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "ledger"
+    ],
+    "sources_failed": []
+  }
+}

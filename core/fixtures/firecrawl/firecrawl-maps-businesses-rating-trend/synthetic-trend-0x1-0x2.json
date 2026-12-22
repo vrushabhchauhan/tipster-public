@@ -1,0 +1,55 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "firecrawl-maps-businesses-rating-trend",
+    "date": "2026-12-07",
+    "kind": "synthetic",
+    "note": "Written for TIP-309 (J6 in fixture mode). Not real data: every post, name, id and number is made up. The request is the exact request that tipster-core sends."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "firecrawl-maps",
+        "capability": "businesses/rating_trend",
+        "options": {
+          "feature_id": "0x1:0x2",
+          "language": "en"
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "data": {
+              "feature_id": "0x1:0x2",
+              "months": [
+                {
+                  "month": "2026-10",
+                  "review_count": 5
+                },
+                {
+                  "month": "2026-11",
+                  "review_count": 5
+                }
+              ],
+              "sample_size": 10
+            },
+            "creditsCost": 10
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,530 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "flights-google-com-flights-search-flights",
+    "date": "2026-12-05",
+    "kind": "recorded",
+    "note": "Recorded by scripts/record-prices.ts (TIP-209) on 2026-12-05. Phase prices, step r2-flights-flights-google-com: one-way flights, Bengaluru to Mumbai, 2026-12-20, 1 adult. Call 1 of 1, 1 HTTP attempts. Settled cost of the step: 5 credits, 0 searches. Catalogue version 9f0c0c67... (catalog search on 2026-12-05). Scrubbed with scripts/scrub-fixture.ts. 6 high-entropy tokens replaced by OPAQUE-REMOVED-n. The CEO reviews this file before it is committed. Re-scrubbed on 2026-12-21 (TIP-510): the feedbackRef value is redacted."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "authorization": "[REDACTED]",
+      "content-type": "application/json",
+      "accept": "application/json"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "success": true,
+      "scrape_id": "OPAQUE-REMOVED-38",
+      "data": {
+        "alexandria": [
+          {
+            "provider": "flights-google-com",
+            "capability": "flights/search_flights",
+            "creditsCost": 5,
+            "data": {
+              "available_results": 32,
+              "baggage_policies": [
+                {
+                  "airline": "AI",
+                  "airline_name": "Air India",
+                  "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines.html"
+                },
+                {
+                  "airline": "IX",
+                  "airline_name": "Air India Express",
+                  "url": "https://www.airindiaexpress.com/products-and-services?selectedtab=baggage"
+                },
+                {
+                  "airline": "QP",
+                  "airline_name": "Akasa Air",
+                  "url": "https://www.akasaair.com/add-ons/excess-baggage"
+                },
+                {
+                  "airline": "6E",
+                  "airline_name": "IndiGo",
+                  "url": "https://www.goindigo.in/baggage/baggage-allowance.html"
+                }
+              ],
+              "continuation": null,
+              "coverage": "first_results_page",
+              "flights": [
+                {
+                  "airport_change": false,
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": null
+                  },
+                  "cabin_matches_request": true,
+                  "destination": "BOM",
+                  "duration_minutes": 110,
+                  "group": "top",
+                  "origin": "BLR",
+                  "price": {
+                    "amount": 5160,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A321neo",
+                      "airline": "6E",
+                      "airline_name": "IndiGo",
+                      "arrival_local": "2026-12-20T05:05:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-20T03:15:00",
+                      "destination": "BOM",
+                      "duration_minutes": 110,
+                      "flight_number": "5205",
+                      "origin": "BLR"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "6E",
+                      "departure_date": "2026-12-20",
+                      "destination": "BOM",
+                      "flight_number": "5205",
+                      "origin": "BLR"
+                    }
+                  ],
+                  "stops": 0
+                },
+                {
+                  "airport_change": false,
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": null
+                  },
+                  "cabin_matches_request": true,
+                  "destination": "BOM",
+                  "duration_minutes": 115,
+                  "group": "top",
+                  "origin": "BLR",
+                  "price": {
+                    "amount": 5160,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A321neo",
+                      "airline": "6E",
+                      "airline_name": "IndiGo",
+                      "arrival_local": "2026-12-20T06:40:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-20T04:45:00",
+                      "destination": "BOM",
+                      "duration_minutes": 115,
+                      "flight_number": "5089",
+                      "origin": "BLR"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "6E",
+                      "departure_date": "2026-12-20",
+                      "destination": "BOM",
+                      "flight_number": "5089",
+                      "origin": "BLR"
+                    }
+                  ],
+                  "stops": 0
+                },
+                {
+                  "airport_change": false,
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": null
+                  },
+                  "cabin_matches_request": true,
+                  "destination": "BOM",
+                  "duration_minutes": 115,
+                  "group": "top",
+                  "origin": "BLR",
+                  "price": {
+                    "amount": 5930,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Boeing 737MAX 8 Passenger",
+                      "airline": "QP",
+                      "airline_name": "Akasa Air",
+                      "arrival_local": "2026-12-20T08:40:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-20T06:45:00",
+                      "destination": "BOM",
+                      "duration_minutes": 115,
+                      "flight_number": "1140",
+                      "origin": "BLR"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "QP",
+                      "departure_date": "2026-12-20",
+                      "destination": "BOM",
+                      "flight_number": "1140",
+                      "origin": "BLR"
+                    }
+                  ],
+                  "stops": 0
+                },
+                {
+                  "airport_change": false,
+                  "bags_included": {
+                    "carry_on": null,
+                    "checked": null
+                  },
+                  "cabin_matches_request": true,
+                  "destination": "BOM",
+                  "duration_minutes": 105,
+                  "group": "top",
+                  "origin": "BLR",
+                  "price": {
+                    "amount": null,
+                    "currency": null
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A320",
+                      "airline": "IX",
+                      "airline_name": "Air India Express",
+                      "arrival_local": "2026-12-20T18:45:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-20T17:00:00",
+                      "destination": "BOM",
+                      "duration_minutes": 105,
+                      "flight_number": "1548",
+                      "origin": "BLR"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "IX",
+                      "departure_date": "2026-12-20",
+                      "destination": "BOM",
+                      "flight_number": "1548",
+                      "origin": "BLR"
+                    }
+                  ],
+                  "stops": 0
+                },
+                {
+                  "airport_change": false,
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": null
+                  },
+                  "cabin_matches_request": true,
+                  "destination": "BOM",
+                  "duration_minutes": 120,
+                  "group": "other",
+                  "origin": "BLR",
+                  "price": {
+                    "amount": 5790,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A321neo",
+                      "airline": "6E",
+                      "airline_name": "IndiGo",
+                      "arrival_local": "2026-12-21T01:30:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-20T23:30:00",
+                      "destination": "BOM",
+                      "duration_minutes": 120,
+                      "flight_number": "6189",
+                      "origin": "BLR"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "6E",
+                      "departure_date": "2026-12-20",
+                      "destination": "BOM",
+                      "flight_number": "6189",
+                      "origin": "BLR"
+                    }
+                  ],
+                  "stops": 0
+                },
+                {
+                  "airport_change": false,
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": null
+                  },
+                  "cabin_matches_request": true,
+                  "destination": "BOM",
+                  "duration_minutes": 115,
+                  "group": "other",
+                  "origin": "BLR",
+                  "price": {
+                    "amount": 6118,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Boeing 737MAX 8 Passenger",
+                      "airline": "QP",
+                      "airline_name": "Akasa Air",
+                      "arrival_local": "2026-12-20T07:05:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-20T05:10:00",
+                      "destination": "BOM",
+                      "duration_minutes": 115,
+                      "flight_number": "1335",
+                      "origin": "BLR"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "QP",
+                      "departure_date": "2026-12-20",
+                      "destination": "BOM",
+                      "flight_number": "1335",
+                      "origin": "BLR"
+                    }
+                  ],
+                  "stops": 0
+                },
+                {
+                  "airport_change": false,
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": null
+                  },
+                  "cabin_matches_request": true,
+                  "destination": "BOM",
+                  "duration_minutes": 115,
+                  "group": "other",
+                  "origin": "BLR",
+                  "price": {
+                    "amount": 6210,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A321neo",
+                      "airline": "6E",
+                      "airline_name": "IndiGo",
+                      "arrival_local": "2026-12-20T02:55:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-20T01:00:00",
+                      "destination": "BOM",
+                      "duration_minutes": 115,
+                      "flight_number": "6334",
+                      "origin": "BLR"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "6E",
+                      "departure_date": "2026-12-20",
+                      "destination": "BOM",
+                      "flight_number": "6334",
+                      "origin": "BLR"
+                    }
+                  ],
+                  "stops": 0
+                },
+                {
+                  "airport_change": false,
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": null
+                  },
+                  "cabin_matches_request": true,
+                  "destination": "BOM",
+                  "duration_minutes": 120,
+                  "group": "other",
+                  "origin": "BLR",
+                  "price": {
+                    "amount": 6317,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Boeing 737MAX 8 Passenger",
+                      "airline": "QP",
+                      "airline_name": "Akasa Air",
+                      "arrival_local": "2026-12-20T07:35:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-20T05:35:00",
+                      "destination": "BOM",
+                      "duration_minutes": 120,
+                      "flight_number": "1331",
+                      "origin": "BLR"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "QP",
+                      "departure_date": "2026-12-20",
+                      "destination": "BOM",
+                      "flight_number": "1331",
+                      "origin": "BLR"
+                    }
+                  ],
+                  "stops": 0
+                },
+                {
+                  "airport_change": false,
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": null
+                  },
+                  "cabin_matches_request": true,
+                  "destination": "BOM",
+                  "duration_minutes": 125,
+                  "group": "other",
+                  "origin": "BLR",
+                  "price": {
+                    "amount": 6510,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A321neo",
+                      "airline": "6E",
+                      "airline_name": "IndiGo",
+                      "arrival_local": "2026-12-20T08:55:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-20T06:50:00",
+                      "destination": "BOM",
+                      "duration_minutes": 125,
+                      "flight_number": "5216",
+                      "origin": "BLR"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "6E",
+                      "departure_date": "2026-12-20",
+                      "destination": "BOM",
+                      "flight_number": "5216",
+                      "origin": "BLR"
+                    }
+                  ],
+                  "stops": 0
+                },
+                {
+                  "airport_change": false,
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": null
+                  },
+                  "cabin_matches_request": true,
+                  "destination": "BOM",
+                  "duration_minutes": 105,
+                  "group": "other",
+                  "origin": "BLR",
+                  "price": {
+                    "amount": 6990,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A320neo",
+                      "airline": "AI",
+                      "airline_name": "Air India",
+                      "arrival_local": "2026-12-20T09:05:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-20T07:20:00",
+                      "destination": "BOM",
+                      "duration_minutes": 105,
+                      "flight_number": "2402",
+                      "origin": "BLR"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "AI",
+                      "departure_date": "2026-12-20",
+                      "destination": "BOM",
+                      "flight_number": "2402",
+                      "origin": "BLR"
+                    }
+                  ],
+                  "stops": 0
+                }
+              ],
+              "notices": [],
+              "observed_at_ms": 1796466620784,
+              "price_scope": "one_way_total",
+              "query": {
+                "adults": 1,
+                "cabin_class": "economy",
+                "carry_on_bags": 0,
+                "checked_bags": 0,
+                "children": 0,
+                "currency": "INR",
+                "departure_date": "2026-12-20",
+                "destination": "BOM",
+                "infants_in_seat": 0,
+                "infants_on_lap": 0,
+                "limit": 10,
+                "market": "IN",
+                "max_stops": null,
+                "origin": "BLR",
+                "return_date": null,
+                "selected_outbound": []
+              },
+              "returned": 10,
+              "search_url": "https://www.google.com/travel/flights?OPAQUE-REMOVED-39&hl=en&gl=IN&curr=INR",
+              "selected_outbound": null,
+              "skipped_results": 0,
+              "stage": "one_way",
+              "truncated": true
+            },
+            "workflow": {
+              "version": "1.7.5",
+              "digest": "sha256:OPAQUE-REMOVED-3"
+            },
+            "records": 1,
+            "upstreamStatus": 200,
+            "alexandriaId": "OPAQUE-REMOVED-40",
+            "providerRequestId": "OPAQUE-REMOVED-41",
+            "workflowRunId": "OPAQUE-REMOVED-41",
+            "feedbackToken": "[REDACTED]",
+            "feedbackRef": "[REDACTED]",
+            "nextStep": {
+              "instruction": "Next step: before you answer the user, rate this result with POST /v2/feedback (good, partial or bad, and what was missing). It refunds 1 credit, once per call, up to a daily limit.",
+              "request": "POST /v2/feedback",
+              "body": {
+                "endpoint": "alexandria",
+                "rating": "<good|partial|bad>",
+                "requestedWebsite": {
+                  "url": "<website the data is about>",
+                  "requestedFunctionality": "<what you needed from it>"
+                },
+                "objective": "<the underlying goal>",
+                "rationale": "<what was right, wrong or missing>",
+                "tokens": "[REDACTED]"
+              }
+            }
+          }
+        ],
+        "creditsCost": 5
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "view": "itinerary",
+    "format": "markdown",
+    "text": "Itinerary: Goa trip (Goa, 2026-12-12 to 2026-12-15)\n\n2026-12-12\n- 06:10 <untrusted source=\"trip\">IndiGo · 6E 5341 BOM→GOI 06:10</untrusted> (travel, flight) · shortlisted · ₹9,198 · fetched 15:25 IST · Google Flights via SerpApi · https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=TFS-REMOVED&tfu=EgIIAQ\n- <untrusted source=\"trip\">Anjuna Example Hostel</untrusted> (stay) · shortlisted · ₹4,200 · fetched 15:25 IST · Google Hotels via SerpApi"
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-03T10:30:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "ledger"
+    ],
+    "sources_failed": []
+  }
+}

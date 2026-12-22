@@ -1,0 +1,64 @@
+{
+  "header": {
+    "provider": "trvl",
+    "capability": "flights",
+    "date": "2026-12-04",
+    "kind": "synthetic",
+    "note": "Built from the booking-link example in trvl docs/CLI.md, read on 2026-12-04: price, currency, airline, flight_number and booking_url as published (spaces changed, see below). The top-level fields and the leg fields follow capabilities/trvl_search_flights.yaml. The airports, times and duration are written by hand. The booking_url writes spaces as %20, not as a plus sign, because the fixture scrubber reads a plus sign before a date as a phone number."
+  },
+  "request": {
+    "command": "trvl",
+    "args": [
+      "flights",
+      "HEL",
+      "BCN",
+      "2027-07-01",
+      "--format",
+      "json",
+      "--adults",
+      "1",
+      "--cabin",
+      "economy",
+      "--currency",
+      "EUR",
+      "--sort",
+      "cheapest"
+    ]
+  },
+  "response": {
+    "exit_code": 0,
+    "stdout": {
+      "success": true,
+      "count": 1,
+      "trip_type": "one_way",
+      "flights": [
+        {
+          "price": 113,
+          "currency": "EUR",
+          "duration": 235,
+          "stops": 0,
+          "provider": "google_flights",
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "HEL",
+                "name": "Helsinki Airport"
+              },
+              "arrival_airport": {
+                "code": "BCN",
+                "name": "Barcelona Airport"
+              },
+              "departure_time": "2027-07-01T06:10",
+              "arrival_time": "2027-07-01T09:05",
+              "duration": 235,
+              "airline": "Norwegian",
+              "airline_code": "D8",
+              "flight_number": "D8 2900"
+            }
+          ],
+          "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20BCN%20from%20HEL%20on%202027-07-01"
+        }
+      ]
+    }
+  }
+}

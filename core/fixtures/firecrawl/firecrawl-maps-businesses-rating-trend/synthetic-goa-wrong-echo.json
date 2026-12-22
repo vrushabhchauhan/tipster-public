@@ -1,0 +1,56 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "firecrawl-maps-businesses-rating-trend",
+    "date": "2026-12-07",
+    "kind": "synthetic",
+    "note": "Written by hand for TIP-317. Not real data: the places, names, feature ids, place ids and counts are made up. Goa (region in): country in, language en, the centre of the Goa box and half its diagonal as the radius. Rating trend that echoes another feature id: SCHEMA_DRIFT."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "firecrawl-maps",
+        "capability": "businesses/rating_trend",
+        "options": {
+          "feature_id": "0x3bbfc0aa00000004:0x1a2b3c4d00000004",
+          "language": "en"
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "provider": "firecrawl-maps",
+            "capability": "businesses/rating_trend",
+            "creditsCost": 10,
+            "data": {
+              "feature_id": "0x3bbfc0aa00000001:0x1a2b3c4d00000001",
+              "months": [
+                {
+                  "month": "2026-11",
+                  "review_count": 4
+                }
+              ],
+              "sample_size": 4
+            }
+          }
+        ]
+      }
+    }
+  }
+}

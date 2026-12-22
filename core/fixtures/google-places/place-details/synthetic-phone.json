@@ -1,0 +1,63 @@
+{
+  "header": {
+    "provider": "google-places",
+    "capability": "place-details",
+    "date": "2026-12-06",
+    "kind": "synthetic",
+    "note": "Synthetic data written by hand for TIP-305. Fictional places. The request is the exact request that the adapter sends. details(\"ChIJ_synthetic_cafe_1\", \"phone\"). The scrubber replaces the phone numbers with [PHONE], so the adapter returns null for them. Tests use inline bodies for real phone forms."
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://places.googleapis.com/v1/places/ChIJ_synthetic_cafe_1?languageCode=en&regionCode=IN",
+    "headers": {
+      "X-Goog-Api-Key": "[REDACTED]",
+      "X-Goog-FieldMask": "id,attributions,displayName,nationalPhoneNumber,internationalPhoneNumber,regularOpeningHours,googleMapsUri"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "id": "ChIJ_synthetic_cafe_1",
+      "displayName": {
+        "text": "Example Filter Coffee House",
+        "languageCode": "en"
+      },
+      "nationalPhoneNumber": "[PHONE]",
+      "internationalPhoneNumber": "[PHONE]",
+      "regularOpeningHours": {
+        "openNow": true,
+        "periods": [
+          {
+            "open": {
+              "day": 0,
+              "hour": 8,
+              "minute": 0
+            },
+            "close": {
+              "day": 0,
+              "hour": 22,
+              "minute": 30
+            }
+          },
+          {
+            "open": {
+              "day": 1,
+              "hour": 8
+            },
+            "close": {
+              "day": 1,
+              "hour": 22,
+              "minute": 30
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 10:30 PM",
+          "Sunday: 8:00 AM – 10:30 PM"
+        ],
+        "nextCloseTime": "2026-12-06T17:00:00Z"
+      },
+      "googleMapsUri": "https://maps.google.com/?cid=1001"
+    }
+  }
+}

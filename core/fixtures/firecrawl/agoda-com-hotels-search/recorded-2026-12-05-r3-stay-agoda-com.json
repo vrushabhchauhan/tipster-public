@@ -1,0 +1,29 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "agoda-com-hotels-search",
+    "date": "2026-12-05",
+    "kind": "recorded",
+    "note": "Recorded by scripts/record-prices.ts (TIP-209) on 2026-12-05. Phase prices, step r3-stay-agoda-com: stays in Bengaluru, 2026-12-21 to 2026-12-23, 2 adults, 1 room. Call 1 of 1, 3 HTTP attempts. Settled cost of the step: 30 credits, 0 searches. Catalogue version 9f0c0c67... (catalog search on 2026-12-05). Scrubbed with scripts/scrub-fixture.ts. 0 high-entropy tokens replaced by OPAQUE-REMOVED-n. The CEO reviews this file before it is committed. Re-scrubbed on 2026-12-21 (TIP-510): the team id in the billing link is removed."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "authorization": "[REDACTED]",
+      "content-type": "application/json",
+      "accept": "application/json"
+    }
+  },
+  "response": {
+    "status": 429,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "success": false,
+      "error": "Rate limit exceeded. Consumed (req/min): 13, Remaining (req/min): 0. Upgrade your plan at https://www.firecrawl.dev/app/t/[REDACTED]/settings?tab=billing for increased rate limits or please retry after 15s, resets at Sat Dec 05 2026 10:31:01 GMT+0000 (Coordinated Universal Time)",
+      "retry_after_seconds": 15
+    }
+  }
+}

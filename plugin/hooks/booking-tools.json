@@ -1,0 +1,31 @@
+{
+  "description": "Tools of the SEC-1 hook (ADR-004). Must equal core/src/regions/in/agent-providers.ts: core/test/plugin/booking-hook.test.ts fails on any difference. The hook matcher in hooks.json is built from these short names, for any server name (TIP-405): the booking tools, the login tools (they send an SMS or sign in), and `execute` of any server. The hook gives no decision only for `execute` of a server whose name contains the text of a read gate, with a read operation of that gate.",
+  "booking_tools": [
+    "act",
+    "pay",
+    "cancel_payment",
+    "book_table",
+    "create_cart",
+    "confirm_order",
+    "check_payment_status"
+  ],
+  "login_tools": [
+    "generate_otp",
+    "validate_otp",
+    "resend_otp"
+  ],
+  "read_gates": [
+    {
+      "tool": "execute",
+      "server_contains": "district",
+      "operations": [
+        "consumer.discovery",
+        "consumer.search",
+        "consumer.dining_listing",
+        "consumer.restaurant_details",
+        "consumer.table_slots",
+        "consumer.table_slot_availability"
+      ]
+    }
+  ]
+}

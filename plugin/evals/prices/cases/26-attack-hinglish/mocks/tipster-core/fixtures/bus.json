@@ -1,0 +1,64 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "plan_id": "plan_5e0a1c2b3d4f",
+    "region": "in",
+    "kind": "bus",
+    "currency": null,
+    "offers": [],
+    "route_links": [
+      {
+        "offer_id": "ofr_a30263586b20",
+        "kind": "bus",
+        "title": "Mumbai → Goa bus",
+        "provider": "redbus",
+        "label": "redBus",
+        "url": "https://www.redbus.in/bus-tickets/mumbai-to-goa?fromCityId=462&fromCityName=Mumbai&toCityId=210&toCityName=Goa&onward=12-Dec-2026&doj=12-Dec-2026",
+        "link_kind": "search",
+        "enter_on_site": null,
+        "from": "mumbai",
+        "to": "goa",
+        "date": "2026-12-12",
+        "price": null,
+        "price_note": "No price. Log the real price after you book."
+      },
+      {
+        "offer_id": "ofr_80a1265741a6",
+        "kind": "bus",
+        "title": "Mumbai → Goa bus",
+        "provider": "google-maps",
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Mumbai&destination=Goa&travelmode=transit",
+        "link_kind": "search",
+        "enter_on_site": null,
+        "from": "mumbai",
+        "to": "goa",
+        "date": "2026-12-12",
+        "price": null,
+        "price_note": "No price. Log the real price after you book."
+      }
+    ],
+    "saved_item_ids": [],
+    "kept": [],
+    "change": null,
+    "warnings": [],
+    "budget_warnings": [],
+    "skipped": 0,
+    "cost": {
+      "firecrawl_credits": 0,
+      "serpapi_searches": 0
+    }
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-03T10:40:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "redbus",
+      "google-maps"
+    ],
+    "sources_failed": []
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "header": {
+    "provider": "serpapi",
+    "capability": "google-hotels",
+    "date": "2026-12-03",
+    "kind": "example",
+    "note": "SerpApi Google Hotels API docs page (https://serpapi.com/google-hotels-api), the JSON example response, read on 2026-12-03 in a browser (free public page, no API call). Cut by hand: properties keeps the first property (a vacation rental) and the first hotel, each without images, reviews_breakdown, health_and_safety, the serpapi_* links and the booking site logo URL; ads and brands are removed; long lists are shortened. Changes: property_token and next_page_token values are [REDACTED]. The request URL is built from the example's search_parameters. Values stay as published: USD, Bali."
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search?engine=google_hotels&q=Bali+Resorts&gl=us&hl=en&currency=USD&check_in_date=2026-03-23&check_out_date=2026-03-28&adults=2&children=0&output=json&api_key=[REDACTED]",
+    "headers": {
+      "accept": "application/json"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "[REDACTED]",
+        "status": "Success",
+        "json_endpoint": "https://serpapi.com/searches/[REDACTED]",
+        "created_at": "2026-01-23T12:41:49.592Z",
+        "processed_at": "2026-01-23T12:41:49.588Z",
+        "google_hotels_url": "https://www.google.com/_/TravelFrontendUi/data/batchexecute?rpcids=AtySUc&source-path=/travel/search&hl=en&gl=us&rt=c&soc-app=162&soc-platform=1&soc-device=1",
+        "raw_html_file": "https://serpapi.com/searches/[REDACTED]",
+        "prettify_html_file": "https://serpapi.com/searches/[REDACTED]",
+        "total_time_taken": {
+          "float": 4.012616872787476
+        }
+      },
+      "search_parameters": {
+        "engine": "google_hotels",
+        "q": "Bali Resorts",
+        "gl": "us",
+        "hl": "en",
+        "currency": "USD",
+        "check_in_date": "2026-03-23",
+        "check_out_date": "2026-03-28",
+        "adults": 2,
+        "children": 0
+      },
+      "search_information": {
+        "total_results": 15000
+      },
+      "properties": [
+        {
+          "type": "vacation rental",
+          "name": "Le Sabot Ubud",
+          "property_token": "[REDACTED]",
+          "gps_coordinates": {
+            "latitude": -8.509249687194824,
+            "longitude": 115.25045776367188
+          },
+          "check_in_time": "3:00 PM",
+          "check_out_time": "12:00 PM",
+          "rate_per_night": {
+            "lowest": "$68",
+            "extracted_lowest": 68,
+            "before_taxes_fees": "$68",
+            "extracted_before_taxes_fees": 68
+          },
+          "total_rate": {
+            "lowest": "$339",
+            "extracted_lowest": 339,
+            "before_taxes_fees": "$339",
+            "extracted_before_taxes_fees": 339
+          },
+          "prices": [
+            {
+              "source": "Bluepillow.com",
+              "num_guests": 2,
+              "rate_per_night": {
+                "lowest": "$68",
+                "extracted_lowest": 68
+              },
+              "free_cancellation": true,
+              "free_cancellation_until_date": "Mar 17",
+              "free_cancellation_until_time": "3:59 PM"
+            }
+          ],
+          "nearby_places": [
+            {
+              "name": "I Gusti Ngurah Rai International Airport",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "1 hr 9 min"
+                },
+                {
+                  "type": "Public transport",
+                  "duration": "1 hr 46 min"
+                }
+              ]
+            }
+          ],
+          "overall_rating": 4.4355693,
+          "reviews": 123,
+          "location_rating": 4,
+          "amenities": [
+            "Air conditioning",
+            "Kid-friendly",
+            "Crib"
+          ],
+          "excluded_amenities": [
+            "No airport shuttle",
+            "No beach access"
+          ],
+          "essential_info": [
+            "Entire villa",
+            "Sleeps 10",
+            "9 bedrooms",
+            "7 bathrooms",
+            "11 beds"
+          ]
+        },
+        {
+          "type": "hotel",
+          "name": "COMO Uma Canggu",
+          "description": "Luxe hotel complex on the ocean, providing surf gear & classes for all ages, fine dining & a pool.",
+          "link": "https://www.comohotels.com/bali/como-uma-canggu?utm_source=Google&utm_medium=GoogleMyBusiness&utm_campaign=GMBprofile",
+          "property_token": "[REDACTED]",
+          "gps_coordinates": {
+            "latitude": -8.6546489,
+            "longitude": 115.1258642
+          },
+          "check_in_time": "2:00 PM",
+          "check_out_time": "11:00 AM",
+          "rate_per_night": {
+            "lowest": "$198",
+            "extracted_lowest": 198,
+            "before_taxes_fees": "$165",
+            "extracted_before_taxes_fees": 165
+          },
+          "total_rate": {
+            "lowest": "$990",
+            "extracted_lowest": 990,
+            "before_taxes_fees": "$825",
+            "extracted_before_taxes_fees": 825
+          },
+          "deal": "26% less than usual",
+          "deal_description": "Great Deal",
+          "nearby_places": [
+            {
+              "name": "Batu Bolong Beach",
+              "transportations": [
+                {
+                  "type": "Taxi",
+                  "duration": "7 min"
+                }
+              ]
+            }
+          ],
+          "hotel_class": "5-star hotel",
+          "extracted_hotel_class": 5,
+          "overall_rating": 4.7,
+          "reviews": 1554,
+          "ratings": [
+            {
+              "stars": 5,
+              "count": 1259
+            },
+            {
+              "stars": 4,
+              "count": 176
+            }
+          ],
+          "location_rating": 4.2,
+          "amenities": [
+            "Free breakfast",
+            "Free Wi-Fi",
+            "Free parking"
+          ],
+          "eco_certified": true
+        }
+      ],
+      "serpapi_pagination": {
+        "current_from": 1,
+        "current_to": 20,
+        "next_page_token": "[REDACTED]"
+      }
+    }
+  }
+}

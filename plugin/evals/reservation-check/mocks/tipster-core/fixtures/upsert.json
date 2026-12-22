@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "change": {
+      "trip_id": "trp_emey2uauqeim",
+      "version": 4,
+      "summary": "Added 'Blue Door Story' as booked."
+    },
+    "changed": true,
+    "subject_id": "itm_uq2i6i2iyuqu"
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-07T10:00:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "ledger"
+    ],
+    "sources_failed": []
+  }
+}

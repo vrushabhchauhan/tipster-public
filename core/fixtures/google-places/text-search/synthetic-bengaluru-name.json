@@ -1,0 +1,77 @@
+{
+  "header": {
+    "provider": "google-places",
+    "capability": "text-search",
+    "date": "2026-12-06",
+    "kind": "synthetic",
+    "note": "Synthetic data written by hand for TIP-305. Fictional places. The request is the exact request that the adapter sends. search(\"Example Filter Coffee House\", bengaluru). Rows: the match inside the box, then a place with the same name in Mumbai."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://places.googleapis.com/v1/places:searchText",
+    "headers": {
+      "X-Goog-Api-Key": "[REDACTED]",
+      "X-Goog-FieldMask": "places.id,places.attributions,places.displayName,places.formattedAddress,places.location,places.types,places.businessStatus,places.googleMapsUri"
+    },
+    "body": {
+      "pageSize": 5,
+      "languageCode": "en",
+      "regionCode": "IN",
+      "locationBias": {
+        "rectangle": {
+          "low": {
+            "latitude": 12.8334905,
+            "longitude": 77.4598797
+          },
+          "high": {
+            "latitude": 13.1426196,
+            "longitude": 77.7840639
+          }
+        }
+      },
+      "textQuery": "Example Filter Coffee House, Bengaluru"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "places": [
+        {
+          "id": "ChIJ_synthetic_cafe_1",
+          "displayName": {
+            "text": "Example Filter Coffee House",
+            "languageCode": "en"
+          },
+          "formattedAddress": "1 Example Road, Indiranagar, Bengaluru, Karnataka 560038, India",
+          "types": [
+            "cafe",
+            "establishment"
+          ],
+          "businessStatus": "OPERATIONAL",
+          "googleMapsUri": "https://maps.google.com/?cid=1001",
+          "location": {
+            "latitude": 12.9719,
+            "longitude": 77.6412
+          }
+        },
+        {
+          "id": "ChIJ_synthetic_cafe_6",
+          "displayName": {
+            "text": "Example Filter Coffee House",
+            "languageCode": "en"
+          },
+          "formattedAddress": "6 Demo Road, Andheri, Mumbai, Maharashtra 400053, India",
+          "types": [
+            "cafe"
+          ],
+          "businessStatus": "OPERATIONAL",
+          "googleMapsUri": "https://maps.google.com/?cid=1006",
+          "location": {
+            "latitude": 19.1136,
+            "longitude": 72.8697
+          }
+        }
+      ]
+    }
+  }
+}

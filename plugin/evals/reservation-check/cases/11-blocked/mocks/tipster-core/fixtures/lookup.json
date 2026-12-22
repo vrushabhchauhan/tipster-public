@@ -1,0 +1,23 @@
+{
+  "ok": false,
+  "partial": false,
+  "data": null,
+  "errors": [
+    {
+      "code": "LIVE_CALL_BLOCKED",
+      "source": "google_places:text_search",
+      "message": "Live calls are off, so Google was not called. The Live prices setting turns them on.",
+      "retryable": false
+    }
+  ],
+  "meta": {
+    "fetched_at": "2026-12-07T10:00:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [],
+    "sources_failed": [
+      "google_places:text_search"
+    ],
+    "warnings": []
+  }
+}

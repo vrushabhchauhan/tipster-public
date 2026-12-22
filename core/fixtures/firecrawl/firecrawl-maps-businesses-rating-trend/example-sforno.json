@@ -1,0 +1,80 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "firecrawl-maps-businesses-rating-trend",
+    "date": "2026-12-07",
+    "kind": "example",
+    "note": "Firecrawl library example /examples/firecrawl-maps/businesses/rating_trend.json (catalogue 4f40988d), read with the free catalog search on 2026-12-07. The request options are the catalog 'Execute' example. The body is as published (sample of 50 reviews, 2 months). The wrapper follows the TIP-202 notes, and creditsCost 10 is the budget upper bound (unverified until TIP-311)."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "firecrawl-maps",
+        "capability": "businesses/rating_trend",
+        "options": {
+          "feature_id": "0x8085817d587624ef:0x311117103b5ecadf"
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "provider": "firecrawl-maps",
+            "capability": "businesses/rating_trend",
+            "creditsCost": 10,
+            "data": {
+              "feature_id": "0x8085817d587624ef:0x311117103b5ecadf",
+              "months": [
+                {
+                  "average_rating": 4.230769230769231,
+                  "month": "2026-09",
+                  "owner_responses": 2,
+                  "review_count": 13
+                },
+                {
+                  "average_rating": 4.378378378378378,
+                  "month": "2026-08",
+                  "owner_responses": 2,
+                  "review_count": 37
+                }
+              ],
+              "observed_at_ms": 1789012800000,
+              "sample_oldest_published_at_ms": 1786650077649,
+              "sample_size": 50,
+              "source_url": "https://maps.firecrawl.dev/place/0x8085817d587624ef%3A0x311117103b5ecadf",
+              "summary": {
+                "owner_response_rate": 0.08,
+                "owner_responses": 4,
+                "sample_average_rating": 4.34,
+                "sample_histogram": {
+                  "1": 4,
+                  "2": 2,
+                  "3": 2,
+                  "4": 7,
+                  "5": 35
+                },
+                "sample_size": 50,
+                "with_text": 36
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

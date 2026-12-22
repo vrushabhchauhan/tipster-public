@@ -1,0 +1,106 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "booking-com-hotels-search",
+    "date": "2026-12-03",
+    "kind": "synthetic",
+    "note": "Written by hand for TIP-205. Not real data. The names, ids and prices are fictional. A hostel search (filter ht_id=203) with one dormitory row: two beds at a per-bed unit price. Whether the price is per bed or per party is not clear, so the basis is unknown."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "booking-com",
+        "capability": "hotels/search",
+        "options": {
+          "dest_id": -2092174,
+          "dest_type": "city",
+          "checkin": "2026-12-12",
+          "checkout": "2026-12-15",
+          "adults": 2,
+          "rooms": 1,
+          "currency": "INR",
+          "sort": "price",
+          "rows": 10,
+          "lang": "en",
+          "filters": "ht_id=203"
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "provider": "booking-com",
+            "capability": "hotels/search",
+            "data": {
+              "adults": 2,
+              "checkin": "2026-12-12",
+              "checkout": "2026-12-15",
+              "children_ages": [],
+              "count": 3,
+              "currency": "INR",
+              "dest_id": -2092174,
+              "dest_type": "CITY",
+              "nights": 3,
+              "observed_at_ms": 1796291700000,
+              "offset": 0,
+              "rooms": 1,
+              "rows": 10,
+              "sort": "price",
+              "results": [
+                {
+                  "accommodation_type_id": 203,
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": true,
+                  "hotel_id": 9100041,
+                  "is_closed": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "name": "Bandra Backpackers Hostel",
+                  "price": {
+                    "amount": 1500,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_including_excluded_charges": {
+                    "amount": 1770,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "recommended_units": [
+                    {
+                      "occupancy": 1,
+                      "quantity": 2,
+                      "price_per_unit": {
+                        "amount": 750,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "room_name": "Bed in 6-Bed Mixed Dormitory Room"
+                    }
+                  ],
+                  "review_score": 8.8,
+                  "url": "https://www.booking.com/hotel/in/bandra-backpackers-hostel.html"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

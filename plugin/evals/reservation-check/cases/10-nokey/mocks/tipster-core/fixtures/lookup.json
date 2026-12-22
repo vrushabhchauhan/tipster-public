@@ -1,0 +1,23 @@
+{
+  "ok": false,
+  "partial": false,
+  "data": null,
+  "errors": [
+    {
+      "code": "AUTH_MISSING",
+      "source": "google_places:text_search",
+      "message": "No Google Places API key is set. Add your Google Places API key in the Tipster plugin settings (Google Places API key), then restart Claude Code. The health tool shows whether the key is set. Never paste a key into the chat.",
+      "retryable": false
+    }
+  ],
+  "meta": {
+    "fetched_at": "2026-12-07T10:00:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [],
+    "sources_failed": [
+      "google_places:text_search"
+    ],
+    "warnings": []
+  }
+}

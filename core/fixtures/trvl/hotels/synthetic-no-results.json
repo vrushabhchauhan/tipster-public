@@ -1,0 +1,37 @@
+{
+  "header": {
+    "provider": "trvl",
+    "capability": "hotels",
+    "date": "2026-12-04",
+    "kind": "synthetic",
+    "note": "Written by hand: a valid empty search. trvl writes a Go nil list as null."
+  },
+  "request": {
+    "command": "trvl",
+    "args": [
+      "hotels",
+      "Goa, India",
+      "--checkin",
+      "2026-12-12",
+      "--checkout",
+      "2026-12-15",
+      "--guests",
+      "2",
+      "--currency",
+      "INR",
+      "--sort",
+      "cheapest",
+      "--enrich-rooms=false",
+      "--format",
+      "json"
+    ]
+  },
+  "response": {
+    "exit_code": 0,
+    "stdout": {
+      "success": true,
+      "count": 0,
+      "hotels": null
+    }
+  }
+}

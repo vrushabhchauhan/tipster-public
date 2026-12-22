@@ -1,0 +1,45 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "booking-com-hotels-search",
+    "date": "2026-12-03",
+    "kind": "synthetic",
+    "note": "Written by hand for TIP-205. Not real data. The names, ids and prices are fictional. HTTP 500 with the Firecrawl error body."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "booking-com",
+        "capability": "hotels/search",
+        "options": {
+          "dest_id": -2092174,
+          "dest_type": "city",
+          "checkin": "2026-12-12",
+          "checkout": "2026-12-15",
+          "adults": 2,
+          "rooms": 1,
+          "currency": "INR",
+          "sort": "price",
+          "rows": 10,
+          "lang": "en"
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": false,
+      "error": "Internal server error"
+    }
+  }
+}

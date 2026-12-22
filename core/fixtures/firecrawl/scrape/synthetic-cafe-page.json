@@ -1,0 +1,40 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "scrape",
+    "date": "2026-12-01",
+    "kind": "synthetic",
+    "note": "Hand-written example for the replay harness test. The page and the response shape are made up. Do not use it for accuracy checks."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "url": "https://cafe.example.com/menu",
+      "formats": [
+        "markdown"
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "markdown": "# Example Cafe\n\nFilter coffee and masala dosa. Contact: hello@example.com.",
+        "metadata": {
+          "title": "Example Cafe menu",
+          "sourceURL": "https://cafe.example.com/menu",
+          "statusCode": 200
+        }
+      }
+    }
+  }
+}

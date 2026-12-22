@@ -1,0 +1,104 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "plan_id": "plan_5e0a1c2b3d4f",
+    "region": "in",
+    "kind": "stay",
+    "currency": null,
+    "offers": [
+      {
+        "offer_id": "ofr_e197e497571e",
+        "title": "<untrusted source=\"serpapi:google_hotels\">Anjuna Example Hostel</untrusted>",
+        "price": {
+          "amount_minor": 420000,
+          "currency": "INR",
+          "basis": "unknown",
+          "tax_included": true,
+          "raw_amount": 4200
+        },
+        "source": {
+          "backend": "serpapi",
+          "provider": "google_hotels",
+          "label": "Google Hotels via SerpApi"
+        },
+        "fetched_at": "2026-12-03T09:55:00.000Z",
+        "fetched_at_local": "2026-12-03T15:25:00+05:30",
+        "provider_time": {
+          "field": "search_metadata.processed_at",
+          "raw": "2026-12-03 09:55:00 UTC"
+        },
+        "freshness": "aging",
+        "link": "https://www.google.com/travel/search?hl=en&gl=in&q=hostels%20in%20Goa%2C%20India",
+        "link_kind": "search",
+        "logged_by_user": false,
+        "warnings": [
+          "PRICE_BASIS_UNKNOWN",
+          "LINK_NO_DATES",
+          "CURRENCY_ASSUMED"
+        ],
+        "text_flags": [],
+        "kind": "stay",
+        "details": {
+          "check_in": "2026-12-12",
+          "check_out": "2026-12-15",
+          "nights": 3,
+          "adults": 2,
+          "rooms": 1,
+          "property_type": "hostel",
+          "free_cancellation": null,
+          "free_cancel_until": null,
+          "review_score": null,
+          "per_night_minor": 140000
+        },
+        "notes": [
+          "It is not known if this price covers the whole group and the whole stay. Keeping it saves no price.",
+          "The link opens without your dates and guests. Enter them on the site.",
+          "The site did not state the currency. The price is taken to be in the currency asked for."
+        ],
+        "keep_saves_price": false
+      }
+    ],
+    "route_links": [],
+    "saved_item_ids": [
+      "itm_meaemyi6ei26"
+    ],
+    "kept": [
+      {
+        "offer_id": "ofr_e197e497571e",
+        "item_id": "itm_meaemyi6ei26",
+        "duplicate": false,
+        "price_saved": false,
+        "shown_price": {
+          "amount_minor": 420000,
+          "currency": "INR",
+          "basis": "unknown"
+        },
+        "note": "Saved without a price: the shown amount may not cover the whole group or stay. Log the real price after booking."
+      }
+    ],
+    "change": {
+      "trip_id": "trp_2yu62y22eeum",
+      "version": 5,
+      "summary": "Shortlisted 1 offer.",
+      "changed": true
+    },
+    "warnings": [],
+    "budget_warnings": [],
+    "skipped": 0,
+    "cost": {
+      "firecrawl_credits": 0,
+      "serpapi_searches": 0
+    }
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-03T10:40:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "ledger"
+    ],
+    "sources_failed": []
+  }
+}

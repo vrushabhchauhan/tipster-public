@@ -1,0 +1,95 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "firecrawl-maps-businesses-search",
+    "date": "2026-12-07",
+    "kind": "example",
+    "note": "Firecrawl library example /examples/firecrawl-maps/businesses/search.json (catalogue 4f40988d), read with the free catalog search on 2026-12-07. The request options are the catalog 'Execute' example. The library copy is cut off inside the third place, so only the first 2 of the 20 places are here. Fields left out: address_lines, editorial_summary, opening_hours, phone, phone_e164, price_level, website. The wrapper {success, data: {alexandria: [{success, provider, capability, creditsCost, data}]}} follows the TIP-202 notes, and creditsCost 10 is the budget upper bound (unverified until TIP-311)."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "firecrawl-maps",
+        "capability": "businesses/search",
+        "options": {
+          "latitude": 37.7749,
+          "longitude": -122.4194,
+          "query": "pizza San Francisco"
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "provider": "firecrawl-maps",
+            "capability": "businesses/search",
+            "creditsCost": 10,
+            "data": {
+              "count": 20,
+              "dropped_outside_area": 0,
+              "has_more": true,
+              "next_cursor": "20",
+              "observed_at_ms": 1792847996865,
+              "query": "pizza San Francisco",
+              "results": [
+                {
+                  "address": "1570 Stockton St, San Francisco, CA 94133",
+                  "business_status": "operational",
+                  "categories": [
+                    "Pizza restaurant",
+                    "Italian restaurant"
+                  ],
+                  "feature_id": "0x808580f112dc711d:0xbfb3fcde3487fb40",
+                  "latitude": 37.8003815,
+                  "longitude": -122.4090457,
+                  "maps_url": "https://maps.firecrawl.dev/place/0x808580f112dc711d%3A0xbfb3fcde3487fb40",
+                  "name": "Tony's Pizza Napoletana",
+                  "name_match": "none",
+                  "place_id": "ChIJHXHcEvGAhYARQPuHNN78s78",
+                  "rating": 4.5,
+                  "review_count": 10797,
+                  "timezone": "America/Los_Angeles"
+                },
+                {
+                  "address": "514 Octavia St, San Francisco, CA 94102",
+                  "business_status": "operational",
+                  "categories": [
+                    "Pizza restaurant",
+                    "Neapolitan restaurant",
+                    "Italian restaurant",
+                    "Pizza Takeout"
+                  ],
+                  "feature_id": "0x8085817d587624ef:0x311117103b5ecadf",
+                  "latitude": 37.7769588,
+                  "longitude": -122.424522,
+                  "maps_url": "https://maps.firecrawl.dev/place/0x8085817d587624ef%3A0x311117103b5ecadf",
+                  "name": "Sforno Pizzeria Napoletana",
+                  "name_match": "none",
+                  "place_id": "ChIJ7yR2WH2BhYAR38peOxAXETE",
+                  "rating": 4.6,
+                  "review_count": 363,
+                  "timezone": "America/Los_Angeles"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

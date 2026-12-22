@@ -1,0 +1,493 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "flights-google-com-flights-search-flights",
+    "date": "2026-12-03",
+    "kind": "synthetic",
+    "note": "Fault case, written by hand for an error-path test. Not real data. Row 1 is valid (4599.5). The other rows have no price, a null price, 0, a negative price, USD, a price above the limit, a price as text, a bad airline code, a day that does not exist and a duration over 7 days. Each one is dropped and counted in skipped."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "flights-google-com",
+        "capability": "flights/search_flights",
+        "options": {
+          "origin": "BOM",
+          "destination": "GOI",
+          "departure_date": "2026-12-12",
+          "adults": 2,
+          "children": 0,
+          "infants_on_lap": 0,
+          "cabin_class": "economy",
+          "currency": "INR",
+          "market": "IN",
+          "limit": 10
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "provider": "flights-google-com",
+            "capability": "flights/search_flights",
+            "data": {
+              "available_results": 17,
+              "baggage_policies": [],
+              "continuation": null,
+              "coverage": "first_results_page",
+              "flights": [
+                {
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": 1
+                  },
+                  "destination": "GOI",
+                  "duration_minutes": 75,
+                  "group": "top",
+                  "origin": "BOM",
+                  "price": {
+                    "amount": 4599.5,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A320neo",
+                      "airline": "QP",
+                      "airline_name": "Akasa Air",
+                      "arrival_local": "2026-12-12T14:20:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-12T13:05:00",
+                      "destination": "GOI",
+                      "duration_minutes": 75,
+                      "flight_number": "1101",
+                      "origin": "BOM"
+                    }
+                  ],
+                  "stops": 0,
+                  "selection": [
+                    {
+                      "airline": "QP",
+                      "departure_date": "2026-12-12",
+                      "destination": "GOI",
+                      "flight_number": "1101",
+                      "origin": "BOM"
+                    }
+                  ]
+                },
+                {
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": 1
+                  },
+                  "destination": "GOI",
+                  "duration_minutes": 75,
+                  "group": "top",
+                  "origin": "BOM",
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A320neo",
+                      "airline": "AI",
+                      "airline_name": "Air India",
+                      "arrival_local": "2026-12-12T09:55:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-12T08:40:00",
+                      "destination": "GOI",
+                      "duration_minutes": 75,
+                      "flight_number": "2621",
+                      "origin": "BOM"
+                    }
+                  ],
+                  "stops": 0,
+                  "selection": [
+                    {
+                      "airline": "AI",
+                      "departure_date": "2026-12-12",
+                      "destination": "GOI",
+                      "flight_number": "2621",
+                      "origin": "BOM"
+                    }
+                  ]
+                },
+                {
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": 1
+                  },
+                  "destination": "GOI",
+                  "duration_minutes": 75,
+                  "group": "top",
+                  "origin": "BOM",
+                  "price": null,
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A320neo",
+                      "airline": "6E",
+                      "airline_name": "IndiGo",
+                      "arrival_local": "2026-12-12T07:25:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-12T06:10:00",
+                      "destination": "GOI",
+                      "duration_minutes": 75,
+                      "flight_number": "5341",
+                      "origin": "BOM"
+                    }
+                  ],
+                  "stops": 0,
+                  "selection": [
+                    {
+                      "airline": "6E",
+                      "departure_date": "2026-12-12",
+                      "destination": "GOI",
+                      "flight_number": "5341",
+                      "origin": "BOM"
+                    }
+                  ]
+                },
+                {
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": 1
+                  },
+                  "destination": "GOI",
+                  "duration_minutes": 75,
+                  "group": "top",
+                  "origin": "BOM",
+                  "price": {
+                    "amount": 0,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A320neo",
+                      "airline": "6E",
+                      "airline_name": "IndiGo",
+                      "arrival_local": "2026-12-12T07:25:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-12T06:10:00",
+                      "destination": "GOI",
+                      "duration_minutes": 75,
+                      "flight_number": "5341",
+                      "origin": "BOM"
+                    }
+                  ],
+                  "stops": 0,
+                  "selection": [
+                    {
+                      "airline": "6E",
+                      "departure_date": "2026-12-12",
+                      "destination": "GOI",
+                      "flight_number": "5341",
+                      "origin": "BOM"
+                    }
+                  ]
+                },
+                {
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": 1
+                  },
+                  "destination": "GOI",
+                  "duration_minutes": 75,
+                  "group": "top",
+                  "origin": "BOM",
+                  "price": {
+                    "amount": -500,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A320neo",
+                      "airline": "6E",
+                      "airline_name": "IndiGo",
+                      "arrival_local": "2026-12-12T07:25:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-12T06:10:00",
+                      "destination": "GOI",
+                      "duration_minutes": 75,
+                      "flight_number": "5341",
+                      "origin": "BOM"
+                    }
+                  ],
+                  "stops": 0,
+                  "selection": [
+                    {
+                      "airline": "6E",
+                      "departure_date": "2026-12-12",
+                      "destination": "GOI",
+                      "flight_number": "5341",
+                      "origin": "BOM"
+                    }
+                  ]
+                },
+                {
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": 1
+                  },
+                  "destination": "GOI",
+                  "duration_minutes": 75,
+                  "group": "top",
+                  "origin": "BOM",
+                  "price": {
+                    "amount": 120,
+                    "currency": "USD"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A320neo",
+                      "airline": "6E",
+                      "airline_name": "IndiGo",
+                      "arrival_local": "2026-12-12T07:25:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-12T06:10:00",
+                      "destination": "GOI",
+                      "duration_minutes": 75,
+                      "flight_number": "5341",
+                      "origin": "BOM"
+                    }
+                  ],
+                  "stops": 0,
+                  "selection": [
+                    {
+                      "airline": "6E",
+                      "departure_date": "2026-12-12",
+                      "destination": "GOI",
+                      "flight_number": "5341",
+                      "origin": "BOM"
+                    }
+                  ]
+                },
+                {
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": 1
+                  },
+                  "destination": "GOI",
+                  "duration_minutes": 75,
+                  "group": "top",
+                  "origin": "BOM",
+                  "price": {
+                    "amount": 1000000000000,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A320neo",
+                      "airline": "6E",
+                      "airline_name": "IndiGo",
+                      "arrival_local": "2026-12-12T07:25:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-12T06:10:00",
+                      "destination": "GOI",
+                      "duration_minutes": 75,
+                      "flight_number": "5341",
+                      "origin": "BOM"
+                    }
+                  ],
+                  "stops": 0,
+                  "selection": [
+                    {
+                      "airline": "6E",
+                      "departure_date": "2026-12-12",
+                      "destination": "GOI",
+                      "flight_number": "5341",
+                      "origin": "BOM"
+                    }
+                  ]
+                },
+                {
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": 1
+                  },
+                  "destination": "GOI",
+                  "duration_minutes": 75,
+                  "group": "top",
+                  "origin": "BOM",
+                  "price": {
+                    "amount": "4599",
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A320neo",
+                      "airline": "6E",
+                      "airline_name": "IndiGo",
+                      "arrival_local": "2026-12-12T07:25:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-12T06:10:00",
+                      "destination": "GOI",
+                      "duration_minutes": 75,
+                      "flight_number": "5341",
+                      "origin": "BOM"
+                    }
+                  ],
+                  "stops": 0,
+                  "selection": [
+                    {
+                      "airline": "6E",
+                      "departure_date": "2026-12-12",
+                      "destination": "GOI",
+                      "flight_number": "5341",
+                      "origin": "BOM"
+                    }
+                  ]
+                },
+                {
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": 1
+                  },
+                  "destination": "GOI",
+                  "duration_minutes": 75,
+                  "group": "top",
+                  "origin": "BOM",
+                  "price": {
+                    "amount": 4599,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A320neo",
+                      "airline": "Indigo",
+                      "airline_name": "IndiGo",
+                      "arrival_local": "2026-12-12T07:25:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-12T06:10:00",
+                      "destination": "GOI",
+                      "duration_minutes": 75,
+                      "flight_number": "5341",
+                      "origin": "BOM"
+                    }
+                  ],
+                  "stops": 0,
+                  "selection": [
+                    {
+                      "airline": "Indigo",
+                      "departure_date": "2026-12-12",
+                      "destination": "GOI",
+                      "flight_number": "5341",
+                      "origin": "BOM"
+                    }
+                  ]
+                },
+                {
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": 1
+                  },
+                  "destination": "GOI",
+                  "duration_minutes": 75,
+                  "group": "top",
+                  "origin": "BOM",
+                  "price": {
+                    "amount": 4599,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A320neo",
+                      "airline": "6E",
+                      "airline_name": "IndiGo",
+                      "arrival_local": "2026-02-30T07:25:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-02-30T06:10:00",
+                      "destination": "GOI",
+                      "duration_minutes": 75,
+                      "flight_number": "5341",
+                      "origin": "BOM"
+                    }
+                  ],
+                  "stops": 0,
+                  "selection": [
+                    {
+                      "airline": "6E",
+                      "departure_date": "2026-02-30",
+                      "destination": "GOI",
+                      "flight_number": "5341",
+                      "origin": "BOM"
+                    }
+                  ]
+                },
+                {
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": 1
+                  },
+                  "destination": "GOI",
+                  "duration_minutes": 20000,
+                  "group": "top",
+                  "origin": "BOM",
+                  "price": {
+                    "amount": 4599,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A320neo",
+                      "airline": "UK",
+                      "airline_name": "Example Air",
+                      "arrival_local": "2026-12-12T07:25:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-12T06:10:00",
+                      "destination": "GOI",
+                      "duration_minutes": 75,
+                      "flight_number": "811",
+                      "origin": "BOM"
+                    }
+                  ],
+                  "stops": 0,
+                  "selection": [
+                    {
+                      "airline": "UK",
+                      "departure_date": "2026-12-12",
+                      "destination": "GOI",
+                      "flight_number": "811",
+                      "origin": "BOM"
+                    }
+                  ]
+                }
+              ],
+              "notices": [],
+              "observed_at_ms": 1796291700000,
+              "price_scope": "one_way_total",
+              "query": {},
+              "returned": 11,
+              "search_url": "https://www.google.com/travel/flights?hl=en&gl=IN&curr=INR",
+              "selected_outbound": null,
+              "stage": "one_way",
+              "truncated": false,
+              "skipped_results": 0
+            }
+          }
+        ]
+      }
+    }
+  }
+}

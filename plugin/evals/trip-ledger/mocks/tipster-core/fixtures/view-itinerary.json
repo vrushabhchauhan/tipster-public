@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "view": "itinerary",
+    "format": "markdown",
+    "text": "Itinerary: Goa trip (Goa, 2026-12-19 to 2026-12-21)\n\n2026-12-19\n- 20:00 Baga beach shack dinner (reservation) · idea\n- Flights (travel, flight) · pending\n- Anjuna hostel (stay) · shortlisted\n- Cab to the airport (travel, car) · idea\n\n2026-12-20\n- 20:30 Thalassa dinner (reservation) · pending\n- Baga water sports (activity) · idea\n- Dudhsagar trip (activity) · shortlisted\n\n2026-12-21\n- Train back to Mumbai (travel, train) · shortlisted · tell me the price after you book\n- Sunset cruise (activity) · booked, payment due\n\nUnscheduled\n- Scooter rental (other) · pending"
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-02T04:32:09.635Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "ledger"
+    ],
+    "sources_failed": []
+  }
+}

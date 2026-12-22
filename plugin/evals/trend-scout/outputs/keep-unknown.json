@@ -1,0 +1,22 @@
+{
+  "ok": false,
+  "partial": false,
+  "data": null,
+  "errors": [
+    {
+      "code": "NOT_FOUND",
+      "source": "trend_scout",
+      "message": "A kept id was not shown under this plan_id in the last 2 hours, or it cannot be kept. Nothing was written. Search again, then keep.",
+      "retryable": false
+    }
+  ],
+  "meta": {
+    "fetched_at": "2026-12-07T10:00:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [],
+    "sources_failed": [
+      "trend_scout"
+    ]
+  }
+}

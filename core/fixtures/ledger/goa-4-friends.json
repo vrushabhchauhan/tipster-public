@@ -1,0 +1,110 @@
+{
+  "header": {
+    "kind": "synthetic",
+    "date": "2026-12-01",
+    "note": "Hand-written J2 trip (ADR-002 §10, TIP-107). Fictional names. The J2 items (Flights, Anjuna hostel) plus 3 pending and 2 idea items. Links use example.com. The provider name is made up."
+  },
+  "trip": {
+    "schema_version": 1,
+    "id": "trp_goa4friends1",
+    "version": 1,
+    "name": "Goa trip",
+    "destination": "Goa",
+    "start": "2026-12-19",
+    "end": "2026-12-21",
+    "currency": "INR",
+    "created_at": "2026-12-01T07:00:00.000Z",
+    "updated_at": "2026-12-01T07:07:00.000Z",
+    "members": [
+      { "id": "mem_asha0001", "display_name": "Asha" },
+      { "id": "mem_rohan001", "display_name": "Rohan" },
+      { "id": "mem_meera001", "display_name": "Meera" },
+      { "id": "mem_kabir001", "display_name": "Kabir" }
+    ],
+    "items": [
+      {
+        "id": "itm_flights00001",
+        "type": "travel",
+        "travel_mode": "flight",
+        "title": "Flights",
+        "date": "2026-12-19",
+        "time": "06:10",
+        "status": "paid",
+        "price": { "amount_minor": 960000, "currency": "INR", "source": "logged", "logged_at": "2026-12-01T07:01:00.000Z" },
+        "payer_id": "mem_asha0001",
+        "split": { "mode": "equal", "members": ["mem_asha0001", "mem_rohan001", "mem_meera001", "mem_kabir001"] },
+        "created_at": "2026-12-01T07:01:00.000Z",
+        "updated_at": "2026-12-01T07:01:00.000Z"
+      },
+      {
+        "id": "itm_hostel000001",
+        "type": "stay",
+        "title": "Anjuna hostel",
+        "date": "2026-12-19",
+        "status": "paid",
+        "price": { "amount_minor": 420000, "currency": "INR", "source": "logged", "logged_at": "2026-12-01T07:02:00.000Z" },
+        "payer_id": "mem_rohan001",
+        "split": { "mode": "equal", "members": ["mem_asha0001", "mem_rohan001", "mem_meera001", "mem_kabir001"] },
+        "created_at": "2026-12-01T07:02:00.000Z",
+        "updated_at": "2026-12-01T07:02:00.000Z"
+      },
+      {
+        "id": "itm_train0000001",
+        "type": "travel",
+        "travel_mode": "train",
+        "title": "Train back to Mumbai",
+        "date": "2026-12-21",
+        "time": "21:15",
+        "status": "pending",
+        "created_at": "2026-12-01T07:03:00.000Z",
+        "updated_at": "2026-12-01T07:03:00.000Z"
+      },
+      {
+        "id": "itm_dinner000001",
+        "type": "reservation",
+        "title": "Dinner at the beach shack",
+        "date": "2026-12-20",
+        "time": "20:30",
+        "status": "pending",
+        "link": "https://example.com/beach-shack",
+        "created_at": "2026-12-01T07:04:00.000Z",
+        "updated_at": "2026-12-01T07:04:00.000Z"
+      },
+      {
+        "id": "itm_scooter00001",
+        "type": "other",
+        "title": "Scooter rental",
+        "status": "pending",
+        "price": {
+          "amount_minor": 120000,
+          "currency": "INR",
+          "source": "fetched",
+          "provider": "Example Rentals",
+          "fetched_at": "2026-12-01T08:35:00.000Z"
+        },
+        "created_at": "2026-12-01T07:05:00.000Z",
+        "updated_at": "2026-12-01T07:05:00.000Z"
+      },
+      {
+        "id": "itm_cruise000001",
+        "type": "activity",
+        "title": "Sunset cruise",
+        "date": "2026-12-20",
+        "time": "17:30",
+        "status": "idea",
+        "created_at": "2026-12-01T07:06:00.000Z",
+        "updated_at": "2026-12-01T07:06:00.000Z"
+      },
+      {
+        "id": "itm_spice0000001",
+        "type": "activity",
+        "title": "Spice plantation visit",
+        "status": "idea",
+        "link": "https://example.com/spice-farm",
+        "created_at": "2026-12-01T07:07:00.000Z",
+        "updated_at": "2026-12-01T07:07:00.000Z"
+      }
+    ],
+    "history": []
+  }
+}

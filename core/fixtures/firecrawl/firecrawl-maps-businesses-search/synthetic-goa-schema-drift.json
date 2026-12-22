@@ -1,0 +1,57 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "firecrawl-maps-businesses-search",
+    "date": "2026-12-07",
+    "kind": "synthetic",
+    "note": "Written by hand for TIP-317. Not real data: the places, names, feature ids, place ids and counts are made up. Goa (region in): country in, language en, the centre of the Goa box and half its diagonal as the radius. Category search \"beach shacks\" whose results field is not a list: SCHEMA_DRIFT."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "firecrawl-maps",
+        "capability": "businesses/search",
+        "options": {
+          "query": "beach shacks in Goa",
+          "country": "in",
+          "language": "en",
+          "latitude": 15.2768473,
+          "longitude": 74.00585755,
+          "radius_km": 68.2,
+          "limit": 20,
+          "include_opening_hours": false
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "provider": "firecrawl-maps",
+            "capability": "businesses/search",
+            "creditsCost": 10,
+            "data": {
+              "results": {
+                "not": "a list"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

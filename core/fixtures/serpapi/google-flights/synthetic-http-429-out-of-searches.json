@@ -1,0 +1,25 @@
+{
+  "header": {
+    "provider": "serpapi",
+    "capability": "google-flights",
+    "date": "2026-12-03",
+    "kind": "synthetic",
+    "note": "Written by hand for a TIP-213 contract test. Not real data. Fault case. HTTP 429 that says that no searches are left: BUDGET_EXCEEDED, not retried. The wording is (unverified)."
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search?engine=google_flights&departure_id=BOM&arrival_id=GOI&outbound_date=2026-12-12&type=2&adults=2&children=0&infants_on_lap=0&travel_class=1&currency=INR&gl=in&hl=en&output=json&api_key=[REDACTED]",
+    "headers": {
+      "accept": "application/json"
+    }
+  },
+  "response": {
+    "status": 429,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "error": "Your account has run out of searches."
+    }
+  }
+}

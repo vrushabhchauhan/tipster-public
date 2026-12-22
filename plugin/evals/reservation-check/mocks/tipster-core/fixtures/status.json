@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "change": {
+      "trip_id": "trp_emey2uauqeim",
+      "version": 5,
+      "summary": "Marked 'Example Filter Coffee House' booked."
+    },
+    "changed": true,
+    "subject_id": "itm_yiyy6eqqiuyi"
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-07T10:00:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "ledger"
+    ],
+    "sources_failed": []
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "firecrawl-maps-businesses-search",
+    "date": "2026-12-07",
+    "kind": "synthetic",
+    "note": "Written by hand for TIP-317. Not real data: the places, names, feature ids, place ids and counts are made up. Goa (region in): country in, language en, the centre of the Goa box and half its diagonal as the radius. Name search \"Nowhere Bistro, Goa\" with no place in the area: the catalog answers not_found with the issue outside_requested_area. The error fields of one result are (unverified): this file uses {success: false, code, error: {code, issue}}."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "firecrawl-maps",
+        "capability": "businesses/search",
+        "options": {
+          "query": "Nowhere Bistro, Goa",
+          "country": "in",
+          "language": "en",
+          "latitude": 15.2768473,
+          "longitude": 74.00585755,
+          "radius_km": 68.2,
+          "limit": 5,
+          "include_opening_hours": false
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": false,
+            "provider": "firecrawl-maps",
+            "capability": "businesses/search",
+            "code": "not_found",
+            "error": {
+              "code": "not_found",
+              "issue": "outside_requested_area"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "note": "TIP-209 recorder spend total for every run. Written by scripts/record-prices.ts. Step ids and numbers only. Do not edit.",
+  "cap_credits": 180,
+  "cap_searches": 12,
+  "total": {
+    "credits": 100,
+    "searches": 8
+  },
+  "steps": [
+    {
+      "step": "ids-agoda-com-bengaluru",
+      "started_at": "2026-12-05T09:54:58.641Z",
+      "state": "settled",
+      "status": "ok",
+      "credits": 5,
+      "searches": 0
+    },
+    {
+      "step": "ids-agoda-com-mumbai",
+      "started_at": "2026-12-05T09:54:59.812Z",
+      "state": "settled",
+      "status": "ok",
+      "credits": 5,
+      "searches": 0
+    },
+    {
+      "step": "ids-agoda-com-goa",
+      "started_at": "2026-12-05T09:55:00.296Z",
+      "state": "settled",
+      "status": "ok",
+      "credits": 5,
+      "searches": 0
+    },
+    {
+      "step": "ids-booking-com-goa",
+      "started_at": "2026-12-05T09:55:00.816Z",
+      "state": "settled",
+      "status": "ok",
+      "credits": 5,
+      "searches": 0
+    },
+    {
+      "step": "r1-flights-flights-google-com",
+      "started_at": "2026-12-05T10:30:00.677Z",
+      "state": "settled",
+      "status": "ok",
+      "credits": 10,
+      "searches": 0
+    },
+    {
+      "step": "r1-flights-serp-google-flights",
+      "started_at": "2026-12-05T10:30:03.760Z",
+      "state": "settled",
+      "status": "ok",
+      "credits": 0,
+      "searches": 2
+    },
+    {
+      "step": "r1-stay-booking-com",
+      "started_at": "2026-12-05T10:30:10.722Z",
+      "state": "settled",
+      "status": "ok",
+      "credits": 5,
+      "searches": 0
+    },
+    {
+      "step": "r1-stay-agoda-com",
+      "started_at": "2026-12-05T10:30:12.906Z",
+      "state": "settled",
+      "status": "ok",
+      "credits": 5,
+      "searches": 0
+    },
+    {
+      "step": "r1-stay-serp-google-hotels",
+      "started_at": "2026-12-05T10:30:14.468Z",
+      "state": "settled",
+      "status": "ok",
+      "credits": 0,
+      "searches": 1
+    },
+    {
+      "step": "r2-flights-flights-google-com",
+      "started_at": "2026-12-05T10:30:18.980Z",
+      "state": "settled",
+      "status": "ok",
+      "credits": 5,
+      "searches": 0
+    },
+    {
+      "step": "r2-flights-serp-google-flights",
+      "started_at": "2026-12-05T10:30:20.912Z",
+      "state": "settled",
+      "status": "ok",
+      "credits": 0,
+      "searches": 1
+    },
+    {
+      "step": "r2-stay-booking-com",
+      "started_at": "2026-12-05T10:30:23.989Z",
+      "state": "settled",
+      "status": "ok",
+      "credits": 5,
+      "searches": 0
+    },
+    {
+      "step": "r2-stay-agoda-com",
+      "started_at": "2026-12-05T10:30:25.900Z",
+      "state": "settled",
+      "status": "ok",
+      "credits": 5,
+      "searches": 0
+    },
+    {
+      "step": "r2-stay-serp-google-hotels",
+      "started_at": "2026-12-05T10:30:27.515Z",
+      "state": "settled",
+      "status": "ok",
+      "credits": 0,
+      "searches": 1
+    },
+    {
+      "step": "r3-flights-flights-google-com",
+      "started_at": "2026-12-05T10:30:29.486Z",
+      "state": "settled",
+      "status": "ok",
+      "credits": 5,
+      "searches": 0
+    },
+    {
+      "step": "r3-flights-serp-google-flights",
+      "started_at": "2026-12-05T10:30:30.908Z",
+      "state": "settled",
+      "status": "ok",
+      "credits": 0,
+      "searches": 1
+    },
+    {
+      "step": "r3-flights-1adult-flights-google-com",
+      "started_at": "2026-12-05T10:30:36.953Z",
+      "state": "settled",
+      "status": "ok",
+      "credits": 5,
+      "searches": 0
+    },
+    {
+      "step": "r3-flights-1adult-serp-google-flights",
+      "started_at": "2026-12-05T10:30:38.670Z",
+      "state": "settled",
+      "status": "ok",
+      "credits": 0,
+      "searches": 1
+    },
+    {
+      "step": "r3-stay-booking-com",
+      "started_at": "2026-12-05T10:30:40.721Z",
+      "state": "settled",
+      "status": "ok",
+      "credits": 5,
+      "searches": 0
+    },
+    {
+      "step": "r3-stay-agoda-com",
+      "started_at": "2026-12-05T10:30:42.304Z",
+      "state": "settled",
+      "status": "error",
+      "credits": 30,
+      "searches": 0
+    },
+    {
+      "step": "r3-stay-serp-google-hotels",
+      "started_at": "2026-12-05T10:30:47.100Z",
+      "state": "settled",
+      "status": "ok",
+      "credits": 0,
+      "searches": 1
+    }
+  ]
+}

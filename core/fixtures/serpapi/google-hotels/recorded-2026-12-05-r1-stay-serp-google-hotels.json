@@ -1,0 +1,54 @@
+{
+  "header": {
+    "provider": "serpapi",
+    "capability": "google-hotels",
+    "date": "2026-12-05",
+    "kind": "recorded",
+    "note": "Recorded by scripts/record-prices.ts (TIP-209) on 2026-12-05. Phase prices, step r1-stay-serp-google-hotels: hostel stays in Goa, 2026-12-19 to 2026-12-22, 2 adults, 1 room. Call 1 of 1, 1 HTTP attempts. Settled cost of the step: 0 credits, 1 searches. Scrubbed with scripts/scrub-fixture.ts. 0 high-entropy tokens replaced by OPAQUE-REMOVED-n. The CEO reviews this file before it is committed."
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search?engine=google_hotels&q=hostels+in+Goa%2C+India&check_in_date=2026-12-19&check_out_date=2026-12-22&adults=2&children=0&currency=INR&gl=in&hl=en&sort_by=3&output=json&api_key=[REDACTED]",
+    "headers": {
+      "accept": "application/json"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "[REDACTED]",
+        "status": "Success",
+        "json_endpoint": "https://serpapi.com/searches/[REDACTED]",
+        "markdown_endpoint": "https://serpapi.com/searches/[REDACTED]",
+        "created_at": "2026-12-05T10:30:14.687Z",
+        "processed_at": "2026-12-05T10:30:14.688Z",
+        "google_hotels_url": "https://www.google.com/travel/search?q=hostels+in+Goa%2C+India&hl=en&gl=in",
+        "raw_html_file": "https://serpapi.com/searches/[REDACTED]",
+        "prettify_html_file": "https://serpapi.com/searches/[REDACTED]",
+        "total_time_taken": {
+          "float": 4.244882583618164
+        }
+      },
+      "search_parameters": {
+        "engine": "google_hotels",
+        "q": "hostels in Goa, India",
+        "gl": "in",
+        "hl": "en",
+        "currency": "INR",
+        "check_in_date": "2026-12-19",
+        "check_out_date": "2026-12-22",
+        "adults": 2,
+        "children": 0,
+        "sort_by": "3"
+      },
+      "search_information": {
+        "hotels_results_state": "Fully empty"
+      },
+      "error": "Google Hotels hasn't returned any results for this query."
+    }
+  }
+}

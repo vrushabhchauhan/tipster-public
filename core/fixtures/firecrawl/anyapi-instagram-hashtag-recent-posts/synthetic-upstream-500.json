@@ -1,0 +1,37 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "anyapi-instagram-hashtag-recent-posts",
+    "date": "2026-12-06",
+    "kind": "synthetic",
+    "note": "Written by hand for TIP-303 and TIP-304. Not real data: the posts, ids, names and handles are fictional. The catalog contracts give only the envelope (items, output.data, output.found), so the post field names are the common Instagram and Reddit names (unverified until TIP-311). HTTP 500 with the Firecrawl error body."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "anyapi",
+        "capability": "instagram/hashtag-recent-posts",
+        "options": {
+          "hashtag": "goa",
+          "max_items": 50
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": false,
+      "error": "Internal server error"
+    }
+  }
+}

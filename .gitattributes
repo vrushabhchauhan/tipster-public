@@ -1,0 +1,10 @@
+# Build output: keep the bytes that esbuild writes (LF), with no line-ending
+# conversion, so a rebuild matches the committed file on every OS.
+plugin/dist/** -text
+
+# Vitest writes snapshots with LF. Keep them LF in the working tree on every OS,
+# so a test run on Windows does not show a line-ending change.
+*.snap text eol=lf
+
+# Shell scripts must keep LF, or bash fails on a Windows checkout.
+*.sh text eol=lf

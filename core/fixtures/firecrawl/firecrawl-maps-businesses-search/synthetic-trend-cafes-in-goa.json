@@ -1,0 +1,69 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "firecrawl-maps-businesses-search",
+    "date": "2026-12-07",
+    "kind": "synthetic",
+    "note": "Written for TIP-309 (J6 in fixture mode). Not real data: every post, name, id and number is made up. The request is the exact request that tipster-core sends."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "firecrawl-maps",
+        "capability": "businesses/search",
+        "options": {
+          "query": "cafes in Goa",
+          "country": "in",
+          "language": "en",
+          "latitude": 15.2768473,
+          "longitude": 74.00585755,
+          "radius_km": 68.2,
+          "limit": 20,
+          "include_opening_hours": false
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "data": {
+              "results": [
+                {
+                  "feature_id": "0x1:0x1",
+                  "place_id": "ChIJ_synthetic_zephyr",
+                  "name": "Zephyr Orchard",
+                  "latitude": 15.45,
+                  "longitude": 73.85,
+                  "review_count": 10,
+                  "business_status": "operational"
+                },
+                {
+                  "feature_id": "0x1:0x2",
+                  "place_id": "ChIJ_synthetic_quartz",
+                  "name": "Quartz Lantern",
+                  "latitude": 15.45,
+                  "longitude": 73.85,
+                  "review_count": 10,
+                  "business_status": "operational"
+                }
+              ]
+            },
+            "creditsCost": 10
+          }
+        ]
+      }
+    }
+  }
+}

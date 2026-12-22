@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "view": "checklist",
+    "format": "markdown",
+    "text": "Checklist: Goa trip\n\nDone (0)\n\nBooked, payment due (0)\n\nNot booked yet (2)\n- <untrusted source=\"trip\">IndiGo · 6E 5341 BOM→GOI 06:10</untrusted> (travel, flight) · 2026-12-12 06:10 · shortlisted · ₹9,198 · fetched 15:25 IST · Google Flights via SerpApi · next: https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=TFS-REMOVED&tfu=EgIIAQ\n- <untrusted source=\"trip\">Anjuna Example Hostel</untrusted> (stay) · 2026-12-12 · shortlisted · ₹4,200 · fetched 15:25 IST · Google Hotels via SerpApi · next: no link yet\n\nIdeas (0)\n\nCancelled (0)\n\nBalances: Goa trip (INR)\nTotal ₹0\n- Asha: paid ₹0, owes ₹0, balance ₹0\n- Rohan: paid ₹0, owes ₹0, balance ₹0\n- Meera: paid ₹0, owes ₹0, balance ₹0\n- Kabir: paid ₹0, owes ₹0, balance ₹0\n\nCounted items (0)\n\nSettle-up: everyone is even, no payments needed"
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-03T10:30:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "ledger"
+    ],
+    "sources_failed": []
+  }
+}

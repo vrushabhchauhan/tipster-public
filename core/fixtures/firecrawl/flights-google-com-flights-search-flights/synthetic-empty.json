@@ -1,0 +1,70 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "flights-google-com-flights-search-flights",
+    "date": "2026-12-03",
+    "kind": "synthetic",
+    "note": "Fault case, written by hand for an error-path test. Not real data. A valid search with no flights."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "flights-google-com",
+        "capability": "flights/search_flights",
+        "options": {
+          "origin": "BOM",
+          "destination": "GOI",
+          "departure_date": "2026-12-12",
+          "adults": 2,
+          "children": 0,
+          "infants_on_lap": 0,
+          "cabin_class": "economy",
+          "currency": "INR",
+          "market": "IN",
+          "limit": 10
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "provider": "flights-google-com",
+            "capability": "flights/search_flights",
+            "data": {
+              "available_results": 6,
+              "baggage_policies": [],
+              "continuation": null,
+              "coverage": "first_results_page",
+              "flights": [],
+              "notices": [],
+              "observed_at_ms": 1796291700000,
+              "price_scope": "one_way_total",
+              "query": {},
+              "returned": 0,
+              "search_url": "https://www.google.com/travel/flights?hl=en&gl=IN&curr=INR",
+              "selected_outbound": null,
+              "stage": "one_way",
+              "truncated": false,
+              "skipped_results": 0
+            }
+          }
+        ]
+      }
+    }
+  }
+}

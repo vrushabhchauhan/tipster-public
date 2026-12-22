@@ -1,0 +1,9 @@
+{
+  // Docs use one line per paragraph, so line length is not checked.
+  "config": {
+    "MD013": false,
+    // Keep a Changelog repeats "### Added" and "### Changed" under each version.
+    // A heading must be unique only among its siblings.
+    "MD024": { "siblings_only": true }
+  }
+}

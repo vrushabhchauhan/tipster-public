@@ -1,0 +1,203 @@
+{
+  "header": {
+    "provider": "serpapi",
+    "capability": "google-hotels",
+    "date": "2026-12-03",
+    "kind": "synthetic",
+    "note": "Written by hand for a TIP-213 contract test. Not real data. J5: a hostel near Anjuna, Goa, 12 to 15 Dec 2026 for 2 adults, INR. A hostel with a stated total with taxes, a hotel whose lowest total is above the before-tax total, a vacation rental with a before-tax total only, and a sponsored stay with only a lowest total. google_hotels_url has the batchexecute form of the docs example."
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search?engine=google_hotels&q=hostels+in+Goa%2C+India&check_in_date=2026-12-12&check_out_date=2026-12-15&adults=2&children=0&currency=INR&gl=in&hl=en&sort_by=3&output=json&api_key=[REDACTED]",
+    "headers": {
+      "accept": "application/json"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "[REDACTED]",
+        "status": "Success",
+        "json_endpoint": "https://serpapi.com/searches/[REDACTED]",
+        "created_at": "2026-12-03 09:54:58 UTC",
+        "processed_at": "2026-12-03 09:55:00 UTC",
+        "total_time_taken": 1.2,
+        "google_hotels_url": "https://www.google.com/_/TravelFrontendUi/data/batchexecute?rpcids=AtySUc&source-path=/travel/search&hl=en&gl=in&rt=c&soc-app=162&soc-platform=1&soc-device=1"
+      },
+      "search_parameters": {
+        "engine": "google_hotels",
+        "q": "hostels in Goa, India",
+        "check_in_date": "2026-12-12",
+        "check_out_date": "2026-12-15",
+        "adults": "2",
+        "children": "0",
+        "currency": "INR",
+        "gl": "in",
+        "hl": "en",
+        "sort_by": "3"
+      },
+      "search_information": {
+        "total_results": 120
+      },
+      "properties": [
+        {
+          "type": "hotel",
+          "name": "Anjuna Example Hostel",
+          "link": "https://www.example-hostel.test/goa",
+          "gps_coordinates": {
+            "latitude": 15.58,
+            "longitude": 73.74
+          },
+          "check_in_time": "2:00 PM",
+          "check_out_time": "11:00 AM",
+          "rate_per_night": {
+            "lowest": "₹1,400",
+            "extracted_lowest": 1400
+          },
+          "total_rate": {
+            "lowest": "₹4,200",
+            "extracted_lowest": 4200,
+            "before_taxes_fees": "₹3,600",
+            "extracted_before_taxes_fees": 3600,
+            "after_taxes_fees": "₹4,200",
+            "extracted_after_taxes_fees": 4200
+          },
+          "prices": [
+            {
+              "source": "Example Travel",
+              "logo": "https://www.gstatic.com/travel-hotels/branding/example.png",
+              "num_guests": 2,
+              "rate_per_night": {
+                "lowest": "₹1,400",
+                "extracted_lowest": 1400
+              }
+            }
+          ],
+          "overall_rating": 4.3,
+          "reviews": 812,
+          "amenities": [
+            "Free Wi-Fi"
+          ],
+          "property_token": "[REDACTED]"
+        },
+        {
+          "type": "hotel",
+          "name": "Example Beach Hotel",
+          "link": "https://www.example-hostel.test/goa",
+          "gps_coordinates": {
+            "latitude": 15.58,
+            "longitude": 73.74
+          },
+          "check_in_time": "2:00 PM",
+          "check_out_time": "11:00 AM",
+          "rate_per_night": {
+            "lowest": "₹1,400",
+            "extracted_lowest": 1400
+          },
+          "total_rate": {
+            "lowest": "₹9,800",
+            "extracted_lowest": 9800,
+            "before_taxes_fees": "₹8,300",
+            "extracted_before_taxes_fees": 8300
+          },
+          "prices": [
+            {
+              "source": "Example Travel",
+              "logo": "https://www.gstatic.com/travel-hotels/branding/example.png",
+              "num_guests": 2,
+              "rate_per_night": {
+                "lowest": "₹1,400",
+                "extracted_lowest": 1400
+              }
+            }
+          ],
+          "overall_rating": 4.3,
+          "reviews": 812,
+          "amenities": [
+            "Free Wi-Fi"
+          ],
+          "property_token": "[REDACTED]"
+        },
+        {
+          "type": "vacation rental",
+          "name": "Example Villa Anjuna",
+          "link": "https://www.example-hostel.test/goa",
+          "gps_coordinates": {
+            "latitude": 15.58,
+            "longitude": 73.74
+          },
+          "check_in_time": "2:00 PM",
+          "check_out_time": "11:00 AM",
+          "rate_per_night": {
+            "lowest": "₹1,400",
+            "extracted_lowest": 1400
+          },
+          "total_rate": {
+            "lowest": "₹15,000",
+            "extracted_lowest": 15000,
+            "before_taxes_fees": "₹15,000",
+            "extracted_before_taxes_fees": 15000
+          },
+          "prices": [
+            {
+              "source": "Example Travel",
+              "logo": "https://www.gstatic.com/travel-hotels/branding/example.png",
+              "num_guests": 2,
+              "rate_per_night": {
+                "lowest": "₹1,400",
+                "extracted_lowest": 1400
+              }
+            }
+          ],
+          "overall_rating": 4.3,
+          "reviews": 812,
+          "amenities": [
+            "Free Wi-Fi"
+          ],
+          "property_token": "[REDACTED]"
+        },
+        {
+          "type": "hotel",
+          "name": "Example Sponsored Stay",
+          "link": "https://www.example-hostel.test/goa",
+          "gps_coordinates": {
+            "latitude": 15.58,
+            "longitude": 73.74
+          },
+          "check_in_time": "2:00 PM",
+          "check_out_time": "11:00 AM",
+          "rate_per_night": {
+            "lowest": "₹1,400",
+            "extracted_lowest": 1400
+          },
+          "total_rate": {
+            "lowest": "₹7,600",
+            "extracted_lowest": 7600
+          },
+          "prices": [
+            {
+              "source": "Example Travel",
+              "logo": "https://www.gstatic.com/travel-hotels/branding/example.png",
+              "num_guests": 2,
+              "rate_per_night": {
+                "lowest": "₹1,400",
+                "extracted_lowest": 1400
+              }
+            }
+          ],
+          "overall_rating": 4.3,
+          "reviews": 812,
+          "amenities": [
+            "Free Wi-Fi"
+          ],
+          "sponsored": true,
+          "property_token": "[REDACTED]"
+        }
+      ]
+    }
+  }
+}

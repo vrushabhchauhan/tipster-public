@@ -1,0 +1,68 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "plan_id": "plan_5e0a1c2b3d4f",
+    "region": "in",
+    "kind": "train",
+    "currency": null,
+    "offers": [],
+    "route_links": [
+      {
+        "offer_id": "ofr_9823f40d21ef",
+        "kind": "train",
+        "title": "Mumbai → Goa train",
+        "provider": "irctc",
+        "label": "IRCTC",
+        "url": "https://www.irctc.co.in/nget/train-search",
+        "link_kind": "search",
+        "enter_on_site": {
+          "from": "CSMT",
+          "to": "MAO",
+          "date": "12/12/2026"
+        },
+        "from": "mumbai",
+        "to": "goa",
+        "date": "2026-12-12",
+        "price": null,
+        "price_note": "No price. Log the real price after you book."
+      },
+      {
+        "offer_id": "ofr_55ebe3fe915e",
+        "kind": "train",
+        "title": "Mumbai → Goa train",
+        "provider": "google-maps",
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Mumbai&destination=Goa&travelmode=transit",
+        "link_kind": "search",
+        "enter_on_site": null,
+        "from": "mumbai",
+        "to": "goa",
+        "date": "2026-12-12",
+        "price": null,
+        "price_note": "No price. Log the real price after you book."
+      }
+    ],
+    "saved_item_ids": [],
+    "kept": [],
+    "change": null,
+    "warnings": [],
+    "budget_warnings": [],
+    "skipped": 0,
+    "cost": {
+      "firecrawl_credits": 0,
+      "serpapi_searches": 0
+    }
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-03T10:40:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "irctc",
+      "google-maps"
+    ],
+    "sources_failed": []
+  }
+}

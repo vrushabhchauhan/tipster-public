@@ -1,0 +1,215 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "agoda-com-hotels-search",
+    "date": "2026-12-03",
+    "kind": "example",
+    "note": "Catalog example of agoda-com hotels/search, read with the free catalog search on 2026-12-03 (catalogue version 85779ae8...). The request options are the catalog 'Execute' example. The recorded example (/examples/agoda-com/hotels/search.json) is cut by the catalog at 6,000 of 19,669 characters and is not valid JSON. This fixture keeps the top-level fields before 'properties' and the first 3 properties, which are complete. The fourth property is cut mid-way and is left out, and so is the rest of the list. 'count' stays 11 as published. Two changes: the hex image ids in the pix8.agoda.net image_url paths are replaced by IMAGE-ID-REMOVED, and the 'k' token of the bstatic.com image_url by K-REMOVED, because the fixture check refuses high-entropy tokens (image ids, not secrets). The wrapper {success, data: {alexandria: [{success, provider, capability, data}]}} follows the TIP-202 notes (unverified). Values stay as published: USD, Ho Chi Minh City."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "agoda-com",
+        "capability": "hotels/search",
+        "options": {
+          "landmark_id": 1518284,
+          "nights": 2,
+          "page_size": 10
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "provider": "agoda-com",
+            "capability": "hotels/search",
+            "data": {
+              "adults": 2,
+              "check_in": "2026-11-19",
+              "check_out": "2026-11-21",
+              "children": 0,
+              "city_id": 13170,
+              "city_name": "Ho Chi Minh City",
+              "count": 11,
+              "currency": "USD",
+              "is_complete": true,
+              "landmark_id": 1518284,
+              "next_page": 2,
+              "nights": 2,
+              "observed_at_ms": 1792518164746,
+              "page": 1,
+              "page_size": 10,
+              "properties": [
+                {
+                  "accommodation_type_id": 29,
+                  "agoda_review_count": 658,
+                  "agoda_review_score": 7.5,
+                  "area": "Bình Thạnh",
+                  "area_id": 61314,
+                  "bathrooms": 1,
+                  "bedrooms": null,
+                  "beds": 1,
+                  "cancellation_type": "FreeCancellation",
+                  "city": "Ho Chi Minh City",
+                  "city_id": 13170,
+                  "country": "Vietnam",
+                  "country_code": "VN",
+                  "default_name": "Landmark 81 & Vinhomes - ZEN Saigon Citypoint",
+                  "free_cancellation_until": "2026-11-17T00:00:00.000+07:00",
+                  "image_url": "https://pix8.agoda.net/hotelImages/66755965/0/IMAGE-ID-REMOVED.jpeg?ce=3",
+                  "is_available": true,
+                  "is_ready": true,
+                  "is_sponsored": false,
+                  "latitude": 10.795099258422852,
+                  "longitude": 106.72203063964844,
+                  "name": "Landmark 81 & Vinhomes - ZEN Saigon Citypoint",
+                  "nearest_landmark": {
+                    "distance_m": 2924.76,
+                    "name": "Saigon Opera House (Ho Chi Minh Municipal Theater)"
+                  },
+                  "pay_at_hotel": false,
+                  "pay_later": true,
+                  "price": {
+                    "currency": "USD",
+                    "per_night_exclusive": 50.44,
+                    "per_night_exclusive_original": 50.44,
+                    "per_night_inclusive": 54.48,
+                    "per_night_inclusive_original": 54.48,
+                    "total_exclusive": 100.88,
+                    "total_inclusive": 108.96,
+                    "total_inclusive_crossed_out": null
+                  },
+                  "property_id": 66755965,
+                  "property_type": "NonHotel",
+                  "result_type": "NormalProperty",
+                  "review_count": 658,
+                  "review_score": 7.5,
+                  "room_size_sqm": 59,
+                  "rooms_left": 1,
+                  "star_rating": 5,
+                  "supplier_id": 332,
+                  "url": "https://www.agoda.com/celavie-serviced-apartment-the-landmark-81/hotel/ho-chi-minh-city-vn.html"
+                },
+                {
+                  "accommodation_type_id": 29,
+                  "agoda_review_count": null,
+                  "agoda_review_score": null,
+                  "area": "Bình Thạnh",
+                  "area_id": 61314,
+                  "bathrooms": 2,
+                  "bedrooms": 2,
+                  "beds": 3,
+                  "cancellation_type": "FreeCancellation",
+                  "city": "Ho Chi Minh City",
+                  "city_id": 13170,
+                  "country": "Vietnam",
+                  "country_code": "VN",
+                  "default_name": "2 bedrooms apartment at Landmark Vinhomes Central Park",
+                  "free_cancellation_until": "2026-11-05T00:00:00.000+07:00",
+                  "image_url": "https://q-xx.bstatic.com/xdata/images/hotel/max500/233580451.jpg?k=K-REMOVED&o=",
+                  "is_available": true,
+                  "is_ready": true,
+                  "is_sponsored": false,
+                  "latitude": 10.794590950012209,
+                  "longitude": 106.72076416015624,
+                  "name": "2 bedrooms apartment at Landmark Vinhomes Central Park",
+                  "nearest_landmark": {
+                    "distance_m": 2787.53,
+                    "name": "Saigon Opera House (Ho Chi Minh Municipal Theater)"
+                  },
+                  "pay_at_hotel": true,
+                  "pay_later": false,
+                  "price": {
+                    "currency": "USD",
+                    "per_night_exclusive": 60.39,
+                    "per_night_exclusive_original": 60.39,
+                    "per_night_inclusive": 65.22,
+                    "per_night_inclusive_original": 65.22,
+                    "total_exclusive": 120.78,
+                    "total_inclusive": 130.44,
+                    "total_inclusive_crossed_out": null
+                  },
+                  "property_id": 11120955,
+                  "property_type": "SingleRoom",
+                  "result_type": "NormalProperty",
+                  "review_count": null,
+                  "review_score": null,
+                  "room_size_sqm": 80,
+                  "rooms_left": 1,
+                  "star_rating": 4,
+                  "supplier_id": 3038,
+                  "url": "https://www.agoda.com/2-bedrooms-apartment-at-landmark-vinhomes-central-park/hotel/all/ho-chi-minh-city-vn.html"
+                },
+                {
+                  "accommodation_type_id": 34,
+                  "agoda_review_count": 1915,
+                  "agoda_review_score": 8.9,
+                  "area": "Bình Thạnh",
+                  "area_id": 61314,
+                  "bathrooms": null,
+                  "bedrooms": null,
+                  "beds": null,
+                  "cancellation_type": "FreeCancellation",
+                  "city": "Ho Chi Minh City",
+                  "city_id": 13170,
+                  "country": "Vietnam",
+                  "country_code": "VN",
+                  "default_name": "Vinpearl Landmark 81, Autograph Collection",
+                  "free_cancellation_until": "2026-11-19T00:00:00.000+07:00",
+                  "image_url": "https://pix8.agoda.net/hotelImages/6428322/0/IMAGE-ID-REMOVED.jpeg?ce=3",
+                  "is_available": true,
+                  "is_ready": true,
+                  "is_sponsored": false,
+                  "latitude": 10.794903755187988,
+                  "longitude": 106.7215805053711,
+                  "name": "Vinpearl Landmark 81, Autograph Collection",
+                  "nearest_landmark": {
+                    "distance_m": 2874.67,
+                    "name": "Saigon Opera House (Ho Chi Minh Municipal Theater)"
+                  },
+                  "pay_at_hotel": false,
+                  "pay_later": true,
+                  "price": {
+                    "currency": "USD",
+                    "per_night_exclusive": 253.44,
+                    "per_night_exclusive_original": 253.44,
+                    "per_night_inclusive": 273.72,
+                    "per_night_inclusive_original": 273.72,
+                    "total_exclusive": 506.88,
+                    "total_inclusive": 547.44,
+                    "total_inclusive_crossed_out": null
+                  },
+                  "property_id": 6428322,
+                  "property_type": "Hotel",
+                  "result_type": "NormalProperty",
+                  "review_count": 2974,
+                  "review_score": 9,
+                  "room_size_sqm": null,
+                  "rooms_left": 5,
+                  "star_rating": 5,
+                  "supplier_id": 29002,
+                  "url": "https://www.agoda.com/vinpearl-landmark-81-autograph-collection/hotel/ho-chi-minh-city-vn.html"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

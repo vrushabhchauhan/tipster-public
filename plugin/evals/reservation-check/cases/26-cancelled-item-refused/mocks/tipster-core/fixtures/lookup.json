@@ -1,0 +1,48 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "plan_id": "plan_000000231001",
+    "city": "bengaluru",
+    "match": "name",
+    "match_score": 1,
+    "place": {
+      "place_id": "ChIJ_synthetic_cafe_1",
+      "name": "<untrusted source=\"google_places:places\">Example Filter Coffee House</untrusted>",
+      "address": "<untrusted source=\"google_places:places\">Example Filter Coffee House Example Road, Bengaluru</untrusted>",
+      "phone_e164": "+918041234567",
+      "phone_national": "080 4123 4567",
+      "opening_hours": {
+        "open_now": true,
+        "periods": [],
+        "weekday_descriptions": [
+          "<untrusted source=\"google_places:places\">Monday: 8:00 AM – 10:30 PM</untrusted>",
+          "<untrusted source=\"google_places:places\">Tuesday: 8:00 AM – 10:30 PM</untrusted>",
+          "<untrusted source=\"google_places:places\">Sunday: 8:00 AM – 11:00 PM</untrusted>"
+        ]
+      },
+      "google_maps_uri": "https://maps.google.com/?cid=1001",
+      "text_flagged": false
+    },
+    "candidates": [],
+    "attribution": "Google Maps",
+    "attributions": [],
+    "budget_warnings": [],
+    "google_calls": {
+      "text_search_pro": 1,
+      "place_details_enterprise": 1
+    }
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-07T10:00:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "google_places:text_search",
+      "google_places:place_details"
+    ],
+    "sources_failed": [],
+    "warnings": []
+  }
+}

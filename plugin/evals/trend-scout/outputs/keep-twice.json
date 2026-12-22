@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "plan_id": "plan_5e0a1c2b3d4f",
+    "kept": [
+      {
+        "result_id": "event:080662bb26740e5f",
+        "item_id": "itm_quymqm22q2e6",
+        "title": "<untrusted source=\"trend_scout\">Starfall Night Market</untrusted>",
+        "duplicate": true,
+        "note": "Already in the trip, so nothing was added."
+      }
+    ],
+    "saved_item_ids": [
+      "itm_quymqm22q2e6"
+    ],
+    "change": {
+      "trip_id": "trp_5eaiiaeu22iu",
+      "version": 3,
+      "summary": "Nothing added: every kept place and event is already in the trip.",
+      "changed": false
+    },
+    "undo": null
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-07T10:00:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "ledger"
+    ],
+    "sources_failed": []
+  }
+}

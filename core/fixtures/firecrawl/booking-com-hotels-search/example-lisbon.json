@@ -1,0 +1,188 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "booking-com-hotels-search",
+    "date": "2026-12-03",
+    "kind": "example",
+    "note": "Catalog example of booking-com hotels/search, read with the free catalog search on 2026-12-03 (catalogue version 85779ae8...). The request options are the catalog 'Execute' example. The recorded example (/examples/booking-com/hotels/search.json) is cut by the catalog at 6,000 of 11,188 characters and is not valid JSON. This fixture keeps the top-level fields before 'results' and the first result, which is complete. The second result is cut mid-way and is left out, and so are the top-level fields after 'results' (rooms, rows, sort, sort_label, source_url, total_results), which the cut removed. 'count' stays 3 as published. One change: the 'k' token in photo_url is replaced by K-REMOVED, because the fixture check refuses high-entropy tokens (an image signature, not a secret). The wrapper {success, data: {alexandria: [{success, provider, capability, data}]}} follows the TIP-202 notes (unverified). Values stay as published: USD, Lisbon."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "booking-com",
+        "capability": "hotels/search",
+        "options": {
+          "dest_id": -2167973,
+          "dest_type": "city",
+          "rows": 3
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "provider": "booking-com",
+            "capability": "hotels/search",
+            "data": {
+              "adults": 2,
+              "applied_filters": [],
+              "checkin": "2026-12-01",
+              "checkout": "2026-12-02",
+              "children_ages": [],
+              "count": 3,
+              "currency": "USD",
+              "dest_id": -2167973,
+              "dest_type": "CITY",
+              "destination": {
+                "country_code": "pt",
+                "name": "Lisbon",
+                "ufi": -2167973
+              },
+              "excluded_by_review_score": null,
+              "facets": [],
+              "filters": null,
+              "lang": "en-us",
+              "matched_hotel_id": null,
+              "name_match": null,
+              "next_offset": 3,
+              "nights": 1,
+              "observed_at_ms": 1793496346508,
+              "offset": 0,
+              "query": null,
+              "resolved_location": null,
+              "resolved_name": null,
+              "results": [
+                {
+                  "accommodation_type_id": 201,
+                  "address": "Rua dos Remédios, 139",
+                  "city": "Lisboa",
+                  "country_code": "pt",
+                  "discounts": [
+                    {
+                      "amount": {
+                        "amount": 57.6368856414486,
+                        "currency": "USD",
+                        "formatted": "$57.64"
+                      },
+                      "applies_to": "rate",
+                      "genius": false,
+                      "id": "limited-time-deal",
+                      "name": "Limited-time Deal"
+                    }
+                  ],
+                  "display_location": "Santa Maria Maior, Lisbon",
+                  "distance_from_center": "0.7 miles from downtown",
+                  "excluded_charge_items": [
+                    {
+                      "amount": {
+                        "amount": 8.93039996783279,
+                        "currency": "USD",
+                        "formatted": "$8.93"
+                      },
+                      "charge_type_id": 22,
+                      "mode": "PER_PERSON_PER_NIGHT",
+                      "name": "City tax",
+                      "priced": true
+                    },
+                    {
+                      "amount": {
+                        "amount": 4.97657701207446,
+                        "currency": "USD",
+                        "formatted": "$4.98"
+                      },
+                      "charge_type_id": 21,
+                      "mode": "PERCENTAGE",
+                      "name": "VAT",
+                      "priced": true
+                    }
+                  ],
+                  "excluded_charges": {
+                    "amount": 13.9069769799072,
+                    "currency": "USD",
+                    "formatted": "$13.91"
+                  },
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": false,
+                  "genius_discount": null,
+                  "hotel_id": 5180028,
+                  "is_closed": false,
+                  "is_newly_opened": false,
+                  "is_preferred": true,
+                  "is_preferred_plus": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "latitude": 38.712514,
+                  "longitude": -9.126405,
+                  "name": "Tandem Palacio Alfama Apartments",
+                  "no_prepayment": false,
+                  "page_name": "tandem-palacio-alfama",
+                  "photo_url": "https://cf.bstatic.com/xdata/images/hotel/square600/208447227.webp?k=K-REMOVED&o=",
+                  "price": {
+                    "amount": 82.9432106712386,
+                    "currency": "USD",
+                    "formatted": "$82.94"
+                  },
+                  "price_before_discount": {
+                    "amount": 140.580081569102,
+                    "currency": "USD",
+                    "formatted": "$140.58"
+                  },
+                  "price_including_excluded_charges": {
+                    "amount": 96.85,
+                    "currency": "USD",
+                    "formatted": null
+                  },
+                  "price_type": "public",
+                  "price_without_genius_discount": null,
+                  "rank": 1,
+                  "recommended_units": [
+                    {
+                      "child_stays_free": false,
+                      "free_stay_children_ages": [],
+                      "meal_plan_id": 0,
+                      "occupancy": 2,
+                      "package_id": "0",
+                      "policy_group_id": "180400447",
+                      "price_per_unit": {
+                        "amount": 82.9432106712386,
+                        "currency": "USD",
+                        "formatted": null
+                      },
+                      "quantity": 1,
+                      "room_id": 518002801,
+                      "room_name": "Studio"
+                    }
+                  ],
+                  "review_count": 1171,
+                  "review_score": 8.6,
+                  "review_score_word": "Excellent",
+                  "star_rating": 4,
+                  "star_rating_caption": "Awarded to home and apartment-like properties by Booking.com. These represent quality ratings based on factors including facilities, size, location and service.",
+                  "star_rating_source": "booking_com",
+                  "star_rating_type": "squares",
+                  "ufi": -2167973,
+                  "url": "https://www.booking.com/hotel/pt/tandem-palacio-alfama.html"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

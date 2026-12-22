@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "tipster-core": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/dist/tipster-core.mjs"],
+      "env": {
+        "FIRECRAWL_API_KEY": "${user_config.firecrawl_api_key}",
+        "GOOGLE_PLACES_API_KEY": "${user_config.google_places_api_key}",
+        "SERPAPI_API_KEY": "${user_config.serpapi_api_key}",
+        "TIPSTER_DATA_DIR": "${CLAUDE_PLUGIN_DATA}",
+        "TIPSTER_LIVE_PRICES": "${user_config.live_prices}",
+        "TIPSTER_TRVL_ENABLED": "${user_config.trvl_enabled}",
+        "TIPSTER_PLAN_CREDIT_CAP": "${user_config.plan_credit_cap}",
+        "TIPSTER_TREND_RUN_CREDIT_CAP": "${user_config.trend_run_credit_cap}",
+        "TIPSTER_FIRECRAWL_MONTHLY_CAP": "${user_config.firecrawl_monthly_credit_cap}",
+        "TIPSTER_GOOGLE_DAILY_CAP": "${user_config.google_daily_cap}"
+      }
+    }
+  }
+}

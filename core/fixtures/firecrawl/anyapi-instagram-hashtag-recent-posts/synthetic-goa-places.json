@@ -1,0 +1,112 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "anyapi-instagram-hashtag-recent-posts",
+    "date": "2026-12-06",
+    "kind": "synthetic",
+    "note": "Written by hand for TIP-303 and TIP-304. Not real data: the posts, ids, names and handles are fictional. The catalog contracts give only the envelope (items, output.data, output.found), so the post field names are the common Instagram and Reddit names (unverified until TIP-311). Six rows for #goa: a full post with a location tag, a post with the other field names (pk, code, caption object, ISO timestamp), a reel link only, a numeric id only, a row with no id (dropped), and a repeated post (dropped)."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "anyapi",
+        "capability": "instagram/hashtag-recent-posts",
+        "options": {
+          "hashtag": "goa",
+          "max_items": 50
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "provider": "anyapi",
+            "capability": "instagram/hashtag-recent-posts",
+            "creditsCost": 5,
+            "data": {
+              "items": 6,
+              "output": {
+                "data": [
+                  {
+                    "id": "3500000000000000001",
+                    "shortcode": "SynTh01aaa",
+                    "url": "https://www.instagram.com/p/SynTh01aaa/?utm_source=ig_web",
+                    "caption": "Sunset at Cafe Lua in Anjuna 🌅 Open mic on 14 Dec! #goa @cafelua.goa",
+                    "taken_at": 1796205600,
+                    "like_count": 0,
+                    "comment_count": 0,
+                    "display_url": "https://cdn.example.com/media/synth01.jpg",
+                    "owner": {
+                      "id": "990000001",
+                      "username": "[REDACTED]",
+                      "full_name": "[REDACTED]"
+                    },
+                    "location": {
+                      "id": "990001",
+                      "name": "Cafe Lua, Anjuna"
+                    }
+                  },
+                  {
+                    "pk": 3500000000000002,
+                    "code": "SynTh02bbb",
+                    "caption": {
+                      "text": "Brunch with @asha_fictional and @ritu.fictional. at the new Saffron Shack, Vagator. Mail hello@example.com"
+                    },
+                    "timestamp": "2026-12-02T18:30:00+05:30",
+                    "owner": {
+                      "username": "[REDACTED]"
+                    },
+                    "location": {
+                      "pk": 990002,
+                      "name": "Saffron Shack"
+                    }
+                  },
+                  {
+                    "id": "3500000000000000003",
+                    "url": "https://www.instagram.com/reel/SynTh03ccc/",
+                    "caption": "Flea market this Wednesday at Anjuna #goadiaries",
+                    "taken_at": 1796119200000,
+                    "location": null
+                  },
+                  {
+                    "id": "3500000000000000004",
+                    "caption": "A post with a numeric id only and no link",
+                    "taken_at": 1796292000
+                  },
+                  {
+                    "caption": "A row with no id at all",
+                    "taken_at": 1796205600
+                  },
+                  {
+                    "id": "3500000000000000001",
+                    "shortcode": "SynTh01aaa",
+                    "caption": "The same post again",
+                    "taken_at": 1796205600
+                  }
+                ],
+                "found": true
+              },
+              "provider": "anyapi",
+              "source": "AnyAPI"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

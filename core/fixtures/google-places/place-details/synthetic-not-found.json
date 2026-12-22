@@ -1,0 +1,27 @@
+{
+  "header": {
+    "provider": "google-places",
+    "capability": "place-details",
+    "date": "2026-12-06",
+    "kind": "synthetic",
+    "note": "Synthetic data written by hand for TIP-305. Fictional places. The request is the exact request that the adapter sends. details(\"ChIJ_synthetic_gone\", \"rating\"). The error body follows the Google API error form (unverified for this API)."
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://places.googleapis.com/v1/places/ChIJ_synthetic_gone?languageCode=en&regionCode=IN",
+    "headers": {
+      "X-Goog-Api-Key": "[REDACTED]",
+      "X-Goog-FieldMask": "id,attributions,rating,userRatingCount,regularOpeningHours,displayName,location,googleMapsUri"
+    }
+  },
+  "response": {
+    "status": 404,
+    "body": {
+      "error": {
+        "code": 404,
+        "message": "Example message.",
+        "status": "NOT_FOUND"
+      }
+    }
+  }
+}

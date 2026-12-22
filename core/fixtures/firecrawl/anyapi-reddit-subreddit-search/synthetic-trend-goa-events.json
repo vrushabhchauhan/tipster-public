@@ -1,0 +1,58 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "anyapi-reddit-subreddit-search",
+    "date": "2026-12-07",
+    "kind": "synthetic",
+    "note": "Written for TIP-309 (J6 in fixture mode). Not real data: every post, name, id and number is made up. The request is the exact request that tipster-core sends."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "anyapi",
+        "capability": "reddit/subreddit-search",
+        "options": {
+          "subreddit": "goa",
+          "query": "events",
+          "sort": "relevance",
+          "timeframe": "month",
+          "max_items": 50
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "data": {
+              "output": {
+                "data": [
+                  {
+                    "id": "j6event1",
+                    "subreddit": "goa",
+                    "title": "Moonrise Beach Party on 12 December, who is going?",
+                    "created_utc": 1796565600,
+                    "over_18": false
+                  }
+                ],
+                "found": true
+              }
+            },
+            "creditsCost": 5
+          }
+        ]
+      }
+    }
+  }
+}

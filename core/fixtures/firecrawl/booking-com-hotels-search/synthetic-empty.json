@@ -1,0 +1,70 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "booking-com-hotels-search",
+    "date": "2026-12-03",
+    "kind": "synthetic",
+    "note": "Written by hand for TIP-205. Not real data. The names, ids and prices are fictional. A valid search with no results."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "booking-com",
+        "capability": "hotels/search",
+        "options": {
+          "dest_id": -2092174,
+          "dest_type": "city",
+          "checkin": "2026-12-12",
+          "checkout": "2026-12-15",
+          "adults": 2,
+          "rooms": 1,
+          "currency": "INR",
+          "sort": "price",
+          "rows": 10,
+          "lang": "en"
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "provider": "booking-com",
+            "capability": "hotels/search",
+            "data": {
+              "adults": 2,
+              "checkin": "2026-12-12",
+              "checkout": "2026-12-15",
+              "children_ages": [],
+              "count": 0,
+              "currency": "INR",
+              "dest_id": -2092174,
+              "dest_type": "CITY",
+              "nights": 3,
+              "observed_at_ms": 1796291700000,
+              "offset": 0,
+              "rooms": 1,
+              "rows": 10,
+              "sort": "price",
+              "results": []
+            }
+          }
+        ]
+      }
+    }
+  }
+}

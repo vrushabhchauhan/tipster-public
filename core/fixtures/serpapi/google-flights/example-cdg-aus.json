@@ -1,0 +1,378 @@
+{
+  "header": {
+    "provider": "serpapi",
+    "capability": "google-flights",
+    "date": "2026-12-03",
+    "kind": "example",
+    "note": "SerpApi Google Flights API docs page (https://serpapi.com/google-flights-api), the JSON example response, read on 2026-12-03 in a browser (free public page, no API call). Cut by hand: best_flights keeps its 2 rows, other_flights keeps its first row, price_insights.price_history keeps its last 2 points, and the airport image and thumbnail URLs are removed. Changes: each booking_token is [REDACTED], and the tfs value in google_flights_url is TFS-REMOVED (it encodes the search, not a secret, but the fixture check refuses high-entropy tokens). The request URL is built from the example's search_parameters. Values stay as published: USD, CDG to AUS, one way."
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search?engine=google_flights&hl=en&gl=us&type=2&departure_id=CDG&arrival_id=AUS&outbound_date=2026-03-03&currency=USD&output=json&api_key=[REDACTED]",
+    "headers": {
+      "accept": "application/json"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "[REDACTED]",
+        "status": "Success",
+        "json_endpoint": "https://serpapi.com/searches/[REDACTED]",
+        "created_at": "2026-01-03 14:23:44 UTC",
+        "processed_at": "2026-01-03 14:23:44 UTC",
+        "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=TFS-REMOVED&tfu=EgIIAQ",
+        "raw_html_file": "https://serpapi.com/searches/[REDACTED]",
+        "prettify_html_file": "https://serpapi.com/searches/[REDACTED]",
+        "total_time_taken": 0.91
+      },
+      "search_parameters": {
+        "engine": "google_flights",
+        "hl": "en",
+        "gl": "us",
+        "type": "2",
+        "departure_id": "CDG",
+        "arrival_id": "AUS",
+        "outbound_date": "2026-03-03",
+        "currency": "USD"
+      },
+      "best_flights": [
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Paris Charles de Gaulle Airport",
+                "id": "CDG",
+                "time": "2026-03-03 10:10"
+              },
+              "arrival_airport": {
+                "name": "Heathrow Airport",
+                "id": "LHR",
+                "time": "2026-03-03 10:40"
+              },
+              "duration": 90,
+              "airplane": "Airbus A319",
+              "airline": "British Airways",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+              "travel_class": "Economy",
+              "flight_number": "BA 301",
+              "ticket_also_sold_by": [
+                "American"
+              ],
+              "legroom": "29 in",
+              "extensions": [
+                "Below average legroom (29 in)",
+                "In-seat USB outlet",
+                "Carbon emissions estimate: 63 kg"
+              ]
+            },
+            {
+              "departure_airport": {
+                "name": "Heathrow Airport",
+                "id": "LHR",
+                "time": "2026-03-03 12:10"
+              },
+              "arrival_airport": {
+                "name": "Austin-Bergstrom International Airport",
+                "id": "AUS",
+                "time": "2026-03-03 16:50"
+              },
+              "duration": 640,
+              "airplane": "Airbus A350",
+              "airline": "British Airways",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+              "travel_class": "Economy",
+              "flight_number": "BA 191",
+              "ticket_also_sold_by": [
+                "American",
+                "Iberia",
+                "Finnair"
+              ],
+              "legroom": "31 in",
+              "extensions": [
+                "Average legroom (31 in)",
+                "Wi-Fi for a fee",
+                "In-seat power & USB outlets",
+                "On-demand video",
+                "Carbon emissions estimate: 461 kg"
+              ]
+            }
+          ],
+          "layovers": [
+            {
+              "duration": 90,
+              "name": "Heathrow Airport",
+              "id": "LHR"
+            }
+          ],
+          "total_duration": 820,
+          "carbon_emissions": {
+            "this_flight": 525000,
+            "typical_for_this_route": 529000,
+            "difference_percent": -1
+          },
+          "price": 520,
+          "type": "One way",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+          "extensions": [
+            "Checked baggage for a fee",
+            "Full refund for cancellations",
+            "Free change, possible fare difference"
+          ],
+          "booking_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Paris Charles de Gaulle Airport",
+                "id": "CDG",
+                "time": "2026-03-03 11:55"
+              },
+              "arrival_airport": {
+                "name": "Heathrow Airport",
+                "id": "LHR",
+                "time": "2026-03-03 12:25"
+              },
+              "duration": 90,
+              "airplane": "Airbus A320",
+              "airline": "British Airways",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+              "travel_class": "Economy",
+              "flight_number": "BA 303",
+              "ticket_also_sold_by": [
+                "American"
+              ],
+              "legroom": "29 in",
+              "extensions": [
+                "Below average legroom (29 in)",
+                "Wi-Fi for a fee",
+                "In-seat USB outlet",
+                "Carbon emissions estimate: 55 kg"
+              ],
+              "often_delayed_by_over_30_min": true
+            },
+            {
+              "departure_airport": {
+                "name": "Heathrow Airport",
+                "id": "LHR",
+                "time": "2026-03-03 15:00"
+              },
+              "arrival_airport": {
+                "name": "Dallas Fort Worth International Airport",
+                "id": "DFW",
+                "time": "2026-03-03 19:10"
+              },
+              "duration": 610,
+              "airplane": "Airbus A350",
+              "airline": "British Airways",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+              "travel_class": "Economy",
+              "flight_number": "BA 193",
+              "ticket_also_sold_by": [
+                "American"
+              ],
+              "legroom": "31 in",
+              "extensions": [
+                "Average legroom (31 in)",
+                "Wi-Fi for a fee",
+                "In-seat power & USB outlets",
+                "On-demand video",
+                "Carbon emissions estimate: 394 kg"
+              ],
+              "often_delayed_by_over_30_min": true
+            },
+            {
+              "departure_airport": {
+                "name": "Dallas Fort Worth International Airport",
+                "id": "DFW",
+                "time": "2026-03-03 20:56"
+              },
+              "arrival_airport": {
+                "name": "Austin-Bergstrom International Airport",
+                "id": "AUS",
+                "time": "2026-03-03 22:05"
+              },
+              "duration": 69,
+              "airplane": "Airbus A321",
+              "airline": "American",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+              "travel_class": "Economy",
+              "flight_number": "AA 3242",
+              "ticket_also_sold_by": [
+                "British Airways"
+              ],
+              "legroom": "30 in",
+              "extensions": [
+                "Average legroom (30 in)",
+                "Wi-Fi for a fee",
+                "In-seat power & USB outlets",
+                "Stream media to your device",
+                "Carbon emissions estimate: 59 kg"
+              ]
+            }
+          ],
+          "layovers": [
+            {
+              "duration": 155,
+              "name": "Heathrow Airport",
+              "id": "LHR"
+            },
+            {
+              "duration": 106,
+              "name": "Dallas Fort Worth International Airport",
+              "id": "DFW"
+            }
+          ],
+          "total_duration": 1030,
+          "carbon_emissions": {
+            "this_flight": 509000,
+            "typical_for_this_route": 529000,
+            "difference_percent": -4
+          },
+          "price": 525,
+          "type": "One way",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+          "extensions": [
+            "Checked baggage for a fee",
+            "Full refund for cancellations",
+            "Free change, possible fare difference"
+          ],
+          "booking_token": "[REDACTED]"
+        }
+      ],
+      "other_flights": [
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Paris Charles de Gaulle Airport",
+                "id": "CDG",
+                "time": "2026-03-03 20:35"
+              },
+              "arrival_airport": {
+                "name": "Heathrow Airport",
+                "id": "LHR",
+                "time": "2026-03-03 20:50"
+              },
+              "duration": 75,
+              "airplane": "Airbus A319",
+              "airline": "British Airways",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+              "travel_class": "Economy",
+              "flight_number": "BA 319",
+              "legroom": "29 in",
+              "extensions": [
+                "Below average legroom (29 in)",
+                "In-seat USB outlet",
+                "Carbon emissions estimate: 64 kg"
+              ]
+            },
+            {
+              "departure_airport": {
+                "name": "Heathrow Airport",
+                "id": "LHR",
+                "time": "2026-03-04 12:10"
+              },
+              "arrival_airport": {
+                "name": "Austin-Bergstrom International Airport",
+                "id": "AUS",
+                "time": "2026-03-04 16:50"
+              },
+              "duration": 640,
+              "airplane": "Airbus A350",
+              "airline": "British Airways",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+              "travel_class": "Economy",
+              "flight_number": "BA 191",
+              "ticket_also_sold_by": [
+                "American",
+                "Finnair",
+                "Iberia"
+              ],
+              "legroom": "31 in",
+              "extensions": [
+                "Average legroom (31 in)",
+                "Wi-Fi for a fee",
+                "In-seat power & USB outlets",
+                "On-demand video",
+                "Carbon emissions estimate: 461 kg"
+              ]
+            }
+          ],
+          "layovers": [
+            {
+              "duration": 920,
+              "name": "Heathrow Airport",
+              "id": "LHR",
+              "overnight": true
+            }
+          ],
+          "total_duration": 1635,
+          "carbon_emissions": {
+            "this_flight": 526000,
+            "typical_for_this_route": 529000,
+            "difference_percent": -1
+          },
+          "price": 538,
+          "type": "One way",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+          "extensions": [
+            "Checked baggage for a fee",
+            "Full refund for cancellations",
+            "Free change, possible fare difference"
+          ],
+          "booking_token": "[REDACTED]"
+        }
+      ],
+      "price_insights": {
+        "lowest_price": 520,
+        "price_level": "low",
+        "typical_price_range": [
+          690,
+          1350
+        ],
+        "price_history": [
+          [
+            1767308400,
+            520
+          ],
+          [
+            1767394800,
+            520
+          ]
+        ]
+      },
+      "airports": [
+        {
+          "departure": [
+            {
+              "airport": {
+                "id": "CDG",
+                "name": "Paris Charles de Gaulle Airport"
+              },
+              "city": "Paris",
+              "country": "France",
+              "country_code": "FR"
+            }
+          ],
+          "arrival": [
+            {
+              "airport": {
+                "id": "AUS",
+                "name": "Austin-Bergstrom International Airport"
+              },
+              "city": "Austin",
+              "country": "United States",
+              "country_code": "US"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

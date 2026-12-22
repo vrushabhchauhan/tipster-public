@@ -1,0 +1,241 @@
+# TIP-005: every gate runs on every pull request and on every push to main.
+#
+# Rules (TIP-005, ADR-001, docs/decisions.md SEC-2):
+# - Every action is pinned by a full commit SHA. The comment gives the version.
+# - The token can only read the repository contents.
+# - This workflow never sets FIRECRAWL_API_KEY, GOOGLE_PLACES_API_KEY,
+#   SERPAPI_API_KEY, TIPSTER_ALLOW_LIVE or TIPSTER_LIVE_PRICES (TIP-220). The test
+#   job checks that they are unset.
+# - The tests run in a network namespace with no outbound network (after npm ci).
+# See docs/notes/tip-005.md.
+
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: test (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        # ADR-001: the exact floor, the newest 22, the middle LTS and the Active LTS.
+        node: ["22.19.0", "22.x", "24.x", "26.x"]
+    defaults:
+      run:
+        working-directory: core
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node ${{ matrix.node }}
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+          cache-dependency-path: core/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Check that no provider key or live switch is set
+        run: |
+          for name in FIRECRAWL_API_KEY GOOGLE_PLACES_API_KEY SERPAPI_API_KEY TIPSTER_ALLOW_LIVE TIPSTER_LIVE_PRICES; do
+            if [ -n "$(printenv "$name" || true)" ]; then
+              echo "::error::$name is set. CI must never set it."
+              exit 1
+            fi
+          done
+          echo "No provider key and no live switch is set."
+
+      - name: Test with coverage (no outbound network)
+        # unshare --net needs root. The test then runs as the runner user again
+        # (setpriv), with the runner's environment, in a namespace that has only
+        # a loopback interface. The curl probe proves that the network is off.
+        run: |
+          uid="$(id -u)"
+          gid="$(id -g)"
+          sudo -E env "PATH=$PATH" unshare --net -- sh -euc '
+            ip link set lo up
+            if curl --silent --max-time 5 --output /dev/null https://registry.npmjs.org/; then
+              echo "::error::The network namespace can reach the internet."
+              exit 1
+            fi
+            echo "Network check: https://registry.npmjs.org/ is unreachable in this namespace."
+            exec setpriv --reuid="$1" --regid="$2" --clear-groups -- \
+              npm test -- --coverage.thresholds.lines=85
+          ' sh "$uid" "$gid"
+
+      - name: Timing tests, coverage off (no outbound network)
+        # TIP-223: tests that assert a time limit run here, one file at a time, because coverage
+        # instrumentation slows the timed code about 2.5 times.
+        run: |
+          uid="$(id -u)"
+          gid="$(id -g)"
+          sudo -E env "PATH=$PATH" unshare --net -- sh -euc '
+            ip link set lo up
+            if curl --silent --max-time 5 --output /dev/null https://registry.npmjs.org/; then
+              echo "::error::The network namespace can reach the internet."
+              exit 1
+            fi
+            exec setpriv --reuid="$1" --regid="$2" --clear-groups -- npm run test:timing
+          ' sh "$uid" "$gid"
+
+  checks:
+    name: checks (lint, typecheck, build, plugin, docs)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node 26.x
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 26.x
+          cache: npm
+          cache-dependency-path: core/package-lock.json
+
+      - name: Install dependencies
+        id: install
+        working-directory: core
+        run: npm ci --no-audit --no-fund
+
+      - name: Lint
+        working-directory: core
+        run: npm run lint
+
+      - name: Typecheck
+        working-directory: core
+        run: npm run typecheck
+
+      - name: Check every fixture with the scrubber (TIP-209, M2-CEO-19)
+        if: ${{ !cancelled() }}
+        working-directory: core
+        # Fails when a fixture holds a key, contact data, an IP address, a SerpApi search id,
+        # a person name field or a high-entropy token. It prints file names and JSON paths only.
+        run: find fixtures -name '*.json' -print0 | sort -z | xargs -0 node scripts/scrub-fixture.ts --check
+
+      - name: Build the bundle
+        working-directory: core
+        run: npm run build
+
+      - name: Check that the committed bundle matches the build
+        run: |
+          git diff --stat --exit-code -- plugin/dist
+          untracked="$(git ls-files --others --exclude-standard -- plugin/dist)"
+          if [ -n "$untracked" ]; then
+            echo "::error::Untracked build output in plugin/dist: $untracked"
+            exit 1
+          fi
+          echo "plugin/dist matches the build."
+
+      - name: Install the Claude Code CLI (pinned)
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: |
+          npm install --global --no-audit --no-fund @anthropic-ai/claude-code@2.1.318
+          claude --version
+
+      - name: Validate the plugin and the marketplace
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        # No sign-in and no API key: `claude plugin validate` reads local files only.
+        # A temporary config folder keeps the runner's home folder out of it.
+        env:
+          CLAUDE_CONFIG_DIR: ${{ runner.temp }}/claude-config
+          DISABLE_AUTOUPDATER: "1"
+          DISABLE_TELEMETRY: "1"
+          CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC: "1"
+        run: node scripts/validate-plugin.mjs
+
+      - name: Check the public tree (no private paths, no personal data, links resolve)
+        if: ${{ !cancelled() }}
+        run: node scripts/check-public-tree.mjs
+
+      - name: Lint user-facing docs (markdownlint-cli2 0.18.1)
+        if: ${{ !cancelled() }}
+        uses: DavidAnson/markdownlint-cli2-action@992badcdf24e3b8eb7e87ff9287fe931bcb00c6e # v20.0.0 (markdownlint-cli2 0.18.1)
+        with:
+          globs: |
+            README.md
+            SECURITY.md
+            CONTRIBUTING.md
+            CHANGELOG.md
+            ROADMAP.md
+            docs/decisions.md
+            docs/journeys.md
+            docs/install-for-testers.md
+            docs/prices.md
+            docs/trends.md
+            docs/reservations.md
+            core/fixtures/README.md
+            docs/adr/0000-template.md
+
+  secrets:
+    name: secrets (gitleaks)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITLEAKS_VERSION: 8.30.1
+      # SHA-256 of gitleaks_8.30.1_linux_x64.tar.gz, from the GitHub release asset digest.
+      GITLEAKS_SHA256: 551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb
+    steps:
+      - name: Check out (full history)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Install gitleaks (pinned, checksum verified)
+        run: |
+          archive="gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          curl --silent --show-error --fail --location --output "$RUNNER_TEMP/$archive" \
+            "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/${archive}"
+          echo "${GITLEAKS_SHA256}  $RUNNER_TEMP/$archive" | sha256sum --check --strict
+          tar -xzf "$RUNNER_TEMP/$archive" -C "$RUNNER_TEMP" gitleaks
+          "$RUNNER_TEMP/gitleaks" version
+
+      - name: Scan the git history
+        # .gitleaks.toml extends the default rules with Google AIza, Firecrawl fc-
+        # and SerpApi api_key= rules, and allow-lists the synthetic test canaries.
+        #
+        # Scope (M2-CEO-6):
+        # - Push to main: gitleaks uses its default `git log --all`, so it scans
+        #   every commit on every branch that the full checkout fetched.
+        # - Pull request: gitleaks scans only the commits reachable from the
+        #   checked-out merge commit (HEAD). That is the pull request's commits plus
+        #   the history of main. A secret on a different branch does not fail
+        #   this pull request. The next push to main still finds it.
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          scope=()
+          if [ "$EVENT_NAME" = "pull_request" ]; then
+            scope=(--log-opts "--full-history HEAD")
+            echo "Scope: the commits reachable from HEAD (this pull request and main)."
+          else
+            echo "Scope: all fetched branches (git log --all)."
+          fi
+          "$RUNNER_TEMP/gitleaks" git \
+            --config .gitleaks.toml \
+            --redact \
+            --verbose \
+            --no-banner \
+            --exit-code 1 \
+            "${scope[@]}" \
+            .

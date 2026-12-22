@@ -1,0 +1,85 @@
+{
+  "name": "tipster",
+  "version": "0.1.0",
+  "description": "Plan group trips in India: shared ledger, prices, trends and reservations.",
+  "author": {
+    "name": "Tipster"
+  },
+  "license": "MIT",
+  "keywords": ["travel", "india", "group-trip", "itinerary", "expenses"],
+  "userConfig": {
+    "firecrawl_api_key": {
+      "type": "string",
+      "title": "Firecrawl API key",
+      "description": "Optional. Your Firecrawl key for flights, stays and trend data. Stored by Claude Code outside settings.json. On Windows this is a plain-text file in your Claude config folder, so use a restricted key.",
+      "sensitive": true
+    },
+    "google_places_api_key": {
+      "type": "string",
+      "title": "Google Places API key",
+      "description": "Optional. Your Google Places API (New) key for place search and details. Stored by Claude Code outside settings.json. On Windows this is a plain-text file in your Claude config folder, so use a restricted key.",
+      "sensitive": true
+    },
+    "serpapi_api_key": {
+      "type": "string",
+      "title": "SerpApi API key",
+      "description": "Optional. Your SerpApi key for the Google Flights and Google Hotels price fallback. Stored by Claude Code outside settings.json. On Windows this is a plain-text file in your Claude config folder, so use a restricted key.",
+      "sensitive": true
+    },
+    "live_prices": {
+      "type": "boolean",
+      "title": "Live prices",
+      "description": "Off by default. When on, Tipster can call Firecrawl, SerpApi and Google Places with your own keys. This spends your Firecrawl credits within the caps below, and your SerpApi searches within fixed limits (warn at 200, refuse at 250 a month). A change applies when Claude Code next starts the Tipster server.",
+      "default": false
+    },
+    "firecrawl_monthly_credit_cap": {
+      "type": "number",
+      "title": "Monthly Firecrawl credit cap",
+      "description": "Maximum Firecrawl credits that Tipster can spend in one calendar month (UTC). A whole number from 0 to 100000. Tipster warns at 80%. 0 stops all Firecrawl calls. A value that is not valid also gives 0.",
+      "default": 500,
+      "min": 0,
+      "max": 100000
+    },
+    "google_daily_cap": {
+      "type": "number",
+      "title": "Google daily request cap",
+      "description": "Most Google Places requests that Tipster sends in one Google day (midnight to midnight Pacific time) for each quota: Text Search and Place Details are counted apart, as Google counts them. Set it to the daily cap that you set in your own Google Cloud quotas. A whole number from 1 to 100000. Tipster warns at 80% and stops at the cap. A value that is not valid gives 30. Tipster counts only its own calls.",
+      "default": 30,
+      "min": 1,
+      "max": 100000
+    },
+    "trend_run_credit_cap": {
+      "type": "number",
+      "title": "Trend run credit cap",
+      "description": "Maximum Firecrawl credits that one trend run can spend. A whole number from 0 to 100000.",
+      "default": 300,
+      "min": 0,
+      "max": 100000
+    },
+    "plan_credit_cap": {
+      "type": "number",
+      "title": "Plan credit cap",
+      "description": "Maximum Firecrawl credits that one trip plan can spend. A whole number from 0 to 100000.",
+      "default": 350,
+      "min": 0,
+      "max": 100000
+    },
+    "trvl_enabled": {
+      "type": "boolean",
+      "title": "Enable trvl fallback",
+      "description": "Off by default: when on, and Live prices is on, Tipster runs trvl (a separate program that you install) as the last flight and hotel fallback, with its telemetry and browser cookie reads off. See plugin/README.md for what trvl stores and how to delete it.",
+      "default": false
+    },
+    "default_home_city": {
+      "type": "string",
+      "title": "Default home city",
+      "description": "City that trips start from when a request does not name one, for example Bengaluru."
+    },
+    "default_currency": {
+      "type": "string",
+      "title": "Default currency",
+      "description": "ISO 4217 currency code for amounts, for example INR.",
+      "default": "INR"
+    }
+  }
+}

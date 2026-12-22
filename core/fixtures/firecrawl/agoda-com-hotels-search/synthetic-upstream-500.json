@@ -1,0 +1,44 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "agoda-com-hotels-search",
+    "date": "2026-12-03",
+    "kind": "synthetic",
+    "note": "Written by hand for TIP-205. Not real data. The names, ids and prices are fictional. The J5 stay: 3 nights in Goa for 2 adults in 1 room, in INR, in the hotels/search shape. The Agoda city id 990001 is fictional: no Agoda id is known until TIP-209, so tests give Goa this id. HTTP 500 with the Firecrawl error body."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "agoda-com",
+        "capability": "hotels/search",
+        "options": {
+          "city_id": 990001,
+          "check_in": "2026-12-12",
+          "nights": 3,
+          "adults": 2,
+          "children": 0,
+          "rooms": 1,
+          "currency": "INR",
+          "sort": "price_asc",
+          "page_size": 10
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": false,
+      "error": "Internal server error"
+    }
+  }
+}

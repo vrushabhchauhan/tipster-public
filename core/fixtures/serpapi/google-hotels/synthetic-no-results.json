@@ -1,0 +1,46 @@
+{
+  "header": {
+    "provider": "serpapi",
+    "capability": "google-hotels",
+    "date": "2026-12-03",
+    "kind": "synthetic",
+    "note": "Written by hand in the shape of the SerpApi docs examples (search_metadata, search_parameters), for a TIP-213 contract test. Not real data. A search with no results: HTTP 200, status Success, and an error text that says that Google returned no results (wording unverified). M2-CEO-11: a valid empty search, 0 offers, NO_RESULTS, no error."
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search?engine=google_hotels&q=hostels+in+Goa%2C+India&check_in_date=2026-12-12&check_out_date=2026-12-15&adults=2&children=0&currency=INR&gl=in&hl=en&sort_by=3&output=json&api_key=[REDACTED]",
+    "headers": {
+      "accept": "application/json"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "[REDACTED]",
+        "status": "Success",
+        "json_endpoint": "https://serpapi.com/searches/[REDACTED]",
+        "created_at": "2026-12-03 09:54:58 UTC",
+        "processed_at": "2026-12-03 09:55:00 UTC",
+        "total_time_taken": 1.2,
+        "google_hotels_url": "https://www.google.com/_/TravelFrontendUi/data/batchexecute?rpcids=AtySUc&source-path=/travel/search&hl=en&gl=in&rt=c&soc-app=162&soc-platform=1&soc-device=1"
+      },
+      "search_parameters": {
+        "engine": "google_hotels",
+        "q": "hostels in Goa, India",
+        "check_in_date": "2026-12-12",
+        "check_out_date": "2026-12-15",
+        "adults": "2",
+        "children": "0",
+        "currency": "INR",
+        "gl": "in",
+        "hl": "en",
+        "sort_by": "3"
+      },
+      "error": "Google Hotels hasn't returned any results for this query."
+    }
+  }
+}

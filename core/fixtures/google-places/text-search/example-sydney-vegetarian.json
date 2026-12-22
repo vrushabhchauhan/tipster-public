@@ -1,0 +1,41 @@
+{
+  "header": {
+    "provider": "google-places",
+    "capability": "text-search",
+    "date": "2026-12-06",
+    "kind": "example",
+    "note": "Google Places API (New) Text Search docs page (https://developers.google.com/maps/documentation/places/web-service/text-search), the first example request and response, read on 2026-12-06 (free public page, no API call). The docs mask is places.displayName,places.formattedAddress, so the rows have no id and no location. The response keeps the 2 rows that the docs show. Tests use it for missing fields. Fixture mode does not replay it, because the adapter mask is different."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://places.googleapis.com/v1/places:searchText",
+    "headers": {
+      "X-Goog-Api-Key": "[REDACTED]",
+      "X-Goog-FieldMask": "places.displayName,places.formattedAddress"
+    },
+    "body": {
+      "textQuery": "Spicy Vegetarian Food in Sydney, Australia"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "places": [
+        {
+          "formattedAddress": "367 Pitt St, Sydney NSW 2000, Australia",
+          "displayName": {
+            "text": "Mother Chu's Vegetarian Kitchen",
+            "languageCode": "en"
+          }
+        },
+        {
+          "formattedAddress": "175 First Ave, Five Dock NSW 2046, Australia",
+          "displayName": {
+            "text": "Veggo Sizzle",
+            "languageCode": "en"
+          }
+        }
+      ]
+    }
+  }
+}

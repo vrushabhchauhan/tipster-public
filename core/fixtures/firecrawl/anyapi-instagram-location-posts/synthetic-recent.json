@@ -1,0 +1,75 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "anyapi-instagram-location-posts",
+    "date": "2026-12-06",
+    "kind": "synthetic",
+    "note": "Written by hand for TIP-303 and TIP-304. Not real data: the posts, ids, names and handles are fictional. The catalog contracts give only the envelope (items, output.data, output.found), so the post field names are the common Instagram and Reddit names (unverified until TIP-311). Two recent posts tagged at the fictional location 990001."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "anyapi",
+        "capability": "instagram/location-posts",
+        "options": {
+          "locationId": "990001",
+          "sort": "recent",
+          "max_items": 50
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "provider": "anyapi",
+            "capability": "instagram/location-posts",
+            "creditsCost": 5,
+            "data": {
+              "items": 2,
+              "output": {
+                "data": [
+                  {
+                    "shortcode": "SynLoc01aa",
+                    "caption": "Open mic night was packed! Next one on 21 Dec 2026",
+                    "taken_at": 1796205600,
+                    "location": {
+                      "id": "990001",
+                      "name": "Cafe Lua, Anjuna"
+                    }
+                  },
+                  {
+                    "shortcode": "SynLoc02bb",
+                    "caption": "Coffee and a view",
+                    "taken_at": 1796119200,
+                    "location": {
+                      "id": "990001",
+                      "name": "Cafe Lua, Anjuna"
+                    }
+                  }
+                ],
+                "found": true
+              },
+              "provider": "anyapi",
+              "source": "AnyAPI"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

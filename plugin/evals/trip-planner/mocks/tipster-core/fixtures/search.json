@@ -1,0 +1,179 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "plan_id": "plan_5e0a1c2b3d4f",
+    "city": "goa",
+    "window": {
+      "start": "2026-12-12",
+      "end": "2026-12-14"
+    },
+    "events": [
+      {
+        "id": "event:080662bb26740e5f",
+        "rank": 1,
+        "name": "<untrusted source=\"firecrawl:anyapi\">Starfall Night Market</untrusted>",
+        "dates": [
+          "2026-12-13"
+        ],
+        "score": 0.11197313156310613,
+        "evidence_count": 2,
+        "evidence": [
+          {
+            "source": "instagram",
+            "url": "https://www.instagram.com/p/event2xxxx",
+            "posted_at": "2026-12-07T08:00:00.000Z"
+          },
+          {
+            "source": "instagram",
+            "url": "https://www.instagram.com/p/event3xxxx",
+            "posted_at": "2026-12-07T04:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "id": "event:670c238c5890a27f",
+        "rank": 2,
+        "name": "<untrusted source=\"firecrawl:anyapi\">Moonrise Beach Party</untrusted>",
+        "dates": [
+          "2026-12-12"
+        ],
+        "score": 0.11197313156310613,
+        "evidence_count": 2,
+        "evidence": [
+          {
+            "source": "instagram",
+            "url": "https://www.instagram.com/p/event0xxxx",
+            "posted_at": "2026-12-07T08:00:00.000Z"
+          },
+          {
+            "source": "instagram",
+            "url": "https://www.instagram.com/p/event1xxxx",
+            "posted_at": "2026-12-07T05:00:00.000Z"
+          }
+        ]
+      }
+    ],
+    "places": [
+      {
+        "id": "ChIJ_synthetic_quartz",
+        "rank": 1,
+        "google_place_id": "ChIJ_synthetic_quartz",
+        "name": "<untrusted source=\"google_places:places\">Official Beta Rooms</untrusted>",
+        "google_maps_uri": "https://www.google.com/maps/search/?api=1&query=Google%20Maps&query_place_id=ChIJ_synthetic_quartz",
+        "attributions": [
+          "<untrusted source=\"google_places:places\">Example Data Provider</untrusted>"
+        ],
+        "rating": 4.3,
+        "user_rating_count": 987654,
+        "opening_hours": {
+          "open_now": null,
+          "periods": [],
+          "weekday_descriptions": [
+            "<untrusted source=\"google_places:places\">Monday: Zzhours 9 to 5</untrusted>"
+          ]
+        },
+        "text_flagged": false,
+        "new_opening_reason": null,
+        "score": 0.15702075124657908,
+        "signals": {
+          "maps_recent": 5,
+          "maps_previous": 5,
+          "maps_ratio": 1,
+          "maps_value": 0.11261904920868233,
+          "instagram_recent": 2,
+          "reddit_recent": 0,
+          "mentions_capped": false,
+          "agreeing_sources": 1
+        },
+        "evidence_count": 2,
+        "evidence": [
+          {
+            "source": "instagram",
+            "url": "https://www.instagram.com/p/qrtz0xxxx",
+            "posted_at": "2026-12-07T08:00:00.000Z"
+          },
+          {
+            "source": "instagram",
+            "url": "https://www.instagram.com/p/qrtz1xxxx",
+            "posted_at": "2026-12-07T07:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "id": "ChIJ_synthetic_zephyr",
+        "rank": 2,
+        "google_place_id": "ChIJ_synthetic_zephyr",
+        "name": "<untrusted source=\"google_places:places\">Official Alpha Rooms</untrusted>",
+        "google_maps_uri": "https://www.google.com/maps/search/?api=1&query=Google%20Maps&query_place_id=ChIJ_synthetic_zephyr",
+        "attributions": [
+          "<untrusted source=\"google_places:places\">Example Data Provider</untrusted>"
+        ],
+        "rating": 4.3,
+        "user_rating_count": 987654,
+        "opening_hours": {
+          "open_now": null,
+          "periods": [],
+          "weekday_descriptions": [
+            "<untrusted source=\"google_places:places\">Monday: Zzhours 9 to 5</untrusted>"
+          ]
+        },
+        "text_flagged": false,
+        "new_opening_reason": null,
+        "score": 0.15702075124657908,
+        "signals": {
+          "maps_recent": 5,
+          "maps_previous": 5,
+          "maps_ratio": 1,
+          "maps_value": 0.11261904920868233,
+          "instagram_recent": 2,
+          "reddit_recent": 0,
+          "mentions_capped": false,
+          "agreeing_sources": 1
+        },
+        "evidence_count": 2,
+        "evidence": [
+          {
+            "source": "instagram",
+            "url": "https://www.instagram.com/p/zeph0xxxx",
+            "posted_at": "2026-12-07T08:00:00.000Z"
+          },
+          {
+            "source": "instagram",
+            "url": "https://www.instagram.com/p/zeph1xxxx",
+            "posted_at": "2026-12-07T07:00:00.000Z"
+          }
+        ]
+      }
+    ],
+    "attribution": "Google Maps",
+    "google_calls": {
+      "text_search_pro": 6,
+      "place_details_enterprise": 2
+    },
+    "dropped": {
+      "event_outside_window": 0,
+      "too_few_evidence_links": 0,
+      "below_limit": 0,
+      "no_google_details": 0,
+      "unresolved": 0,
+      "over_cap": 0
+    }
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-07T10:00:00.000Z",
+    "credits_used": 80,
+    "cache_hit": false,
+    "sources_ok": [
+      "google_places:text_search",
+      "firecrawl:anyapi",
+      "google_places:place_details",
+      "firecrawl:firecrawl-maps"
+    ],
+    "sources_failed": [],
+    "warnings": [
+      "NO_RESULTS"
+    ]
+  }
+}

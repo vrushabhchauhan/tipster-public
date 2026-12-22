@@ -1,0 +1,31 @@
+{
+  "ok": false,
+  "partial": false,
+  "data": null,
+  "errors": [
+    {
+      "code": "AUTH_MISSING",
+      "source": "firecrawl:flights-google-com",
+      "message": "firecrawl:flights-google-com: No API key is set for this source.",
+      "retryable": false
+    },
+    {
+      "code": "AUTH_MISSING",
+      "source": "serpapi:google_flights",
+      "message": "serpapi:google_flights: No API key is set for this source.",
+      "retryable": false
+    }
+  ],
+  "meta": {
+    "fetched_at": "2026-12-03T10:00:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [],
+    "sources_failed": [
+      "firecrawl:flights-google-com",
+      "serpapi:google_flights"
+    ],
+    "serpapi_searches": 0,
+    "warnings": []
+  }
+}

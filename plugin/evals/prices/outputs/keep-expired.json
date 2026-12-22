@@ -1,0 +1,22 @@
+{
+  "ok": false,
+  "partial": false,
+  "data": null,
+  "errors": [
+    {
+      "code": "NOT_FOUND",
+      "source": "price_search",
+      "message": "Offer ofr_eedbcadb4fa4 was not shown under this plan_id in the last 15 minutes, or its price is too old. Search again, then keep.",
+      "retryable": false
+    }
+  ],
+  "meta": {
+    "fetched_at": "2026-12-03T10:40:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [],
+    "sources_failed": [
+      "price_search"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "header": {
+    "provider": "trvl",
+    "capability": "flights",
+    "date": "2026-12-04",
+    "kind": "synthetic",
+    "note": "Written by hand: trvl answers success false with exit code 0."
+  },
+  "request": {
+    "command": "trvl",
+    "args": [
+      "flights",
+      "BOM",
+      "GOI",
+      "2026-12-12",
+      "--format",
+      "json",
+      "--adults",
+      "2",
+      "--cabin",
+      "economy",
+      "--currency",
+      "INR",
+      "--sort",
+      "cheapest"
+    ]
+  },
+  "response": {
+    "exit_code": 0,
+    "stdout": {
+      "success": false,
+      "count": 0,
+      "trip_type": "one_way",
+      "flights": [],
+      "error": "no provider answered"
+    }
+  }
+}

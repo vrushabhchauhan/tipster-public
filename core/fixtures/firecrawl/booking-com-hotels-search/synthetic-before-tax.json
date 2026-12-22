@@ -1,0 +1,135 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "booking-com-hotels-search",
+    "date": "2026-12-03",
+    "kind": "synthetic",
+    "note": "Written by hand for TIP-205. Not real data. The names, ids and prices are fictional. Before-tax prices only: one row whose excluded charges are not all priced, and one row with no tax-inclusive price."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "booking-com",
+        "capability": "hotels/search",
+        "options": {
+          "dest_id": -2092174,
+          "dest_type": "city",
+          "checkin": "2026-12-12",
+          "checkout": "2026-12-15",
+          "adults": 2,
+          "rooms": 1,
+          "currency": "INR",
+          "sort": "price",
+          "rows": 10,
+          "lang": "en"
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "provider": "booking-com",
+            "capability": "hotels/search",
+            "data": {
+              "adults": 2,
+              "checkin": "2026-12-12",
+              "checkout": "2026-12-15",
+              "children_ages": [],
+              "count": 3,
+              "currency": "INR",
+              "dest_id": -2092174,
+              "dest_type": "CITY",
+              "nights": 3,
+              "observed_at_ms": 1796291700000,
+              "offset": 0,
+              "rooms": 1,
+              "rows": 10,
+              "sort": "price",
+              "results": [
+                {
+                  "accommodation_type_id": 204,
+                  "excluded_charges_all_priced": false,
+                  "free_cancellation": true,
+                  "hotel_id": 9100031,
+                  "is_closed": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "name": "Unpriced Charges Hotel",
+                  "price": {
+                    "amount": 9000,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_including_excluded_charges": {
+                    "amount": 9900,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "recommended_units": [
+                    {
+                      "occupancy": 2,
+                      "quantity": 1,
+                      "price_per_unit": {
+                        "amount": 12000,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "room_name": "Deluxe Double Room"
+                    }
+                  ],
+                  "review_score": 8.4,
+                  "url": "https://www.booking.com/hotel/in/sea-breeze-residency-mumbai.html"
+                },
+                {
+                  "accommodation_type_id": 204,
+                  "excluded_charges_all_priced": null,
+                  "free_cancellation": true,
+                  "hotel_id": 9100032,
+                  "is_closed": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "name": "Base Price Hotel",
+                  "price": {
+                    "amount": 6000,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_including_excluded_charges": null,
+                  "recommended_units": [
+                    {
+                      "occupancy": 2,
+                      "quantity": 1,
+                      "price_per_unit": {
+                        "amount": 12000,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "room_name": "Deluxe Double Room"
+                    }
+                  ],
+                  "review_score": 8.4,
+                  "url": "https://www.booking.com/hotel/in/sea-breeze-residency-mumbai.html"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

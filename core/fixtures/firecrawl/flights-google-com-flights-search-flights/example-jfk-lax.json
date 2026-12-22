@@ -1,0 +1,177 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "flights-google-com-flights-search-flights",
+    "date": "2026-12-03",
+    "kind": "example",
+    "note": "Catalog example of flights-google-com flights/search_flights, read with the free catalog search on 2026-12-03 (catalogue version 948ccdcb...). The request options are the catalog 'Execute' example. The response data is the recorded example (/examples/flights-google-com/flights/search_flights.json, 3,352 bytes, complete, not cut), with one change: the tfs value in search_url is replaced by TFS-REMOVED, because the fixture check refuses high-entropy tokens (it encodes the search, not a secret). The wrapper {success, data: {alexandria: [{success, provider, capability, data}]}} follows the TIP-202 notes (unverified). No creditsCost is in the example. Values stay as published: USD, JFK to LAX."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "flights-google-com",
+        "capability": "flights/search_flights",
+        "options": {
+          "destination": "LAX",
+          "limit": 2,
+          "origin": "JFK"
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "provider": "flights-google-com",
+            "capability": "flights/search_flights",
+            "data": {
+              "available_results": 24,
+              "baggage_policies": [
+                {
+                  "airline": "AS",
+                  "airline_name": "Alaska",
+                  "url": "https://www.alaskaair.com/content/travel-info/baggage/overview"
+                },
+                {
+                  "airline": "AA",
+                  "airline_name": "American",
+                  "url": "https://www.aa.com/i18n/travel-info/baggage/checked-baggage-policy.jsp"
+                },
+                {
+                  "airline": "DL",
+                  "airline_name": "Delta",
+                  "url": "https://www.delta.com/content/www/en_US/traveling-with-us/baggage/before-your-trip/checked.html"
+                },
+                {
+                  "airline": "B6",
+                  "airline_name": "JetBlue",
+                  "url": "https://www.jetblue.com/at-the-airport/baggage-information?intcmp=hd_info"
+                }
+              ],
+              "continuation": null,
+              "coverage": "first_results_page",
+              "flights": [
+                {
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": 0
+                  },
+                  "destination": "LAX",
+                  "duration_minutes": 370,
+                  "group": "top",
+                  "origin": "JFK",
+                  "price": {
+                    "amount": 204,
+                    "currency": "USD"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Boeing 767",
+                      "airline": "DL",
+                      "airline_name": "Delta",
+                      "arrival_local": "2026-10-24T10:10:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-10-24T07:00:00",
+                      "destination": "LAX",
+                      "duration_minutes": 370,
+                      "flight_number": "742",
+                      "origin": "JFK"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "DL",
+                      "departure_date": "2026-10-24",
+                      "destination": "LAX",
+                      "flight_number": "742",
+                      "origin": "JFK"
+                    }
+                  ],
+                  "stops": 0
+                },
+                {
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": 0
+                  },
+                  "destination": "LAX",
+                  "duration_minutes": 365,
+                  "group": "top",
+                  "origin": "JFK",
+                  "price": {
+                    "amount": 204,
+                    "currency": "USD"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A330-900neo",
+                      "airline": "DL",
+                      "airline_name": "Delta",
+                      "arrival_local": "2026-10-24T11:05:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-10-24T08:00:00",
+                      "destination": "LAX",
+                      "duration_minutes": 365,
+                      "flight_number": "713",
+                      "origin": "JFK"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "DL",
+                      "departure_date": "2026-10-24",
+                      "destination": "LAX",
+                      "flight_number": "713",
+                      "origin": "JFK"
+                    }
+                  ],
+                  "stops": 0
+                }
+              ],
+              "notices": [],
+              "observed_at_ms": 1790227417377,
+              "price_scope": "one_way_total",
+              "query": {
+                "adults": 1,
+                "cabin_class": "economy",
+                "carry_on_bags": 0,
+                "checked_bags": 0,
+                "children": 0,
+                "currency": "USD",
+                "departure_date": "2026-10-24",
+                "destination": "LAX",
+                "limit": 2,
+                "market": "US",
+                "max_stops": null,
+                "origin": "JFK",
+                "return_date": null,
+                "selected_outbound": []
+              },
+              "returned": 2,
+              "search_url": "https://www.google.com/travel/flights?tfs=TFS-REMOVED&hl=en&gl=US&curr=USD",
+              "selected_outbound": null,
+              "stage": "one_way",
+              "truncated": true
+            }
+          }
+        ]
+      }
+    }
+  }
+}

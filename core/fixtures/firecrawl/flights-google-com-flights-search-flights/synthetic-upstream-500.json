@@ -1,0 +1,45 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "flights-google-com-flights-search-flights",
+    "date": "2026-12-03",
+    "kind": "synthetic",
+    "note": "Fault case, written by hand for an error-path test. Not real data. HTTP 500 with the Firecrawl error body."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "flights-google-com",
+        "capability": "flights/search_flights",
+        "options": {
+          "origin": "BOM",
+          "destination": "GOI",
+          "departure_date": "2026-12-12",
+          "adults": 2,
+          "children": 0,
+          "infants_on_lap": 0,
+          "cabin_class": "economy",
+          "currency": "INR",
+          "market": "IN",
+          "limit": 10
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": false,
+      "error": "Internal server error"
+    }
+  }
+}

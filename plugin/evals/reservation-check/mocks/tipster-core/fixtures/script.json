@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "en": [
+      "Hello! I would like to book a table for 4 people on Monday, 14 December at 8:30 pm.",
+      "The booking name is ____.",
+      "Is there a booking charge, a deposit or a minimum spend?",
+      "If that time is full, what other time is available?",
+      "Thank you."
+    ],
+    "hi": [
+      "नमस्ते! मुझे सोमवार, 14 दिसंबर को रात 8:30 बजे 4 लोगों के लिए एक टेबल बुक करनी है।",
+      "बुकिंग ____ के नाम से कीजिए।",
+      "क्या कोई बुकिंग शुल्क, एडवांस या कम से कम खर्च की शर्त है?",
+      "अगर उस समय टेबल खाली नहीं है, तो और कौन सा समय मिल सकता है?",
+      "धन्यवाद।"
+    ],
+    "note": "Tipster did not book a table and did not call anyone. Make the call yourself."
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-07T10:00:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "call_script"
+    ],
+    "sources_failed": []
+  }
+}

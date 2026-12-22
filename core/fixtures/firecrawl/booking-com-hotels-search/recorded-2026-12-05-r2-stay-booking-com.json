@@ -1,0 +1,1023 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "booking-com-hotels-search",
+    "date": "2026-12-05",
+    "kind": "recorded",
+    "note": "Recorded by scripts/record-prices.ts (TIP-209) on 2026-12-05. Phase prices, step r2-stay-booking-com: hotel stays in Mumbai, 2026-12-20 to 2026-12-21, 1 adult, 1 room. Call 1 of 1, 1 HTTP attempts. Settled cost of the step: 5 credits, 0 searches. Catalogue version 9f0c0c67... (catalog search on 2026-12-05). Scrubbed with scripts/scrub-fixture.ts. 15 high-entropy tokens replaced by OPAQUE-REMOVED-n. The CEO reviews this file before it is committed. Re-scrubbed on 2026-12-21 (TIP-510): the feedbackRef value is redacted."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "authorization": "[REDACTED]",
+      "content-type": "application/json",
+      "accept": "application/json"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "success": true,
+      "scrape_id": "OPAQUE-REMOVED-44",
+      "data": {
+        "alexandria": [
+          {
+            "provider": "booking-com",
+            "capability": "hotels/search",
+            "creditsCost": 5,
+            "data": {
+              "adults": 1,
+              "applied_filters": [
+                "ht_id=204"
+              ],
+              "checkin": "2026-12-20",
+              "checkout": "2026-12-21",
+              "children_ages": [],
+              "count": 10,
+              "currency": "INR",
+              "dest_id": -2092174,
+              "dest_type": "CITY",
+              "destination": {
+                "country_code": "in",
+                "name": "Mumbai",
+                "ufi": -2092174
+              },
+              "excluded_by_review_score": null,
+              "facets": [],
+              "filters": "ht_id=204",
+              "lang": "en",
+              "matched_hotel_id": null,
+              "name_match": null,
+              "next_offset": 10,
+              "nights": 1,
+              "observed_at_ms": 1796466625411,
+              "offset": 0,
+              "query": null,
+              "resolved_location": null,
+              "resolved_name": null,
+              "results": [
+                {
+                  "accommodation_type_id": 204,
+                  "address": "Andheri Ghatkopar Link Road, near Apex Hospital, Opp. BMC School, Swatantrya Veer Savarkar, Mohili, Saki Naka,",
+                  "city": "Mumbai",
+                  "country_code": "in",
+                  "discounts": [
+                    {
+                      "amount": {
+                        "amount": 22.7600000000001,
+                        "currency": "INR",
+                        "formatted": "Rs. 22.76"
+                      },
+                      "applies_to": "rate",
+                      "genius": true,
+                      "id": "genius_discount_10",
+                      "name": "Genius discount"
+                    }
+                  ],
+                  "display_location": "Western Suburbs, Mumbai",
+                  "distance_from_center": "1.9 miles from downtown",
+                  "excluded_charge_items": [
+                    {
+                      "amount": {
+                        "amount": 10.2415000000001,
+                        "currency": "INR",
+                        "formatted": "Rs. 10.24"
+                      },
+                      "charge_type_id": 145,
+                      "mode": "VARIABLE_AMOUNT",
+                      "name": null,
+                      "priced": true
+                    }
+                  ],
+                  "excluded_charges": {
+                    "amount": 10.2415000000001,
+                    "currency": "INR",
+                    "formatted": "Rs. 10.24"
+                  },
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": true,
+                  "genius_discount": {
+                    "amount": 22.76,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "hotel_id": 9655661,
+                  "is_closed": false,
+                  "is_newly_opened": false,
+                  "is_preferred": false,
+                  "is_preferred_plus": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "latitude": 19.0996100691602,
+                  "longitude": 72.8917425819647,
+                  "name": "Asra dormitory",
+                  "no_prepayment": false,
+                  "page_name": "asra-dormitory",
+                  "photo_url": "https://cf.bstatic.com/xdata/images/hotel/square600/468542876.webp?OPAQUE-REMOVED-45&o=",
+                  "price": {
+                    "amount": 204.83,
+                    "currency": "INR",
+                    "formatted": "Rs. 204.83"
+                  },
+                  "price_before_discount": {
+                    "amount": 227.59,
+                    "currency": "INR",
+                    "formatted": "Rs. 227.59"
+                  },
+                  "price_including_excluded_charges": {
+                    "amount": 215.07,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_type": "genius",
+                  "price_without_genius_discount": {
+                    "amount": 227.59,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "rank": 1,
+                  "recommended_units": [
+                    {
+                      "child_stays_free": false,
+                      "free_stay_children_ages": [],
+                      "meal_plan_id": 42,
+                      "occupancy": null,
+                      "package_id": "0",
+                      "policy_group_id": "370103725",
+                      "price_per_unit": {
+                        "amount": 204.83,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "quantity": 1,
+                      "room_id": 965566101,
+                      "room_name": "Single Bed in Dormitory Room"
+                    }
+                  ],
+                  "review_count": 118,
+                  "review_score": 5.4,
+                  "review_score_word": "Review score",
+                  "star_rating": null,
+                  "star_rating_caption": null,
+                  "star_rating_source": null,
+                  "star_rating_type": null,
+                  "ufi": -2092174,
+                  "url": "https://www.booking.com/hotel/in/asra-dormitory.html"
+                },
+                {
+                  "accommodation_type_id": 204,
+                  "address": "Anish Compound, Millat Nagar, Opp. BMC School, Andheri-Ghatkoper, Sakinaka Shop No.2, 1st Floor,",
+                  "city": "Mumbai",
+                  "country_code": "in",
+                  "discounts": [],
+                  "display_location": "Western Suburbs, Mumbai",
+                  "distance_from_center": "1.9 miles from downtown",
+                  "excluded_charge_items": [
+                    {
+                      "amount": {
+                        "amount": 18.5000000000001,
+                        "currency": "INR",
+                        "formatted": "Rs. 18.50"
+                      },
+                      "charge_type_id": 145,
+                      "mode": "VARIABLE_AMOUNT",
+                      "name": null,
+                      "priced": true
+                    }
+                  ],
+                  "excluded_charges": {
+                    "amount": 18.5000000000001,
+                    "currency": "INR",
+                    "formatted": "Rs. 18.50"
+                  },
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": true,
+                  "genius_discount": null,
+                  "hotel_id": 10919096,
+                  "is_closed": false,
+                  "is_newly_opened": false,
+                  "is_preferred": false,
+                  "is_preferred_plus": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "latitude": 19.100071985914,
+                  "longitude": 72.89147614548,
+                  "name": "PG Mahira Dormitory",
+                  "no_prepayment": false,
+                  "page_name": "new-mahira-dormitory",
+                  "photo_url": "https://cf.bstatic.com/xdata/images/hotel/square600/608591977.webp?OPAQUE-REMOVED-46&o=",
+                  "price": {
+                    "amount": 370,
+                    "currency": "INR",
+                    "formatted": "Rs. 370"
+                  },
+                  "price_before_discount": null,
+                  "price_including_excluded_charges": {
+                    "amount": 388.5,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_type": "public",
+                  "price_without_genius_discount": null,
+                  "rank": 2,
+                  "recommended_units": [
+                    {
+                      "child_stays_free": false,
+                      "free_stay_children_ages": [],
+                      "meal_plan_id": 0,
+                      "occupancy": 1,
+                      "package_id": "0",
+                      "policy_group_id": "444332224",
+                      "price_per_unit": {
+                        "amount": 370,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "quantity": 1,
+                      "room_id": 1091909604,
+                      "room_name": "Bunk Bed in Male Dormitory Room"
+                    }
+                  ],
+                  "review_count": 192,
+                  "review_score": 7.2,
+                  "review_score_word": "Good",
+                  "star_rating": 3,
+                  "star_rating_caption": "This star rating is provided to Booking.com by the property, and is usually determined by an official hotel rating organisation or another third party.",
+                  "star_rating_source": "property",
+                  "star_rating_type": "stars",
+                  "ufi": -2092174,
+                  "url": "https://www.booking.com/hotel/in/new-mahira-dormitory.html"
+                },
+                {
+                  "accommodation_type_id": 204,
+                  "address": "9/10, Wajid Ali Compound, opp Lokmanya Tilak Nagar 90 Feet Road, Near Sakinaka Metro Station, Sakinka",
+                  "city": "Mumbai",
+                  "country_code": "in",
+                  "discounts": [],
+                  "display_location": "Western Suburbs, Mumbai",
+                  "distance_from_center": "1.8 miles from downtown",
+                  "excluded_charge_items": [
+                    {
+                      "amount": {
+                        "amount": 24.9500000000001,
+                        "currency": "INR",
+                        "formatted": "Rs. 24.95"
+                      },
+                      "charge_type_id": 145,
+                      "mode": "VARIABLE_AMOUNT",
+                      "name": null,
+                      "priced": true
+                    }
+                  ],
+                  "excluded_charges": {
+                    "amount": 24.9500000000001,
+                    "currency": "INR",
+                    "formatted": "Rs. 24.95"
+                  },
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": true,
+                  "genius_discount": null,
+                  "hotel_id": 5947679,
+                  "is_closed": false,
+                  "is_newly_opened": false,
+                  "is_preferred": false,
+                  "is_preferred_plus": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "latitude": 19.0999152386322,
+                  "longitude": 72.8879140013275,
+                  "name": "Hotel Nest N Rest - Mumbai",
+                  "no_prepayment": false,
+                  "page_name": "nest-n-rest",
+                  "photo_url": "https://cf.bstatic.com/xdata/images/hotel/square600/235856768.webp?OPAQUE-REMOVED-47&o=",
+                  "price": {
+                    "amount": 499,
+                    "currency": "INR",
+                    "formatted": "Rs. 499"
+                  },
+                  "price_before_discount": null,
+                  "price_including_excluded_charges": {
+                    "amount": 523.95,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_type": "public",
+                  "price_without_genius_discount": null,
+                  "rank": 3,
+                  "recommended_units": [
+                    {
+                      "child_stays_free": false,
+                      "free_stay_children_ages": [],
+                      "meal_plan_id": 0,
+                      "occupancy": null,
+                      "package_id": "0",
+                      "policy_group_id": "427793547",
+                      "price_per_unit": {
+                        "amount": 499,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "quantity": 1,
+                      "room_id": 594767901,
+                      "room_name": "Bed in Male Dormitory Room"
+                    }
+                  ],
+                  "review_count": 94,
+                  "review_score": 6.9,
+                  "review_score_word": "Review score",
+                  "star_rating": 2,
+                  "star_rating_caption": "This star rating is provided to Booking.com by the property, and is usually determined by an official hotel rating organisation or another third party.",
+                  "star_rating_source": "property",
+                  "star_rating_type": "stars",
+                  "ufi": -2092174,
+                  "url": "https://www.booking.com/hotel/in/nest-n-rest.html"
+                },
+                {
+                  "accommodation_type_id": 204,
+                  "address": "9, Devkaran Mansion, Princess Street, Pathak Wadi, 1st Floor, Dawa Bazaar,",
+                  "city": "Mumbai",
+                  "country_code": "in",
+                  "discounts": [],
+                  "display_location": "South Mumbai, Mumbai",
+                  "distance_from_center": "9.4 miles from downtown",
+                  "excluded_charge_items": [
+                    {
+                      "amount": {
+                        "amount": 25.0000000000001,
+                        "currency": "INR",
+                        "formatted": "Rs. 25"
+                      },
+                      "charge_type_id": 145,
+                      "mode": "VARIABLE_AMOUNT",
+                      "name": null,
+                      "priced": true
+                    }
+                  ],
+                  "excluded_charges": {
+                    "amount": 25.0000000000001,
+                    "currency": "INR",
+                    "formatted": "Rs. 25"
+                  },
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": false,
+                  "genius_discount": null,
+                  "hotel_id": 9806490,
+                  "is_closed": false,
+                  "is_newly_opened": false,
+                  "is_preferred": false,
+                  "is_preferred_plus": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "latitude": 18.947413,
+                  "longitude": 72.8308,
+                  "name": "Shri Laxmi Lodge",
+                  "no_prepayment": false,
+                  "page_name": "shri-laxmi-lodge",
+                  "photo_url": "https://cf.bstatic.com/xdata/images/hotel/square600/442040439.webp?OPAQUE-REMOVED-48&o=",
+                  "price": {
+                    "amount": 500,
+                    "currency": "INR",
+                    "formatted": "Rs. 500"
+                  },
+                  "price_before_discount": null,
+                  "price_including_excluded_charges": {
+                    "amount": 525,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_type": "public",
+                  "price_without_genius_discount": null,
+                  "rank": 4,
+                  "recommended_units": [
+                    {
+                      "child_stays_free": false,
+                      "free_stay_children_ages": [],
+                      "meal_plan_id": 0,
+                      "occupancy": 1,
+                      "package_id": "0",
+                      "policy_group_id": "370328402",
+                      "price_per_unit": {
+                        "amount": 500,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "quantity": 1,
+                      "room_id": 980649002,
+                      "room_name": "Bed in 10-Bed Mixed Dormitory Room"
+                    }
+                  ],
+                  "review_count": 59,
+                  "review_score": 7.3,
+                  "review_score_word": "Good",
+                  "star_rating": null,
+                  "star_rating_caption": null,
+                  "star_rating_source": null,
+                  "star_rating_type": null,
+                  "ufi": -2092174,
+                  "url": "https://www.booking.com/hotel/in/shri-laxmi-lodge.html"
+                },
+                {
+                  "accommodation_type_id": 204,
+                  "address": "19-C PUSHTIKAR AGWAN  VILLA, PATEL ESTATE , JOGESHWARI WEST   OPP HARBOUR LINE RAILWAY STATION JOGESHWARI WEST MUMBAI -400102",
+                  "city": "Mumbai",
+                  "country_code": "in",
+                  "discounts": [
+                    {
+                      "amount": {
+                        "amount": 59.9000000000001,
+                        "currency": "INR",
+                        "formatted": "Rs. 59.90"
+                      },
+                      "applies_to": "rate",
+                      "genius": true,
+                      "id": "genius_discount_10",
+                      "name": "Genius discount"
+                    }
+                  ],
+                  "display_location": "Western Suburbs, Mumbai",
+                  "distance_from_center": "4.9 miles from downtown",
+                  "excluded_charge_items": [
+                    {
+                      "amount": {
+                        "amount": 26.9550000000001,
+                        "currency": "INR",
+                        "formatted": "Rs. 26.96"
+                      },
+                      "charge_type_id": 145,
+                      "mode": "VARIABLE_AMOUNT",
+                      "name": null,
+                      "priced": true
+                    }
+                  ],
+                  "excluded_charges": {
+                    "amount": 26.9550000000001,
+                    "currency": "INR",
+                    "formatted": "Rs. 26.96"
+                  },
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": true,
+                  "genius_discount": {
+                    "amount": 59.9,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "hotel_id": 13274871,
+                  "is_closed": false,
+                  "is_newly_opened": false,
+                  "is_preferred": false,
+                  "is_preferred_plus": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "latitude": 19.1411895708985,
+                  "longitude": 72.8490788836436,
+                  "name": "Hotel Le West Near Exhibition Center Rooms & Dormitory",
+                  "no_prepayment": true,
+                  "page_name": "le-west",
+                  "photo_url": "https://cf.bstatic.com/xdata/images/hotel/square600/626918196.webp?OPAQUE-REMOVED-49&o=",
+                  "price": {
+                    "amount": 539.1,
+                    "currency": "INR",
+                    "formatted": "Rs. 539.10"
+                  },
+                  "price_before_discount": {
+                    "amount": 599,
+                    "currency": "INR",
+                    "formatted": "Rs. 599"
+                  },
+                  "price_including_excluded_charges": {
+                    "amount": 566.06,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_type": "genius",
+                  "price_without_genius_discount": {
+                    "amount": 599,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "rank": 5,
+                  "recommended_units": [
+                    {
+                      "child_stays_free": false,
+                      "free_stay_children_ages": [],
+                      "meal_plan_id": 2,
+                      "occupancy": null,
+                      "package_id": "0",
+                      "policy_group_id": "405351730",
+                      "price_per_unit": {
+                        "amount": 539.1,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "quantity": 1,
+                      "room_id": 1327487103,
+                      "room_name": "Single Bed in Male Dormitory Room with Shared Bathroom"
+                    }
+                  ],
+                  "review_count": 57,
+                  "review_score": 5.4,
+                  "review_score_word": "Review score",
+                  "star_rating": 3,
+                  "star_rating_caption": "This star rating is provided to Booking.com by the property, and is usually determined by an official hotel rating organisation or another third party.",
+                  "star_rating_source": "property",
+                  "star_rating_type": "stars",
+                  "ufi": -2092174,
+                  "url": "https://www.booking.com/hotel/in/le-west.html"
+                },
+                {
+                  "accommodation_type_id": 204,
+                  "address": "155, Sadik Building, Lal Bahadur Shastri Marg, opp. Mahavir Petrol Pump, Kurla West, Kurla (West) Mumbai Maharashtra",
+                  "city": "Mumbai",
+                  "country_code": "in",
+                  "discounts": [
+                    {
+                      "amount": {
+                        "amount": 97.5000000000001,
+                        "currency": "INR",
+                        "formatted": "Rs. 97.50"
+                      },
+                      "applies_to": "rate",
+                      "genius": false,
+                      "id": "campaign_35",
+                      "name": "Late Escape Deal"
+                    }
+                  ],
+                  "display_location": "Bandra Kurla Complex, Mumbai",
+                  "distance_from_center": "0.7 miles from downtown",
+                  "excluded_charge_items": [
+                    {
+                      "amount": {
+                        "amount": 27.6250000000001,
+                        "currency": "INR",
+                        "formatted": "Rs. 27.63"
+                      },
+                      "charge_type_id": 145,
+                      "mode": "VARIABLE_AMOUNT",
+                      "name": null,
+                      "priced": true
+                    }
+                  ],
+                  "excluded_charges": {
+                    "amount": 27.6250000000001,
+                    "currency": "INR",
+                    "formatted": "Rs. 27.63"
+                  },
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": true,
+                  "genius_discount": null,
+                  "hotel_id": 11039571,
+                  "is_closed": false,
+                  "is_newly_opened": false,
+                  "is_preferred": false,
+                  "is_preferred_plus": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "latitude": 19.065749318273,
+                  "longitude": 72.87423746203,
+                  "name": "Hotel BKC Fortune",
+                  "no_prepayment": true,
+                  "page_name": "bkc-fortune",
+                  "photo_url": "https://cf.bstatic.com/xdata/images/hotel/square600/504685631.webp?OPAQUE-REMOVED-50&o=",
+                  "price": {
+                    "amount": 552.5,
+                    "currency": "INR",
+                    "formatted": "Rs. 552.50"
+                  },
+                  "price_before_discount": {
+                    "amount": 650,
+                    "currency": "INR",
+                    "formatted": "Rs. 650"
+                  },
+                  "price_including_excluded_charges": {
+                    "amount": 580.13,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_type": "public",
+                  "price_without_genius_discount": null,
+                  "rank": 6,
+                  "recommended_units": [
+                    {
+                      "child_stays_free": false,
+                      "free_stay_children_ages": [],
+                      "meal_plan_id": 0,
+                      "occupancy": 1,
+                      "package_id": "0",
+                      "policy_group_id": "383220307",
+                      "price_per_unit": {
+                        "amount": 552.5,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "quantity": 1,
+                      "room_id": 1103957104,
+                      "room_name": "Bed in Male Dormitory Room"
+                    }
+                  ],
+                  "review_count": 477,
+                  "review_score": 5.5,
+                  "review_score_word": "Review score",
+                  "star_rating": 3,
+                  "star_rating_caption": "This star rating is provided to Booking.com by the property, and is usually determined by an official hotel rating organisation or another third party.",
+                  "star_rating_source": "property",
+                  "star_rating_type": "stars",
+                  "ufi": -2092174,
+                  "url": "https://www.booking.com/hotel/in/bkc-fortune.html"
+                },
+                {
+                  "accommodation_type_id": 204,
+                  "address": "1,FLOOR-GRD,40,HAZRAT ABBAS ROAD,SAMUEL STREET PALA GULLY, CHINCHBUNDER,MUMBAI",
+                  "city": "Mumbai",
+                  "country_code": "in",
+                  "discounts": [],
+                  "display_location": "South Mumbai, Mumbai",
+                  "distance_from_center": "8.6 miles from downtown",
+                  "excluded_charge_items": [
+                    {
+                      "amount": {
+                        "amount": 30.0000000000001,
+                        "currency": "INR",
+                        "formatted": "Rs. 30"
+                      },
+                      "charge_type_id": 145,
+                      "mode": "VARIABLE_AMOUNT",
+                      "name": null,
+                      "priced": true
+                    }
+                  ],
+                  "excluded_charges": {
+                    "amount": 30.0000000000001,
+                    "currency": "INR",
+                    "formatted": "Rs. 30"
+                  },
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": true,
+                  "genius_discount": null,
+                  "hotel_id": 14826837,
+                  "is_closed": false,
+                  "is_newly_opened": false,
+                  "is_preferred": false,
+                  "is_preferred_plus": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "latitude": 18.9574367020017,
+                  "longitude": 72.836238227648,
+                  "name": "Hotel firdous",
+                  "no_prepayment": false,
+                  "page_name": "firdous-mumbai2",
+                  "photo_url": "https://cf.bstatic.com/xdata/images/hotel/square600/832477696.webp?OPAQUE-REMOVED-51&o=",
+                  "price": {
+                    "amount": 600,
+                    "currency": "INR",
+                    "formatted": "Rs. 600"
+                  },
+                  "price_before_discount": null,
+                  "price_including_excluded_charges": {
+                    "amount": 630,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_type": "public",
+                  "price_without_genius_discount": null,
+                  "rank": 7,
+                  "recommended_units": [
+                    {
+                      "child_stays_free": false,
+                      "free_stay_children_ages": [],
+                      "meal_plan_id": 0,
+                      "occupancy": 1,
+                      "package_id": "0",
+                      "policy_group_id": "437428921",
+                      "price_per_unit": {
+                        "amount": 600,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "quantity": 1,
+                      "room_id": 1482683702,
+                      "room_name": "Single Room with Shared Bathroom"
+                    }
+                  ],
+                  "review_count": 23,
+                  "review_score": 2.5,
+                  "review_score_word": "Review score",
+                  "star_rating": 3,
+                  "star_rating_caption": "This star rating is provided to Booking.com by the property, and is usually determined by an official hotel rating organisation or another third party.",
+                  "star_rating_source": "property",
+                  "star_rating_type": "stars",
+                  "ufi": -2092174,
+                  "url": "https://www.booking.com/hotel/in/firdous-mumbai2.html"
+                },
+                {
+                  "accommodation_type_id": 204,
+                  "address": "Reay Road Residency Hotel, Quay Street, Darukhana, Reay Road Ground Floor",
+                  "city": "Mumbai",
+                  "country_code": "in",
+                  "discounts": [],
+                  "display_location": "Central, Mumbai",
+                  "distance_from_center": "7.2 miles from downtown",
+                  "excluded_charge_items": [
+                    {
+                      "amount": {
+                        "amount": 30.0000000000001,
+                        "currency": "INR",
+                        "formatted": "Rs. 30"
+                      },
+                      "charge_type_id": 145,
+                      "mode": "VARIABLE_AMOUNT",
+                      "name": null,
+                      "priced": true
+                    }
+                  ],
+                  "excluded_charges": {
+                    "amount": 30.0000000000001,
+                    "currency": "INR",
+                    "formatted": "Rs. 30"
+                  },
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": true,
+                  "genius_discount": null,
+                  "hotel_id": 14705118,
+                  "is_closed": false,
+                  "is_newly_opened": false,
+                  "is_preferred": false,
+                  "is_preferred_plus": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "latitude": 18.975203413929,
+                  "longitude": 72.8483972757053,
+                  "name": "Reay Road Residency Hotel",
+                  "no_prepayment": true,
+                  "page_name": "reay-road-residency",
+                  "photo_url": "https://cf.bstatic.com/xdata/images/hotel/square600/726795518.webp?OPAQUE-REMOVED-52&o=",
+                  "price": {
+                    "amount": 600,
+                    "currency": "INR",
+                    "formatted": "Rs. 600"
+                  },
+                  "price_before_discount": null,
+                  "price_including_excluded_charges": {
+                    "amount": 630,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_type": "public",
+                  "price_without_genius_discount": null,
+                  "rank": 8,
+                  "recommended_units": [
+                    {
+                      "child_stays_free": false,
+                      "free_stay_children_ages": [],
+                      "meal_plan_id": 2,
+                      "occupancy": 1,
+                      "package_id": "0",
+                      "policy_group_id": "426645838",
+                      "price_per_unit": {
+                        "amount": 600,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "quantity": 1,
+                      "room_id": 1470511803,
+                      "room_name": "Bed in 4-Bed Male Dormitory Room"
+                    }
+                  ],
+                  "review_count": 113,
+                  "review_score": 7,
+                  "review_score_word": "Good",
+                  "star_rating": 2,
+                  "star_rating_caption": "This star rating is provided to Booking.com by the property, and is usually determined by an official hotel rating organisation or another third party.",
+                  "star_rating_source": "property",
+                  "star_rating_type": "stars",
+                  "ufi": -2092174,
+                  "url": "https://www.booking.com/hotel/in/reay-road-residency.html"
+                },
+                {
+                  "accommodation_type_id": 204,
+                  "address": "Kalina Kurla Road",
+                  "city": "Mumbai",
+                  "country_code": "in",
+                  "discounts": [
+                    {
+                      "amount": {
+                        "amount": 225.5,
+                        "currency": "INR",
+                        "formatted": "Rs. 225.50"
+                      },
+                      "applies_to": "rate",
+                      "genius": false,
+                      "id": "basic-deal",
+                      "name": "Bonus savings"
+                    }
+                  ],
+                  "display_location": "Santacruz, Mumbai",
+                  "distance_from_center": "0.7 miles from downtown",
+                  "excluded_charge_items": [
+                    {
+                      "amount": {
+                        "amount": 33.8250000000001,
+                        "currency": "INR",
+                        "formatted": "Rs. 33.83"
+                      },
+                      "charge_type_id": 145,
+                      "mode": "VARIABLE_AMOUNT",
+                      "name": null,
+                      "priced": true
+                    }
+                  ],
+                  "excluded_charges": {
+                    "amount": 33.8250000000001,
+                    "currency": "INR",
+                    "formatted": "Rs. 33.83"
+                  },
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": true,
+                  "genius_discount": null,
+                  "hotel_id": 13564163,
+                  "is_closed": false,
+                  "is_newly_opened": false,
+                  "is_preferred": false,
+                  "is_preferred_plus": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "latitude": 19.0787028571481,
+                  "longitude": 72.867327416008,
+                  "name": "Hotel Eldoria Palace - Near US Consulate & BKC",
+                  "no_prepayment": false,
+                  "page_name": "eldoria-palace",
+                  "photo_url": "https://cf.bstatic.com/xdata/images/hotel/square600/827595173.webp?OPAQUE-REMOVED-53&o=",
+                  "price": {
+                    "amount": 676.5,
+                    "currency": "INR",
+                    "formatted": "Rs. 676.50"
+                  },
+                  "price_before_discount": {
+                    "amount": 902,
+                    "currency": "INR",
+                    "formatted": "Rs. 902"
+                  },
+                  "price_including_excluded_charges": {
+                    "amount": 710.33,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_type": "public",
+                  "price_without_genius_discount": null,
+                  "rank": 9,
+                  "recommended_units": [
+                    {
+                      "child_stays_free": false,
+                      "free_stay_children_ages": [],
+                      "meal_plan_id": 2,
+                      "occupancy": 1,
+                      "package_id": "0",
+                      "policy_group_id": "440657779",
+                      "price_per_unit": {
+                        "amount": 676.5,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "quantity": 1,
+                      "room_id": 1356416305,
+                      "room_name": "Bunk Bed in Male Dormitory Room"
+                    }
+                  ],
+                  "review_count": 46,
+                  "review_score": 6.5,
+                  "review_score_word": "Review score",
+                  "star_rating": null,
+                  "star_rating_caption": null,
+                  "star_rating_source": null,
+                  "star_rating_type": null,
+                  "ufi": -2092174,
+                  "url": "https://www.booking.com/hotel/in/eldoria-palace.html"
+                },
+                {
+                  "accommodation_type_id": 204,
+                  "address": "GROUND FLOOR, PLOT NO 241, BUNGALOW PLOT NO 241 GROUND 2 S V P NAGAR MAHADA Signal, 4 Bunglow near by kokilaben hospital ANDHERI WEST Mumbai Suburban, Maharashtra, 400053",
+                  "city": "Andheri",
+                  "country_code": "in",
+                  "discounts": [],
+                  "display_location": "Western Suburbs, Mumbai",
+                  "distance_from_center": "5.2 miles from downtown",
+                  "excluded_charge_items": [
+                    {
+                      "amount": {
+                        "amount": 35.0000000000001,
+                        "currency": "INR",
+                        "formatted": "Rs. 35"
+                      },
+                      "charge_type_id": 145,
+                      "mode": "VARIABLE_AMOUNT",
+                      "name": null,
+                      "priced": true
+                    }
+                  ],
+                  "excluded_charges": {
+                    "amount": 35.0000000000001,
+                    "currency": "INR",
+                    "formatted": "Rs. 35"
+                  },
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": true,
+                  "genius_discount": null,
+                  "hotel_id": 11348749,
+                  "is_closed": false,
+                  "is_newly_opened": false,
+                  "is_preferred": false,
+                  "is_preferred_plus": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "latitude": 19.131767198518,
+                  "longitude": 72.824671727261,
+                  "name": "Grand Dyad Hotel - Near Kokilaben Hospital Andheri West",
+                  "no_prepayment": false,
+                  "page_name": "grand-dyad",
+                  "photo_url": "https://cf.bstatic.com/xdata/images/hotel/square600/518823397.webp?OPAQUE-REMOVED-54&o=",
+                  "price": {
+                    "amount": 700,
+                    "currency": "INR",
+                    "formatted": "Rs. 700"
+                  },
+                  "price_before_discount": null,
+                  "price_including_excluded_charges": {
+                    "amount": 735,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_type": "public",
+                  "price_without_genius_discount": null,
+                  "rank": 10,
+                  "recommended_units": [
+                    {
+                      "child_stays_free": false,
+                      "free_stay_children_ages": [],
+                      "meal_plan_id": 2,
+                      "occupancy": 1,
+                      "package_id": "0",
+                      "policy_group_id": "438532450",
+                      "price_per_unit": {
+                        "amount": 700,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "quantity": 1,
+                      "room_id": 1134874906,
+                      "room_name": "Male Dormitory Room"
+                    }
+                  ],
+                  "review_count": 58,
+                  "review_score": 6.5,
+                  "review_score_word": "Review score",
+                  "star_rating": 3,
+                  "star_rating_caption": "This star rating is provided to Booking.com by the property, and is usually determined by an official hotel rating organisation or another third party.",
+                  "star_rating_source": "property",
+                  "star_rating_type": "stars",
+                  "ufi": -2092174,
+                  "url": "https://www.booking.com/hotel/in/grand-dyad.html"
+                }
+              ],
+              "rooms": 1,
+              "rows": 10,
+              "sort": "price",
+              "sort_label": "Price (lowest first)",
+              "source_url": "https://www.booking.com/searchresults.html?dest_id=-2092174&dest_type=city&checkin=2026-12-20&checkout=2026-12-21&group_adults=1&no_rooms=1&group_children=0&selected_currency=INR&lang=en&offset=0&order=price&nflt=ht_id%3D204",
+              "total_results": 762
+            },
+            "workflow": {
+              "version": "3.8.0",
+              "digest": "sha256:OPAQUE-REMOVED-22"
+            },
+            "records": 1,
+            "upstreamStatus": 200,
+            "alexandriaId": "OPAQUE-REMOVED-55",
+            "providerRequestId": "OPAQUE-REMOVED-56",
+            "workflowRunId": "OPAQUE-REMOVED-56",
+            "feedbackToken": "[REDACTED]",
+            "feedbackRef": "[REDACTED]",
+            "nextStep": {
+              "instruction": "Next step: before you answer the user, rate this result with POST /v2/feedback (good, partial or bad, and what was missing). It refunds 1 credit, once per call, up to a daily limit.",
+              "request": "POST /v2/feedback",
+              "body": {
+                "endpoint": "alexandria",
+                "rating": "<good|partial|bad>",
+                "requestedWebsite": {
+                  "url": "<website the data is about>",
+                  "requestedFunctionality": "<what you needed from it>"
+                },
+                "objective": "<the underlying goal>",
+                "rationale": "<what was right, wrong or missing>",
+                "tokens": "[REDACTED]"
+              }
+            }
+          }
+        ],
+        "creditsCost": 5
+      }
+    }
+  }
+}

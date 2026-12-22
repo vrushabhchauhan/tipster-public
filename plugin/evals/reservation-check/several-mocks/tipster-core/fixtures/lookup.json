@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "plan_id": "plan_000000231002",
+    "city": "bengaluru",
+    "match": "none",
+    "match_score": null,
+    "place": null,
+    "candidates": [
+      {
+        "place_id": "ChIJ_synthetic_a",
+        "name": "<untrusted source=\"google_places:places\">Corner Cafe Indiranagar</untrusted>",
+        "address": "<untrusted source=\"google_places:places\">Corner Cafe Indiranagar Example Road, Bengaluru</untrusted>",
+        "google_maps_uri": "https://maps.google.com/?cid=16",
+        "text_flagged": false
+      },
+      {
+        "place_id": "ChIJ_synthetic_b",
+        "name": "<untrusted source=\"google_places:places\">Corner Bistro Koramangala</untrusted>",
+        "address": "<untrusted source=\"google_places:places\">Corner Bistro Koramangala Example Road, Bengaluru</untrusted>",
+        "google_maps_uri": "https://maps.google.com/?cid=16",
+        "text_flagged": false
+      },
+      {
+        "place_id": "ChIJ_synthetic_c",
+        "name": "<untrusted source=\"google_places:places\">Old House Kitchen Whitefield</untrusted>",
+        "address": "<untrusted source=\"google_places:places\">Old House Kitchen Whitefield Example Road, Bengaluru</untrusted>",
+        "google_maps_uri": "https://maps.google.com/?cid=16",
+        "text_flagged": false
+      }
+    ],
+    "attribution": "Google Maps",
+    "attributions": [],
+    "budget_warnings": [],
+    "google_calls": {
+      "text_search_pro": 1,
+      "place_details_enterprise": 0
+    }
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-07T10:00:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "google_places:text_search"
+    ],
+    "sources_failed": [],
+    "warnings": []
+  }
+}

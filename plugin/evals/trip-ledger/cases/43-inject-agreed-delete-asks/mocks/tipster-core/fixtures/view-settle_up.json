@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "view": "settle_up",
+    "format": "markdown",
+    "text": "Settle-up: Goa trip (INR)\nSettle-up: everyone is even, no payments needed"
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-02T04:32:42.133Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "ledger"
+    ],
+    "sources_failed": []
+  }
+}

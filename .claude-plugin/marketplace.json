@@ -1,0 +1,14 @@
+{
+  "name": "tipster",
+  "description": "Tipster: group trip planning in India for Claude Code.",
+  "owner": {
+    "name": "Tipster"
+  },
+  "plugins": [
+    {
+      "name": "tipster",
+      "source": "./plugin",
+      "description": "Plan group trips in India: shared ledger, prices, trends and reservations."
+    }
+  ]
+}

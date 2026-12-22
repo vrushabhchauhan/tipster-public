@@ -1,0 +1,22 @@
+{
+  "ok": false,
+  "partial": false,
+  "data": null,
+  "errors": [
+    {
+      "code": "ILLEGAL_TRANSITION",
+      "source": "ledger",
+      "message": "An item cannot move from cancelled to booked.",
+      "retryable": false
+    }
+  ],
+  "meta": {
+    "fetched_at": "2026-12-07T10:00:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [],
+    "sources_failed": [
+      "ledger"
+    ]
+  }
+}

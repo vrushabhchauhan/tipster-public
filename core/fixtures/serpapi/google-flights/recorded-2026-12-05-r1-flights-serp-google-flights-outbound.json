@@ -1,0 +1,811 @@
+{
+  "header": {
+    "provider": "serpapi",
+    "capability": "google-flights",
+    "date": "2026-12-05",
+    "kind": "recorded",
+    "note": "Recorded by scripts/record-prices.ts (TIP-209) on 2026-12-05. Phase prices, step r1-flights-serp-google-flights: round-trip flights, Mumbai to Goa (J5), 2026-12-19 and 2026-12-22, 2 adults. Call 1 of 2, 1 HTTP attempts. Settled cost of the step: 0 credits, 2 searches. Scrubbed with scripts/scrub-fixture.ts. 9 high-entropy tokens replaced by OPAQUE-REMOVED-n. The CEO reviews this file before it is committed."
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search?engine=google_flights&departure_id=BOM&arrival_id=GOI&outbound_date=2026-12-19&type=1&adults=2&children=0&infants_on_lap=0&travel_class=1&currency=INR&gl=in&hl=en&return_date=2026-12-22&output=json&api_key=[REDACTED]",
+    "headers": {
+      "accept": "application/json"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "[REDACTED]",
+        "status": "Success",
+        "json_endpoint": "https://serpapi.com/searches/[REDACTED]",
+        "markdown_endpoint": "https://serpapi.com/searches/[REDACTED]",
+        "created_at": "2026-12-05 10:30:04 UTC",
+        "processed_at": "2026-12-05 10:30:04 UTC",
+        "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&OPAQUE-REMOVED-6&tfu=EgIIAQ",
+        "raw_html_file": "https://serpapi.com/searches/[REDACTED]",
+        "prettify_html_file": "https://serpapi.com/searches/[REDACTED]",
+        "total_time_taken": 5.4
+      },
+      "search_parameters": {
+        "engine": "google_flights",
+        "hl": "en",
+        "gl": "in",
+        "type": "1",
+        "departure_id": "BOM",
+        "arrival_id": "GOI",
+        "outbound_date": "2026-12-19",
+        "return_date": "2026-12-22",
+        "travel_class": 1,
+        "adults": 2,
+        "children": 0,
+        "infants_on_lap": 0,
+        "currency": "INR"
+      },
+      "best_flights": [
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                "id": "BOM",
+                "time": "2026-12-19 17:20"
+              },
+              "arrival_airport": {
+                "name": "Goa Dabolim International Airport",
+                "id": "GOI",
+                "time": "2026-12-19 18:45"
+              },
+              "duration": 85,
+              "airplane": "Airbus A320neo",
+              "airline": "IndiGo",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+              "travel_class": "Economy",
+              "flight_number": "6E 6064",
+              "legroom": "28 in",
+              "extensions": [
+                "Below average legroom (28 in)",
+                "Carbon emissions estimate: 92 kg"
+              ],
+              "often_delayed_by_over_30_min": true
+            }
+          ],
+          "total_duration": 85,
+          "carbon_emissions": {
+            "this_flight": 93000,
+            "typical_for_this_route": 92000,
+            "difference_percent": 1
+          },
+          "price": 20556,
+          "type": "Round trip",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+          "departure_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                "id": "BOM",
+                "time": "2026-12-19 17:45"
+              },
+              "arrival_airport": {
+                "name": "Goa Dabolim International Airport",
+                "id": "GOI",
+                "time": "2026-12-19 19:10"
+              },
+              "duration": 85,
+              "airplane": "Boeing 737MAX 8 Passenger",
+              "airline": "Air India Express",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IX.png",
+              "travel_class": "Economy",
+              "flight_number": "IX 1519",
+              "ticket_also_sold_by": [
+                "Air India"
+              ],
+              "legroom": "29 in",
+              "extensions": [
+                "Below average legroom (29 in)",
+                "In-seat USB outlet",
+                "Carbon emissions estimate: 100 kg"
+              ],
+              "often_delayed_by_over_30_min": true
+            }
+          ],
+          "total_duration": 85,
+          "carbon_emissions": {
+            "this_flight": 100000,
+            "typical_for_this_route": 92000,
+            "difference_percent": 9
+          },
+          "price": 21888,
+          "type": "Round trip",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IX.png",
+          "departure_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                "id": "BOM",
+                "time": "2026-12-19 15:25"
+              },
+              "arrival_airport": {
+                "name": "Goa Dabolim International Airport",
+                "id": "GOI",
+                "time": "2026-12-19 16:40"
+              },
+              "duration": 75,
+              "airplane": "Airbus A320neo",
+              "airline": "Air India",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+              "travel_class": "Economy",
+              "flight_number": "AI 2745",
+              "legroom": "28 in",
+              "extensions": [
+                "Below average legroom (28 in)",
+                "In-seat USB outlet",
+                "Stream media to your device",
+                "Carbon emissions estimate: 104 kg"
+              ]
+            }
+          ],
+          "total_duration": 75,
+          "carbon_emissions": {
+            "this_flight": 105000,
+            "typical_for_this_route": 92000,
+            "difference_percent": 14
+          },
+          "price": 24848,
+          "type": "Round trip",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "departure_token": "[REDACTED]"
+        }
+      ],
+      "other_flights": [
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                "id": "BOM",
+                "time": "2026-12-19 23:25"
+              },
+              "arrival_airport": {
+                "name": "Goa Dabolim International Airport",
+                "id": "GOI",
+                "time": "2026-12-20 00:40"
+              },
+              "duration": 75,
+              "airplane": "Airbus A320neo",
+              "airline": "IndiGo",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+              "travel_class": "Economy",
+              "flight_number": "6E 2268",
+              "legroom": "28 in",
+              "extensions": [
+                "Below average legroom (28 in)",
+                "Carbon emissions estimate: 92 kg"
+              ]
+            }
+          ],
+          "total_duration": 75,
+          "carbon_emissions": {
+            "this_flight": 93000,
+            "typical_for_this_route": 92000,
+            "difference_percent": 1
+          },
+          "price": 18876,
+          "type": "Round trip",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+          "departure_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                "id": "BOM",
+                "time": "2026-12-19 20:35"
+              },
+              "arrival_airport": {
+                "name": "Goa Dabolim International Airport",
+                "id": "GOI",
+                "time": "2026-12-19 22:00"
+              },
+              "duration": 85,
+              "airplane": "Airbus A320",
+              "airline": "Air India Express",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IX.png",
+              "travel_class": "Economy",
+              "flight_number": "IX 1051",
+              "ticket_also_sold_by": [
+                "Air India"
+              ],
+              "legroom": "28 in",
+              "extensions": [
+                "Below average legroom (28 in)",
+                "Carbon emissions estimate: 117 kg"
+              ],
+              "often_delayed_by_over_30_min": true
+            }
+          ],
+          "total_duration": 85,
+          "carbon_emissions": {
+            "this_flight": 117000,
+            "typical_for_this_route": 92000,
+            "difference_percent": 27
+          },
+          "price": 19778,
+          "type": "Round trip",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IX.png",
+          "departure_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                "id": "BOM",
+                "time": "2026-12-19 20:45"
+              },
+              "arrival_airport": {
+                "name": "Goa Dabolim International Airport",
+                "id": "GOI",
+                "time": "2026-12-19 22:05"
+              },
+              "duration": 80,
+              "airplane": "Airbus A320neo",
+              "airline": "IndiGo",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+              "travel_class": "Economy",
+              "flight_number": "6E 2282",
+              "legroom": "28 in",
+              "extensions": [
+                "Below average legroom (28 in)",
+                "Carbon emissions estimate: 92 kg"
+              ]
+            }
+          ],
+          "total_duration": 80,
+          "carbon_emissions": {
+            "this_flight": 93000,
+            "typical_for_this_route": 92000,
+            "difference_percent": 1
+          },
+          "price": 20766,
+          "type": "Round trip",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+          "departure_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                "id": "BOM",
+                "time": "2026-12-19 19:25"
+              },
+              "arrival_airport": {
+                "name": "Goa Dabolim International Airport",
+                "id": "GOI",
+                "time": "2026-12-19 20:50"
+              },
+              "duration": 85,
+              "airplane": "Airbus A320neo",
+              "airline": "Air India",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+              "travel_class": "Economy",
+              "flight_number": "AI 2589",
+              "legroom": "28 in",
+              "extensions": [
+                "Below average legroom (28 in)",
+                "In-seat USB outlet",
+                "Stream media to your device",
+                "Carbon emissions estimate: 104 kg"
+              ]
+            }
+          ],
+          "total_duration": 85,
+          "carbon_emissions": {
+            "this_flight": 105000,
+            "typical_for_this_route": 92000,
+            "difference_percent": 14
+          },
+          "price": 21236,
+          "type": "Round trip",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "departure_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                "id": "BOM",
+                "time": "2026-12-19 21:20"
+              },
+              "arrival_airport": {
+                "name": "Goa Dabolim International Airport",
+                "id": "GOI",
+                "time": "2026-12-19 22:35"
+              },
+              "duration": 75,
+              "airplane": "Airbus A320neo",
+              "airline": "Air India",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+              "travel_class": "Economy",
+              "flight_number": "AI 2505",
+              "legroom": "28 in",
+              "extensions": [
+                "Below average legroom (28 in)",
+                "In-seat USB outlet",
+                "Stream media to your device",
+                "Carbon emissions estimate: 104 kg"
+              ],
+              "often_delayed_by_over_30_min": true
+            }
+          ],
+          "total_duration": 75,
+          "carbon_emissions": {
+            "this_flight": 105000,
+            "typical_for_this_route": 92000,
+            "difference_percent": 14
+          },
+          "price": 21236,
+          "type": "Round trip",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "departure_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                "id": "BOM",
+                "time": "2026-12-19 04:30"
+              },
+              "arrival_airport": {
+                "name": "Goa Dabolim International Airport",
+                "id": "GOI",
+                "time": "2026-12-19 05:35"
+              },
+              "duration": 65,
+              "airplane": "Airbus A320neo",
+              "airline": "IndiGo",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+              "travel_class": "Economy",
+              "flight_number": "6E 6361",
+              "legroom": "28 in",
+              "extensions": [
+                "Below average legroom (28 in)",
+                "Carbon emissions estimate: 92 kg"
+              ],
+              "overnight": true
+            }
+          ],
+          "total_duration": 65,
+          "carbon_emissions": {
+            "this_flight": 93000,
+            "typical_for_this_route": 92000,
+            "difference_percent": 1
+          },
+          "price": 27066,
+          "type": "Round trip",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+          "departure_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                "id": "BOM",
+                "time": "2026-12-19 12:25"
+              },
+              "arrival_airport": {
+                "name": "Goa Dabolim International Airport",
+                "id": "GOI",
+                "time": "2026-12-19 14:05"
+              },
+              "duration": 100,
+              "airplane": "Airbus A320neo",
+              "airline": "IndiGo",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+              "travel_class": "Economy",
+              "flight_number": "6E 5006",
+              "legroom": "28 in",
+              "extensions": [
+                "Below average legroom (28 in)",
+                "Carbon emissions estimate: 92 kg"
+              ]
+            }
+          ],
+          "total_duration": 100,
+          "carbon_emissions": {
+            "this_flight": 93000,
+            "typical_for_this_route": 92000,
+            "difference_percent": 1
+          },
+          "price": 28116,
+          "type": "Round trip",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+          "departure_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                "id": "BOM",
+                "time": "2026-12-19 02:35"
+              },
+              "arrival_airport": {
+                "name": "Rajiv Gandhi International Airport",
+                "id": "HYD",
+                "time": "2026-12-19 04:05"
+              },
+              "duration": 90,
+              "airplane": "Airbus A321neo",
+              "airline": "IndiGo",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+              "travel_class": "Economy",
+              "flight_number": "6E 5179",
+              "legroom": "28 in",
+              "extensions": [
+                "Below average legroom (28 in)",
+                "Carbon emissions estimate: 111 kg"
+              ],
+              "overnight": true
+            },
+            {
+              "departure_airport": {
+                "name": "Rajiv Gandhi International Airport",
+                "id": "HYD",
+                "time": "2026-12-19 05:25"
+              },
+              "arrival_airport": {
+                "name": "Goa Dabolim International Airport",
+                "id": "GOI",
+                "time": "2026-12-19 06:40"
+              },
+              "duration": 75,
+              "airplane": "Airbus A321neo",
+              "airline": "IndiGo",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+              "travel_class": "Economy",
+              "flight_number": "6E 743",
+              "legroom": "28 in",
+              "extensions": [
+                "Below average legroom (28 in)",
+                "Carbon emissions estimate: 96 kg"
+              ]
+            }
+          ],
+          "layovers": [
+            {
+              "duration": 80,
+              "name": "Rajiv Gandhi International Airport",
+              "id": "HYD"
+            }
+          ],
+          "total_duration": 245,
+          "carbon_emissions": {
+            "this_flight": 208000,
+            "typical_for_this_route": 92000,
+            "difference_percent": 126
+          },
+          "price": 29168,
+          "type": "Round trip",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+          "departure_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                "id": "BOM",
+                "time": "2026-12-19 13:55"
+              },
+              "arrival_airport": {
+                "name": "Goa Dabolim International Airport",
+                "id": "GOI",
+                "time": "2026-12-19 15:10"
+              },
+              "duration": 75,
+              "airplane": "Airbus A321neo",
+              "airline": "IndiGo",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+              "travel_class": "Economy",
+              "flight_number": "6E 5011",
+              "legroom": "28 in",
+              "extensions": [
+                "Below average legroom (28 in)",
+                "Carbon emissions estimate: 84 kg"
+              ],
+              "often_delayed_by_over_30_min": true
+            }
+          ],
+          "total_duration": 75,
+          "carbon_emissions": {
+            "this_flight": 84000,
+            "typical_for_this_route": 92000,
+            "difference_percent": -9
+          },
+          "price": 33786,
+          "type": "Round trip",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+          "departure_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                "id": "BOM",
+                "time": "2026-12-19 13:40"
+              },
+              "arrival_airport": {
+                "name": "Goa Dabolim International Airport",
+                "id": "GOI",
+                "time": "2026-12-19 14:55"
+              },
+              "duration": 75,
+              "airplane": "Airbus A320neo",
+              "airline": "Air India",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+              "travel_class": "Economy",
+              "flight_number": "AI 2477",
+              "legroom": "28 in",
+              "extensions": [
+                "Below average legroom (28 in)",
+                "In-seat USB outlet",
+                "Stream media to your device",
+                "Carbon emissions estimate: 104 kg"
+              ],
+              "often_delayed_by_over_30_min": true
+            }
+          ],
+          "total_duration": 75,
+          "carbon_emissions": {
+            "this_flight": 105000,
+            "typical_for_this_route": 92000,
+            "difference_percent": 14
+          },
+          "price": 35516,
+          "type": "Round trip",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "departure_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                "id": "BOM",
+                "time": "2026-12-19 10:30"
+              },
+              "arrival_airport": {
+                "name": "Goa Dabolim International Airport",
+                "id": "GOI",
+                "time": "2026-12-19 11:35"
+              },
+              "duration": 65,
+              "airplane": "Airbus A320neo",
+              "airline": "Air India",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+              "travel_class": "Economy",
+              "flight_number": "AI 2649",
+              "legroom": "28 in",
+              "extensions": [
+                "Below average legroom (28 in)",
+                "In-seat USB outlet",
+                "Stream media to your device",
+                "Carbon emissions estimate: 104 kg"
+              ]
+            }
+          ],
+          "total_duration": 65,
+          "carbon_emissions": {
+            "this_flight": 105000,
+            "typical_for_this_route": 92000,
+            "difference_percent": 14
+          },
+          "price": 39832,
+          "type": "Round trip",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "departure_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                "id": "BOM",
+                "time": "2026-12-19 05:10"
+              },
+              "arrival_airport": {
+                "name": "Goa Dabolim International Airport",
+                "id": "GOI",
+                "time": "2026-12-19 06:20"
+              },
+              "duration": 70,
+              "airplane": "Airbus A320neo",
+              "airline": "Air India",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+              "travel_class": "Economy",
+              "flight_number": "AI 603",
+              "legroom": "28 in",
+              "extensions": [
+                "Below average legroom (28 in)",
+                "In-seat USB outlet",
+                "Stream media to your device",
+                "Carbon emissions estimate: 104 kg"
+              ]
+            }
+          ],
+          "total_duration": 70,
+          "carbon_emissions": {
+            "this_flight": 105000,
+            "typical_for_this_route": 92000,
+            "difference_percent": 14
+          },
+          "price": 40850,
+          "type": "Round trip",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "departure_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                "id": "BOM",
+                "time": "2026-12-19 11:30"
+              },
+              "arrival_airport": {
+                "name": "Goa Dabolim International Airport",
+                "id": "GOI",
+                "time": "2026-12-19 12:40"
+              },
+              "duration": 70,
+              "airplane": "Airbus A320neo",
+              "airline": "Air India",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+              "travel_class": "Economy",
+              "flight_number": "AI 2841",
+              "legroom": "28 in",
+              "extensions": [
+                "Below average legroom (28 in)",
+                "In-seat USB outlet",
+                "Stream media to your device",
+                "Carbon emissions estimate: 104 kg"
+              ],
+              "often_delayed_by_over_30_min": true
+            }
+          ],
+          "total_duration": 70,
+          "carbon_emissions": {
+            "this_flight": 105000,
+            "typical_for_this_route": 92000,
+            "difference_percent": 14
+          },
+          "price": 40850,
+          "type": "Round trip",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "departure_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+                "id": "BOM",
+                "time": "2026-12-19 11:35"
+              },
+              "arrival_airport": {
+                "name": "Goa Dabolim International Airport",
+                "id": "GOI",
+                "time": "2026-12-19 12:50"
+              },
+              "duration": 75,
+              "airplane": "Airbus A320neo",
+              "airline": "IndiGo",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+              "travel_class": "Economy",
+              "flight_number": "6E 261",
+              "legroom": "28 in",
+              "extensions": [
+                "Below average legroom (28 in)",
+                "Carbon emissions estimate: 92 kg"
+              ],
+              "often_delayed_by_over_30_min": true
+            }
+          ],
+          "total_duration": 75,
+          "carbon_emissions": {
+            "this_flight": 93000,
+            "typical_for_this_route": 92000,
+            "difference_percent": 1
+          },
+          "price": 41766,
+          "type": "Round trip",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+          "departure_token": "[REDACTED]"
+        }
+      ],
+      "price_insights": {
+        "lowest_price": 18876,
+        "price_level": "typical",
+        "typical_price_range": [
+          17500,
+          26500
+        ]
+      },
+      "airports": [
+        {
+          "departure": [
+            {
+              "airport": {
+                "id": "BOM",
+                "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai"
+              },
+              "city": "Mumbai",
+              "country": "India",
+              "country_code": "IN",
+              "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:OPAQUE-REMOVED-7",
+              "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:OPAQUE-REMOVED-8"
+            }
+          ],
+          "arrival": [
+            {
+              "airport": {
+                "id": "GOI",
+                "name": "Goa Dabolim International Airport"
+              },
+              "city": "Goa",
+              "country": "India",
+              "country_code": "IN",
+              "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:OPAQUE-REMOVED-9",
+              "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:OPAQUE-REMOVED-10"
+            }
+          ]
+        },
+        {
+          "departure": [
+            {
+              "airport": {
+                "id": "GOI",
+                "name": "Goa Dabolim International Airport"
+              },
+              "city": "Goa",
+              "country": "India",
+              "country_code": "IN",
+              "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:OPAQUE-REMOVED-9",
+              "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:OPAQUE-REMOVED-10"
+            }
+          ],
+          "arrival": [
+            {
+              "airport": {
+                "id": "BOM",
+                "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai"
+              },
+              "city": "Mumbai",
+              "country": "India",
+              "country_code": "IN",
+              "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:OPAQUE-REMOVED-7",
+              "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:OPAQUE-REMOVED-8"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

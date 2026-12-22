@@ -1,0 +1,137 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "firecrawl-maps-businesses-search",
+    "date": "2026-12-07",
+    "kind": "synthetic",
+    "note": "Written by hand for TIP-317. Not real data: the places, names, feature ids, place ids and counts are made up. Goa (region in): country in, language en, the centre of the Goa box and half its diagonal as the radius. Category search \"cafes\". Nine rows: three kept places (place id kept, a temporarily closed place, a place_id that is not in the Google form), then a bad feature id, a place outside the box (Mumbai), a permanently closed place, a repeat of the first feature id, a row that is not an object, and a latitude that is not a number. The kept rows carry an address, a URL and categories that the adapter must drop."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "firecrawl-maps",
+        "capability": "businesses/search",
+        "options": {
+          "query": "cafes in Goa",
+          "country": "in",
+          "language": "en",
+          "latitude": 15.2768473,
+          "longitude": 74.00585755,
+          "radius_km": 68.2,
+          "limit": 20,
+          "include_opening_hours": false
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "provider": "firecrawl-maps",
+            "capability": "businesses/search",
+            "creditsCost": 10,
+            "data": {
+              "count": 9,
+              "has_more": false,
+              "observed_at_ms": 1796637600000,
+              "query": "cafes in Goa",
+              "results": [
+                {
+                  "feature_id": "0x3bbfc0aa00000001:0x1a2b3c4d00000001",
+                  "place_id": "ChIJsynGoaCafeLua0001",
+                  "name": "Cafe Lua",
+                  "latitude": 15.5501,
+                  "longitude": 73.7531,
+                  "rating": 4.4,
+                  "review_count": 812,
+                  "business_status": "operational",
+                  "address": "Synthetic Road 1, Assagao, Goa",
+                  "maps_url": "https://maps.firecrawl.dev/place/synthetic-a",
+                  "categories": [
+                    "Cafe"
+                  ],
+                  "name_match": "none"
+                },
+                {
+                  "feature_id": "0x3bbfc0aa00000002:0x1a2b3c4d00000002",
+                  "place_id": "ChIJsynGoaSaffron0002",
+                  "name": "Saffron Shack Cafe",
+                  "latitude": 15.4909,
+                  "longitude": 73.8278,
+                  "rating": 4.1,
+                  "review_count": 95,
+                  "business_status": "temporarily_closed",
+                  "name_match": "none"
+                },
+                {
+                  "feature_id": "0x3bbfc0aa00000003:0x1a2b3c4d00000003",
+                  "place_id": "not a google id!",
+                  "name": "Bean Theory",
+                  "latitude": 15.6012,
+                  "longitude": 73.7402,
+                  "review_count": 230,
+                  "business_status": null,
+                  "name_match": "none"
+                },
+                {
+                  "feature_id": "12345",
+                  "place_id": "ChIJsynGoaBadFeature1",
+                  "name": "Bad Feature Cafe",
+                  "latitude": 15.5,
+                  "longitude": 73.8,
+                  "business_status": "operational"
+                },
+                {
+                  "feature_id": "0x3bbfc0aa00000006:0x1a2b3c4d00000006",
+                  "place_id": "ChIJsynMumbaiCafe0001",
+                  "name": "Far Away Cafe",
+                  "latitude": 19.07,
+                  "longitude": 72.88,
+                  "business_status": "operational"
+                },
+                {
+                  "feature_id": "0x3bbfc0aa00000007:0x1a2b3c4d00000007",
+                  "place_id": "ChIJsynGoaClosed00007",
+                  "name": "Closed Cafe",
+                  "latitude": 15.52,
+                  "longitude": 73.76,
+                  "business_status": "permanently_closed"
+                },
+                {
+                  "feature_id": "0x3bbfc0aa00000001:0x1a2b3c4d00000001",
+                  "place_id": "ChIJsynGoaCafeLua0001",
+                  "name": "Cafe Lua",
+                  "latitude": 15.5501,
+                  "longitude": 73.7531,
+                  "business_status": "operational"
+                },
+                "not a place",
+                {
+                  "feature_id": "0x3bbfc0aa00000008:0x1a2b3c4d00000008",
+                  "place_id": "ChIJsynGoaNoCoords008",
+                  "name": "No Coordinates Cafe",
+                  "latitude": "15.5",
+                  "longitude": 73.8
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

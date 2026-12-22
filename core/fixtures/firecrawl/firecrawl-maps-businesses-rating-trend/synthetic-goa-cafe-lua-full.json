@@ -1,0 +1,76 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "firecrawl-maps-businesses-rating-trend",
+    "date": "2026-12-07",
+    "kind": "synthetic",
+    "note": "Written by hand for TIP-317. Not real data: the places, names, feature ids, place ids and counts are made up. Goa (region in): country in, language en, the centre of the Goa box and half its diagonal as the radius. Rating trend of a busy place: a full sample of 60 reviews whose oldest review is on 2026-10-20 (UTC), so the first complete month is 2026-11 and the listed 2026-10 is cut."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "firecrawl-maps",
+        "capability": "businesses/rating_trend",
+        "options": {
+          "feature_id": "0x3bbfc0aa00000001:0x1a2b3c4d00000001",
+          "language": "en"
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "provider": "firecrawl-maps",
+            "capability": "businesses/rating_trend",
+            "creditsCost": 10,
+            "data": {
+              "feature_id": "0x3bbfc0aa00000001:0x1a2b3c4d00000001",
+              "months": [
+                {
+                  "month": "2026-12",
+                  "review_count": 9,
+                  "average_rating": 4.5,
+                  "owner_responses": 1
+                },
+                {
+                  "month": "2026-11",
+                  "review_count": 41,
+                  "average_rating": 4.4,
+                  "owner_responses": 3
+                },
+                {
+                  "month": "2026-10",
+                  "review_count": 10,
+                  "average_rating": 4.2,
+                  "owner_responses": 0
+                }
+              ],
+              "observed_at_ms": 1796637600000,
+              "sample_oldest_published_at_ms": 1792483200000,
+              "sample_size": 60,
+              "summary": {
+                "sample_size": 60,
+                "sample_average_rating": 4.4
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

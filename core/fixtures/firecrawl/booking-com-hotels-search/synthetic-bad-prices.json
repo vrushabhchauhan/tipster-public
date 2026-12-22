@@ -1,0 +1,403 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "booking-com-hotels-search",
+    "date": "2026-12-03",
+    "kind": "synthetic",
+    "note": "Written by hand for TIP-205. Not real data. The names, ids and prices are fictional. Rows that must be dropped and counted: no price, a price of 0, a negative price, another currency, an amount above the AmountMinor limit, sold out, closed, a string hotel_id, a review score above 10. The last row is valid."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "booking-com",
+        "capability": "hotels/search",
+        "options": {
+          "dest_id": -2092174,
+          "dest_type": "city",
+          "checkin": "2026-12-12",
+          "checkout": "2026-12-15",
+          "adults": 2,
+          "rooms": 1,
+          "currency": "INR",
+          "sort": "price",
+          "rows": 10,
+          "lang": "en"
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "provider": "booking-com",
+            "capability": "hotels/search",
+            "data": {
+              "adults": 2,
+              "checkin": "2026-12-12",
+              "checkout": "2026-12-15",
+              "children_ages": [],
+              "count": 3,
+              "currency": "INR",
+              "dest_id": -2092174,
+              "dest_type": "CITY",
+              "nights": 3,
+              "observed_at_ms": 1796291700000,
+              "offset": 0,
+              "rooms": 1,
+              "rows": 10,
+              "sort": "price",
+              "results": [
+                {
+                  "accommodation_type_id": 204,
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": true,
+                  "hotel_id": 9100011,
+                  "is_closed": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "name": "No Price Inn",
+                  "price": null,
+                  "price_including_excluded_charges": null,
+                  "recommended_units": [
+                    {
+                      "occupancy": 2,
+                      "quantity": 1,
+                      "price_per_unit": {
+                        "amount": 12000,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "room_name": "Deluxe Double Room"
+                    }
+                  ],
+                  "review_score": 8.4,
+                  "url": "https://www.booking.com/hotel/in/sea-breeze-residency-mumbai.html"
+                },
+                {
+                  "accommodation_type_id": 204,
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": true,
+                  "hotel_id": 9100012,
+                  "is_closed": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "name": "Zero Price Inn",
+                  "price": {
+                    "amount": 12000,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_including_excluded_charges": {
+                    "amount": 0,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "recommended_units": [
+                    {
+                      "occupancy": 2,
+                      "quantity": 1,
+                      "price_per_unit": {
+                        "amount": 12000,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "room_name": "Deluxe Double Room"
+                    }
+                  ],
+                  "review_score": 8.4,
+                  "url": "https://www.booking.com/hotel/in/sea-breeze-residency-mumbai.html"
+                },
+                {
+                  "accommodation_type_id": 204,
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": true,
+                  "hotel_id": 9100013,
+                  "is_closed": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "name": "Negative Price Inn",
+                  "price": {
+                    "amount": 12000,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_including_excluded_charges": {
+                    "amount": -500,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "recommended_units": [
+                    {
+                      "occupancy": 2,
+                      "quantity": 1,
+                      "price_per_unit": {
+                        "amount": 12000,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "room_name": "Deluxe Double Room"
+                    }
+                  ],
+                  "review_score": 8.4,
+                  "url": "https://www.booking.com/hotel/in/sea-breeze-residency-mumbai.html"
+                },
+                {
+                  "accommodation_type_id": 204,
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": true,
+                  "hotel_id": 9100014,
+                  "is_closed": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "name": "Dollar Price Inn",
+                  "price": {
+                    "amount": 12000,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_including_excluded_charges": {
+                    "amount": 170,
+                    "currency": "USD",
+                    "formatted": null
+                  },
+                  "recommended_units": [
+                    {
+                      "occupancy": 2,
+                      "quantity": 1,
+                      "price_per_unit": {
+                        "amount": 12000,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "room_name": "Deluxe Double Room"
+                    }
+                  ],
+                  "review_score": 8.4,
+                  "url": "https://www.booking.com/hotel/in/sea-breeze-residency-mumbai.html"
+                },
+                {
+                  "accommodation_type_id": 204,
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": true,
+                  "hotel_id": 9100015,
+                  "is_closed": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "name": "Huge Price Inn",
+                  "price": {
+                    "amount": 12000,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_including_excluded_charges": {
+                    "amount": 1000000000000,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "recommended_units": [
+                    {
+                      "occupancy": 2,
+                      "quantity": 1,
+                      "price_per_unit": {
+                        "amount": 12000,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "room_name": "Deluxe Double Room"
+                    }
+                  ],
+                  "review_score": 8.4,
+                  "url": "https://www.booking.com/hotel/in/sea-breeze-residency-mumbai.html"
+                },
+                {
+                  "accommodation_type_id": 204,
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": true,
+                  "hotel_id": 9100016,
+                  "is_closed": false,
+                  "is_sold_out": true,
+                  "is_sponsored": false,
+                  "name": "Sold Out Inn",
+                  "price": {
+                    "amount": 12000,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_including_excluded_charges": {
+                    "amount": 14160,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "recommended_units": [
+                    {
+                      "occupancy": 2,
+                      "quantity": 1,
+                      "price_per_unit": {
+                        "amount": 12000,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "room_name": "Deluxe Double Room"
+                    }
+                  ],
+                  "review_score": 8.4,
+                  "url": "https://www.booking.com/hotel/in/sea-breeze-residency-mumbai.html"
+                },
+                {
+                  "accommodation_type_id": 204,
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": true,
+                  "hotel_id": 9100017,
+                  "is_closed": true,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "name": "Closed Inn",
+                  "price": {
+                    "amount": 12000,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_including_excluded_charges": {
+                    "amount": 14160,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "recommended_units": [
+                    {
+                      "occupancy": 2,
+                      "quantity": 1,
+                      "price_per_unit": {
+                        "amount": 12000,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "room_name": "Deluxe Double Room"
+                    }
+                  ],
+                  "review_score": 8.4,
+                  "url": "https://www.booking.com/hotel/in/sea-breeze-residency-mumbai.html"
+                },
+                {
+                  "accommodation_type_id": 204,
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": true,
+                  "hotel_id": "9100018",
+                  "is_closed": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "name": "String Id Inn",
+                  "price": {
+                    "amount": 12000,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_including_excluded_charges": {
+                    "amount": 14160,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "recommended_units": [
+                    {
+                      "occupancy": 2,
+                      "quantity": 1,
+                      "price_per_unit": {
+                        "amount": 12000,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "room_name": "Deluxe Double Room"
+                    }
+                  ],
+                  "review_score": 8.4,
+                  "url": "https://www.booking.com/hotel/in/sea-breeze-residency-mumbai.html"
+                },
+                {
+                  "accommodation_type_id": 204,
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": true,
+                  "hotel_id": 9100019,
+                  "is_closed": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "name": "Bad Score Inn",
+                  "price": {
+                    "amount": 12000,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_including_excluded_charges": {
+                    "amount": 14160,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "recommended_units": [
+                    {
+                      "occupancy": 2,
+                      "quantity": 1,
+                      "price_per_unit": {
+                        "amount": 12000,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "room_name": "Deluxe Double Room"
+                    }
+                  ],
+                  "review_score": 11,
+                  "url": "https://www.booking.com/hotel/in/sea-breeze-residency-mumbai.html"
+                },
+                {
+                  "accommodation_type_id": 204,
+                  "excluded_charges_all_priced": true,
+                  "free_cancellation": true,
+                  "hotel_id": 9100020,
+                  "is_closed": false,
+                  "is_sold_out": false,
+                  "is_sponsored": false,
+                  "name": "Fine Stay Inn",
+                  "price": {
+                    "amount": 4999.5,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "price_including_excluded_charges": {
+                    "amount": 5899.41,
+                    "currency": "INR",
+                    "formatted": null
+                  },
+                  "recommended_units": [
+                    {
+                      "occupancy": 2,
+                      "quantity": 1,
+                      "price_per_unit": {
+                        "amount": 12000,
+                        "currency": "INR",
+                        "formatted": null
+                      },
+                      "room_name": "Deluxe Double Room"
+                    }
+                  ],
+                  "review_score": 8.4,
+                  "url": "https://www.booking.com/hotel/in/sea-breeze-residency-mumbai.html"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

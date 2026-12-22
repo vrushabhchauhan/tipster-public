@@ -1,0 +1,269 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "region": "in",
+    "currency": "INR",
+    "time_zone": "Asia/Kolkata",
+    "language": "en",
+    "cities": [
+      {
+        "id": "bengaluru",
+        "name": "Bengaluru",
+        "aliases": [
+          "Bangalore",
+          "Beṅgaḷūru"
+        ],
+        "airports": [
+          "BLR"
+        ],
+        "centre": {
+          "lat": 12.9881,
+          "lng": 77.622
+        },
+        "trends": {
+          "hashtags": true,
+          "subreddits": true
+        }
+      },
+      {
+        "id": "mumbai",
+        "name": "Mumbai",
+        "aliases": [
+          "Bombay",
+          "Bambai"
+        ],
+        "airports": [
+          "BOM",
+          "NMI"
+        ],
+        "centre": {
+          "lat": 19.0808,
+          "lng": 72.8789
+        },
+        "trends": {
+          "hashtags": true,
+          "subreddits": true
+        }
+      },
+      {
+        "id": "goa",
+        "name": "Goa",
+        "aliases": [
+          "Panaji",
+          "Panjim"
+        ],
+        "airports": [
+          "GOI",
+          "GOX"
+        ],
+        "centre": {
+          "lat": 15.2768,
+          "lng": 74.0059
+        },
+        "trends": {
+          "hashtags": true,
+          "subreddits": true
+        }
+      },
+      {
+        "id": "delhi",
+        "name": "Delhi",
+        "aliases": [
+          "New Delhi"
+        ],
+        "airports": [
+          "DEL"
+        ],
+        "centre": {
+          "lat": 28.644,
+          "lng": 77.0921
+        },
+        "trends": {
+          "hashtags": true,
+          "subreddits": true
+        }
+      },
+      {
+        "id": "hyderabad",
+        "name": "Hyderabad",
+        "aliases": [
+          "Haidarābād"
+        ],
+        "airports": [
+          "HYD"
+        ],
+        "centre": {
+          "lat": 17.4262,
+          "lng": 78.4305
+        },
+        "trends": {
+          "hashtags": true,
+          "subreddits": true
+        }
+      },
+      {
+        "id": "chennai",
+        "name": "Chennai",
+        "aliases": [
+          "Madras"
+        ],
+        "airports": [
+          "MAA"
+        ],
+        "centre": {
+          "lat": 13.0436,
+          "lng": 80.2334
+        },
+        "trends": {
+          "hashtags": true,
+          "subreddits": true
+        }
+      },
+      {
+        "id": "kolkata",
+        "name": "Kolkata",
+        "aliases": [
+          "Calcutta"
+        ],
+        "airports": [
+          "CCU"
+        ],
+        "centre": {
+          "lat": 22.5331,
+          "lng": 88.3505
+        },
+        "trends": {
+          "hashtags": true,
+          "subreddits": true
+        }
+      },
+      {
+        "id": "ahmedabad",
+        "name": "Ahmedabad",
+        "aliases": [
+          "Amdavad"
+        ],
+        "airports": [
+          "AMD"
+        ],
+        "centre": {
+          "lat": 23.0215,
+          "lng": 72.5801
+        },
+        "trends": {
+          "hashtags": true,
+          "subreddits": true
+        }
+      }
+    ],
+    "agent_providers": [
+      {
+        "id": "district",
+        "server": "district",
+        "purposes": [
+          "events",
+          "tables"
+        ],
+        "modes": {
+          "events": {
+            "mode": "read_only"
+          },
+          "tables": {
+            "mode": "book_after_two_yeses"
+          }
+        },
+        "read_tools": [
+          "search",
+          "execute"
+        ],
+        "execute_read_operations": [
+          "consumer.discovery",
+          "consumer.search",
+          "consumer.dining_listing",
+          "consumer.restaurant_details",
+          "consumer.table_slots",
+          "consumer.table_slot_availability"
+        ],
+        "booking_tools": [
+          "act",
+          "pay",
+          "cancel_payment"
+        ],
+        "never_tools": [
+          "pay",
+          "cancel_payment",
+          "generate_otp",
+          "validate_otp",
+          "resend_otp",
+          "payment_options",
+          "payment_status"
+        ],
+        "act_operations": [
+          "consumer.table_checkout"
+        ]
+      },
+      {
+        "id": "swiggy",
+        "server": "swiggy-dineout",
+        "purposes": [
+          "tables"
+        ],
+        "modes": {
+          "tables": {
+            "mode": "handoff",
+            "app": "Swiggy"
+          }
+        },
+        "read_tools": [
+          "search_restaurants_dineout",
+          "get_restaurant_details"
+        ],
+        "booking_tools": [
+          "book_table",
+          "create_cart",
+          "confirm_order",
+          "check_payment_status"
+        ],
+        "never_tools": [
+          "book_table",
+          "create_cart",
+          "confirm_order",
+          "check_payment_status"
+        ]
+      }
+    ],
+    "priority": {
+      "tables": [
+        {
+          "provider": "district"
+        },
+        {
+          "provider": "swiggy"
+        },
+        {
+          "fallback": "call_to_book",
+          "tools": [
+            "place_lookup",
+            "call_script"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "provider": "district"
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-07T10:00:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "region_info"
+    ],
+    "sources_failed": []
+  }
+}

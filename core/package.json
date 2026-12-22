@@ -1,0 +1,39 @@
+{
+  "name": "tipster-core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local MCP server for the Tipster Claude Code plugin.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --coverage",
+    "test:timing": "vitest run --config vitest.timing.config.ts",
+    "build": "node build.mjs",
+    "scrub-fixture": "node scripts/scrub-fixture.ts",
+    "record-prices": "node scripts/record-prices.mjs",
+    "record-trends": "node scripts/record-trends.mjs",
+    "check-place-ids": "node scripts/check-place-ids.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "undici": "8.14.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.5",
+    "@vitest/coverage-v8": "5.1.0",
+    "esbuild": "0.28.2",
+    "eslint": "10.15.0",
+    "fast-check": "4.11.0",
+    "markdownlint-cli2": "0.18.1",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.72.2",
+    "vite": "8.4.0",
+    "vitest": "5.1.0"
+  }
+}

@@ -1,0 +1,526 @@
+{
+  "header": {
+    "provider": "serpapi",
+    "capability": "google-flights",
+    "date": "2026-12-03",
+    "kind": "synthetic",
+    "note": "Written by hand for a TIP-213 contract test. Not real data. Rows to drop: a duplicate, no price, price 0, arrival before departure, wrong destination, legs that do not connect, a day that does not exist, a bad flight number, a duration over 7 days, a string. Rows to keep: one good row, one in business class (CABIN_MISMATCH) and one with no travel_class (CABIN_UNVERIFIED)."
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search?engine=google_flights&departure_id=BOM&arrival_id=GOI&outbound_date=2026-12-12&type=2&adults=2&children=0&infants_on_lap=0&travel_class=1&currency=INR&gl=in&hl=en&output=json&api_key=[REDACTED]",
+    "headers": {
+      "accept": "application/json"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "[REDACTED]",
+        "status": "Success",
+        "json_endpoint": "https://serpapi.com/searches/[REDACTED]",
+        "created_at": "2026-12-03 09:54:58 UTC",
+        "processed_at": "2026-12-03 09:55:00 UTC",
+        "total_time_taken": 1.2,
+        "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=in&curr=INR&tfs=TFS-REMOVED&tfu=EgIIAQ"
+      },
+      "best_flights": [
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "BOM airport",
+                "id": "BOM",
+                "time": "2026-12-12 06:10"
+              },
+              "arrival_airport": {
+                "name": "GOI airport",
+                "id": "GOI",
+                "time": "2026-12-12 07:25"
+              },
+              "duration": 75,
+              "airplane": "Airbus A320neo",
+              "airline": "IndiGo",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+              "flight_number": "6E 5341",
+              "legroom": "29 in",
+              "extensions": [
+                "Average legroom (29 in)"
+              ],
+              "travel_class": "Economy"
+            }
+          ],
+          "total_duration": 75,
+          "carbon_emissions": {
+            "this_flight": 61000,
+            "typical_for_this_route": 64000,
+            "difference_percent": -5
+          },
+          "type": "One way",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+          "extensions": [
+            "Checked baggage for a fee"
+          ],
+          "price": 9198,
+          "booking_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "BOM airport",
+                "id": "BOM",
+                "time": "2026-12-12 06:10"
+              },
+              "arrival_airport": {
+                "name": "GOI airport",
+                "id": "GOI",
+                "time": "2026-12-12 07:25"
+              },
+              "duration": 75,
+              "airplane": "Airbus A320neo",
+              "airline": "IndiGo",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+              "flight_number": "6E 5341",
+              "legroom": "29 in",
+              "extensions": [
+                "Average legroom (29 in)"
+              ],
+              "travel_class": "Economy"
+            }
+          ],
+          "total_duration": 75,
+          "carbon_emissions": {
+            "this_flight": 61000,
+            "typical_for_this_route": 64000,
+            "difference_percent": -5
+          },
+          "type": "One way",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+          "extensions": [
+            "Checked baggage for a fee"
+          ],
+          "price": 9198,
+          "booking_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "BOM airport",
+                "id": "BOM",
+                "time": "2026-12-12 09:10"
+              },
+              "arrival_airport": {
+                "name": "GOI airport",
+                "id": "GOI",
+                "time": "2026-12-12 10:25"
+              },
+              "duration": 75,
+              "airplane": "Airbus A320neo",
+              "airline": "IndiGo",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+              "flight_number": "6E 5343",
+              "legroom": "29 in",
+              "extensions": [
+                "Average legroom (29 in)"
+              ],
+              "travel_class": "Economy"
+            }
+          ],
+          "total_duration": 75,
+          "carbon_emissions": {
+            "this_flight": 61000,
+            "typical_for_this_route": 64000,
+            "difference_percent": -5
+          },
+          "type": "One way",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+          "extensions": [
+            "Checked baggage for a fee"
+          ],
+          "booking_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "BOM airport",
+                "id": "BOM",
+                "time": "2026-12-12 11:10"
+              },
+              "arrival_airport": {
+                "name": "GOI airport",
+                "id": "GOI",
+                "time": "2026-12-12 12:25"
+              },
+              "duration": 75,
+              "airplane": "Airbus A320neo",
+              "airline": "IndiGo",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+              "flight_number": "6E 5345",
+              "legroom": "29 in",
+              "extensions": [
+                "Average legroom (29 in)"
+              ],
+              "travel_class": "Economy"
+            }
+          ],
+          "total_duration": 75,
+          "carbon_emissions": {
+            "this_flight": 61000,
+            "typical_for_this_route": 64000,
+            "difference_percent": -5
+          },
+          "type": "One way",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+          "extensions": [
+            "Checked baggage for a fee"
+          ],
+          "price": 0,
+          "booking_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "BOM airport",
+                "id": "BOM",
+                "time": "2026-12-12 12:10"
+              },
+              "arrival_airport": {
+                "name": "GOI airport",
+                "id": "GOI",
+                "time": "2026-12-12 11:25"
+              },
+              "duration": 75,
+              "airplane": "Airbus A320neo",
+              "airline": "IndiGo",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+              "flight_number": "6E 5347",
+              "legroom": "29 in",
+              "extensions": [
+                "Average legroom (29 in)"
+              ],
+              "travel_class": "Economy"
+            }
+          ],
+          "total_duration": 75,
+          "carbon_emissions": {
+            "this_flight": 61000,
+            "typical_for_this_route": 64000,
+            "difference_percent": -5
+          },
+          "type": "One way",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+          "extensions": [
+            "Checked baggage for a fee"
+          ],
+          "price": 9000,
+          "booking_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "BOM airport",
+                "id": "BOM",
+                "time": "2026-12-12 06:00"
+              },
+              "arrival_airport": {
+                "name": "GOX airport",
+                "id": "GOX",
+                "time": "2026-12-12 07:10"
+              },
+              "duration": 70,
+              "airplane": "Airbus A320neo",
+              "airline": "IndiGo",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+              "flight_number": "6E 5349",
+              "legroom": "29 in",
+              "extensions": [
+                "Average legroom (29 in)"
+              ],
+              "travel_class": "Economy"
+            }
+          ],
+          "total_duration": 70,
+          "carbon_emissions": {
+            "this_flight": 61000,
+            "typical_for_this_route": 64000,
+            "difference_percent": -5
+          },
+          "type": "One way",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+          "extensions": [
+            "Checked baggage for a fee"
+          ],
+          "price": 9000,
+          "booking_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "BOM airport",
+                "id": "BOM",
+                "time": "2026-12-12 06:00"
+              },
+              "arrival_airport": {
+                "name": "BLR airport",
+                "id": "BLR",
+                "time": "2026-12-12 07:40"
+              },
+              "duration": 100,
+              "airplane": "Airbus A320neo",
+              "airline": "IndiGo",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+              "flight_number": "6E 101",
+              "legroom": "29 in",
+              "extensions": [
+                "Average legroom (29 in)"
+              ],
+              "travel_class": "Economy"
+            },
+            {
+              "departure_airport": {
+                "name": "HYD airport",
+                "id": "HYD",
+                "time": "2026-12-12 09:00"
+              },
+              "arrival_airport": {
+                "name": "GOI airport",
+                "id": "GOI",
+                "time": "2026-12-12 10:10"
+              },
+              "duration": 70,
+              "airplane": "Airbus A320neo",
+              "airline": "IndiGo",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+              "flight_number": "6E 102",
+              "legroom": "29 in",
+              "extensions": [
+                "Average legroom (29 in)"
+              ],
+              "travel_class": "Economy"
+            }
+          ],
+          "total_duration": 170,
+          "carbon_emissions": {
+            "this_flight": 61000,
+            "typical_for_this_route": 64000,
+            "difference_percent": -5
+          },
+          "type": "One way",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+          "extensions": [
+            "Checked baggage for a fee"
+          ],
+          "price": 12000,
+          "booking_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "BOM airport",
+                "id": "BOM",
+                "time": "2026-02-30 06:00"
+              },
+              "arrival_airport": {
+                "name": "GOI airport",
+                "id": "GOI",
+                "time": "2026-02-30 07:15"
+              },
+              "duration": 75,
+              "airplane": "Airbus A320neo",
+              "airline": "IndiGo",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+              "flight_number": "6E 5351",
+              "legroom": "29 in",
+              "extensions": [
+                "Average legroom (29 in)"
+              ],
+              "travel_class": "Economy"
+            }
+          ],
+          "total_duration": 75,
+          "carbon_emissions": {
+            "this_flight": 61000,
+            "typical_for_this_route": 64000,
+            "difference_percent": -5
+          },
+          "type": "One way",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+          "extensions": [
+            "Checked baggage for a fee"
+          ],
+          "price": 9000,
+          "booking_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "BOM airport",
+                "id": "BOM",
+                "time": "2026-12-12 06:00"
+              },
+              "arrival_airport": {
+                "name": "GOI airport",
+                "id": "GOI",
+                "time": "2026-12-12 07:15"
+              },
+              "duration": 75,
+              "airplane": "Airbus A320neo",
+              "airline": "IndiGo",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+              "flight_number": "6E-5353",
+              "legroom": "29 in",
+              "extensions": [
+                "Average legroom (29 in)"
+              ],
+              "travel_class": "Economy"
+            }
+          ],
+          "total_duration": 75,
+          "carbon_emissions": {
+            "this_flight": 61000,
+            "typical_for_this_route": 64000,
+            "difference_percent": -5
+          },
+          "type": "One way",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+          "extensions": [
+            "Checked baggage for a fee"
+          ],
+          "price": 9000,
+          "booking_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "BOM airport",
+                "id": "BOM",
+                "time": "2026-12-12 06:00"
+              },
+              "arrival_airport": {
+                "name": "GOI airport",
+                "id": "GOI",
+                "time": "2026-12-12 07:15"
+              },
+              "duration": 75,
+              "airplane": "Airbus A320neo",
+              "airline": "IndiGo",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+              "flight_number": "6E 5355",
+              "legroom": "29 in",
+              "extensions": [
+                "Average legroom (29 in)"
+              ],
+              "travel_class": "Economy"
+            }
+          ],
+          "total_duration": 20000,
+          "carbon_emissions": {
+            "this_flight": 61000,
+            "typical_for_this_route": 64000,
+            "difference_percent": -5
+          },
+          "type": "One way",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+          "extensions": [
+            "Checked baggage for a fee"
+          ],
+          "price": 9000,
+          "booking_token": "[REDACTED]"
+        },
+        "not a row"
+      ],
+      "other_flights": [
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "BOM airport",
+                "id": "BOM",
+                "time": "2026-12-12 20:00"
+              },
+              "arrival_airport": {
+                "name": "GOI airport",
+                "id": "GOI",
+                "time": "2026-12-12 21:15"
+              },
+              "duration": 75,
+              "airplane": "Airbus A320neo",
+              "airline": "SpiceJet",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SG.png",
+              "flight_number": "SG 211",
+              "legroom": "29 in",
+              "extensions": [
+                "Average legroom (29 in)"
+              ],
+              "travel_class": "Business"
+            }
+          ],
+          "total_duration": 75,
+          "carbon_emissions": {
+            "this_flight": 61000,
+            "typical_for_this_route": 64000,
+            "difference_percent": -5
+          },
+          "type": "One way",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+          "extensions": [
+            "Checked baggage for a fee"
+          ],
+          "price": 25000,
+          "booking_token": "[REDACTED]"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "BOM airport",
+                "id": "BOM",
+                "time": "2026-12-12 22:00"
+              },
+              "arrival_airport": {
+                "name": "GOI airport",
+                "id": "GOI",
+                "time": "2026-12-12 23:15"
+              },
+              "duration": 75,
+              "airplane": "Airbus A320neo",
+              "airline": "SpiceJet",
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SG.png",
+              "flight_number": "SG 213",
+              "legroom": "29 in",
+              "extensions": [
+                "Average legroom (29 in)"
+              ]
+            }
+          ],
+          "total_duration": 75,
+          "carbon_emissions": {
+            "this_flight": 61000,
+            "typical_for_this_route": 64000,
+            "difference_percent": -5
+          },
+          "type": "One way",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+          "extensions": [
+            "Checked baggage for a fee"
+          ],
+          "price": 8000,
+          "booking_token": "[REDACTED]"
+        }
+      ]
+    }
+  }
+}

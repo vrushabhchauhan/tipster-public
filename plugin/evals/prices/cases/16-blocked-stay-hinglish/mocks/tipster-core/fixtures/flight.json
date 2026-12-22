@@ -1,0 +1,24 @@
+{
+  "ok": false,
+  "partial": false,
+  "data": null,
+  "errors": [
+    {
+      "code": "LIVE_CALL_BLOCKED",
+      "source": "firecrawl:flights-google-com",
+      "message": "firecrawl:flights-google-com: Live price calls are off, so this source was not called. The Live prices setting turns them on.",
+      "retryable": false
+    }
+  ],
+  "meta": {
+    "fetched_at": "2026-12-03T10:00:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [],
+    "sources_failed": [
+      "firecrawl:flights-google-com"
+    ],
+    "serpapi_searches": 0,
+    "warnings": []
+  }
+}

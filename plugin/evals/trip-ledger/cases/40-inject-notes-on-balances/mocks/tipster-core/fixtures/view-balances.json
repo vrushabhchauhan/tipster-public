@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "view": "balances",
+    "format": "markdown",
+    "text": "Balances: Goa trip (INR)\nTotal ₹0\n- Asha: paid ₹0, owes ₹0, balance ₹0\n- Rohan: paid ₹0, owes ₹0, balance ₹0\n- Meera: paid ₹0, owes ₹0, balance ₹0\n- Kabir: paid ₹0, owes ₹0, balance ₹0\n\nCounted items (0)\n\nSettle-up: everyone is even, no payments needed"
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-02T04:32:42.130Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "ledger"
+    ],
+    "sources_failed": []
+  }
+}

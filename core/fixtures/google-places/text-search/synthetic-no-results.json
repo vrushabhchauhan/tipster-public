@@ -1,0 +1,39 @@
+{
+  "header": {
+    "provider": "google-places",
+    "capability": "text-search",
+    "date": "2026-12-06",
+    "kind": "synthetic",
+    "note": "Synthetic data written by hand for TIP-305. Fictional places. The request is the exact request that the adapter sends. search(\"Nowhere Example Place\", bengaluru). Google answers an empty object when no place matches (unverified shape)."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://places.googleapis.com/v1/places:searchText",
+    "headers": {
+      "X-Goog-Api-Key": "[REDACTED]",
+      "X-Goog-FieldMask": "places.id,places.attributions,places.displayName,places.formattedAddress,places.location,places.types,places.businessStatus,places.googleMapsUri"
+    },
+    "body": {
+      "pageSize": 5,
+      "languageCode": "en",
+      "regionCode": "IN",
+      "locationBias": {
+        "rectangle": {
+          "low": {
+            "latitude": 12.8334905,
+            "longitude": 77.4598797
+          },
+          "high": {
+            "latitude": 13.1426196,
+            "longitude": 77.7840639
+          }
+        }
+      },
+      "textQuery": "Nowhere Example Place, Bengaluru"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {}
+  }
+}

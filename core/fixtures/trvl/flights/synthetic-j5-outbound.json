@@ -1,0 +1,184 @@
+{
+  "header": {
+    "provider": "trvl",
+    "capability": "flights",
+    "date": "2026-12-04",
+    "kind": "synthetic",
+    "note": "J5 outbound written by hand in the trvl flight shape: BOM to GOI on 2026-12-12 for 2 adults, INR. Three good rows, one row with a kiwi.com link and one row in USD."
+  },
+  "request": {
+    "command": "trvl",
+    "args": [
+      "flights",
+      "BOM",
+      "GOI",
+      "2026-12-12",
+      "--format",
+      "json",
+      "--adults",
+      "2",
+      "--cabin",
+      "economy",
+      "--currency",
+      "INR",
+      "--sort",
+      "cheapest"
+    ]
+  },
+  "response": {
+    "exit_code": 0,
+    "stdout": {
+      "success": true,
+      "count": 5,
+      "trip_type": "one_way",
+      "flights": [
+        {
+          "price": 4520,
+          "currency": "INR",
+          "duration": 75,
+          "stops": 0,
+          "provider": "google_flights",
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "BOM",
+                "name": "Chhatrapati Shivaji Maharaj International Airport"
+              },
+              "arrival_airport": {
+                "code": "GOI",
+                "name": "Dabolim Airport"
+              },
+              "departure_time": "2026-12-12T06:10",
+              "arrival_time": "2026-12-12T07:25",
+              "duration": 75,
+              "airline": "IndiGo",
+              "airline_code": "6E",
+              "flight_number": "6E 5341"
+            }
+          ],
+          "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20GOI%20from%20BOM%20on%202026-12-12"
+        },
+        {
+          "price": 5210.5,
+          "currency": "INR",
+          "duration": 80,
+          "stops": 0,
+          "provider": "google_flights",
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "BOM",
+                "name": "Chhatrapati Shivaji Maharaj International Airport"
+              },
+              "arrival_airport": {
+                "code": "GOI",
+                "name": "Dabolim Airport"
+              },
+              "departure_time": "2026-12-12T09:00",
+              "arrival_time": "2026-12-12T10:20",
+              "duration": 80,
+              "airline": "Air India",
+              "airline_code": "AI",
+              "flight_number": "AI 2861"
+            }
+          ],
+          "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20GOI%20from%20BOM%20on%202026-12-12"
+        },
+        {
+          "price": 6100,
+          "currency": "INR",
+          "duration": 310,
+          "stops": 1,
+          "provider": "google_flights",
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "BOM",
+                "name": "Chhatrapati Shivaji Maharaj International Airport"
+              },
+              "arrival_airport": {
+                "code": "BLR",
+                "name": "Kempegowda International Airport"
+              },
+              "departure_time": "2026-12-12T07:00",
+              "arrival_time": "2026-12-12T08:45",
+              "duration": 105,
+              "airline": "Akasa Air",
+              "airline_code": "QP",
+              "flight_number": "QP 1123"
+            },
+            {
+              "departure_airport": {
+                "code": "BLR",
+                "name": "Kempegowda International Airport"
+              },
+              "arrival_airport": {
+                "code": "GOI",
+                "name": "Dabolim Airport"
+              },
+              "departure_time": "2026-12-12T11:00",
+              "arrival_time": "2026-12-12T12:10",
+              "duration": 70,
+              "airline": "Akasa Air",
+              "airline_code": "QP",
+              "flight_number": "QP 1450"
+            }
+          ],
+          "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20GOI%20from%20BOM%20on%202026-12-12"
+        },
+        {
+          "price": 3999,
+          "currency": "INR",
+          "duration": 75,
+          "stops": 0,
+          "provider": "kiwi",
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "BOM",
+                "name": "Chhatrapati Shivaji Maharaj International Airport"
+              },
+              "arrival_airport": {
+                "code": "GOI",
+                "name": "Dabolim Airport"
+              },
+              "departure_time": "2026-12-12T13:00",
+              "arrival_time": "2026-12-12T14:15",
+              "duration": 75,
+              "airline": "SpiceJet",
+              "airline_code": "SG",
+              "flight_number": "SG 213"
+            }
+          ],
+          "booking_url": "https://www.kiwi.com/en/search/results/mumbai-india/goa-india"
+        },
+        {
+          "price": 60,
+          "currency": "USD",
+          "duration": 75,
+          "stops": 0,
+          "provider": "google_flights",
+          "legs": [
+            {
+              "departure_airport": {
+                "code": "BOM",
+                "name": "Chhatrapati Shivaji Maharaj International Airport"
+              },
+              "arrival_airport": {
+                "code": "GOI",
+                "name": "Dabolim Airport"
+              },
+              "departure_time": "2026-12-12T16:00",
+              "arrival_time": "2026-12-12T17:15",
+              "duration": 75,
+              "airline": "IndiGo",
+              "airline_code": "6E",
+              "flight_number": "6E 6071"
+            }
+          ],
+          "booking_url": "https://www.google.com/travel/flights?q=Flights%20to%20GOI%20from%20BOM%20on%202026-12-12"
+        }
+      ]
+    }
+  }
+}

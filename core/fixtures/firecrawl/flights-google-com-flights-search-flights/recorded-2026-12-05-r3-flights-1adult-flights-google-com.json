@@ -1,0 +1,525 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "flights-google-com-flights-search-flights",
+    "date": "2026-12-05",
+    "kind": "recorded",
+    "note": "Recorded by scripts/record-prices.ts (TIP-209) on 2026-12-05. Phase prices, step r3-flights-1adult-flights-google-com: one-way flights, Goa to Bengaluru, party check, 2026-12-21, 1 adult. Call 1 of 1, 1 HTTP attempts. Settled cost of the step: 5 credits, 0 searches. Catalogue version 9f0c0c67... (catalog search on 2026-12-05). Scrubbed with scripts/scrub-fixture.ts. 6 high-entropy tokens replaced by OPAQUE-REMOVED-n. The CEO reviews this file before it is committed. Re-scrubbed on 2026-12-21 (TIP-510): the feedbackRef value is redacted."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "authorization": "[REDACTED]",
+      "content-type": "application/json",
+      "accept": "application/json"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "success": true,
+      "scrape_id": "OPAQUE-REMOVED-368",
+      "data": {
+        "alexandria": [
+          {
+            "provider": "flights-google-com",
+            "capability": "flights/search_flights",
+            "creditsCost": 5,
+            "data": {
+              "available_results": 11,
+              "baggage_policies": [
+                {
+                  "airline": "IX",
+                  "airline_name": "Air India Express",
+                  "url": "https://www.airindiaexpress.com/products-and-services?selectedtab=baggage"
+                },
+                {
+                  "airline": "9I",
+                  "airline_name": "Alliance Air",
+                  "url": "https://allianceair.in/baggageinfo"
+                },
+                {
+                  "airline": "6E",
+                  "airline_name": "IndiGo",
+                  "url": "https://www.goindigo.in/baggage/baggage-allowance.html"
+                }
+              ],
+              "continuation": null,
+              "coverage": "first_results_page",
+              "flights": [
+                {
+                  "airport_change": false,
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": null
+                  },
+                  "cabin_matches_request": true,
+                  "destination": "BLR",
+                  "duration_minutes": 70,
+                  "group": "top",
+                  "origin": "GOI",
+                  "price": {
+                    "amount": 3912,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A321neo",
+                      "airline": "6E",
+                      "airline_name": "IndiGo",
+                      "arrival_local": "2026-12-21T09:15:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-21T08:05:00",
+                      "destination": "BLR",
+                      "duration_minutes": 70,
+                      "flight_number": "249",
+                      "origin": "GOI"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "6E",
+                      "departure_date": "2026-12-21",
+                      "destination": "BLR",
+                      "flight_number": "249",
+                      "origin": "GOI"
+                    }
+                  ],
+                  "stops": 0
+                },
+                {
+                  "airport_change": false,
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": null
+                  },
+                  "cabin_matches_request": true,
+                  "destination": "BLR",
+                  "duration_minutes": 70,
+                  "group": "top",
+                  "origin": "GOI",
+                  "price": {
+                    "amount": 3912,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A321neo",
+                      "airline": "6E",
+                      "airline_name": "IndiGo",
+                      "arrival_local": "2026-12-21T22:05:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-21T20:55:00",
+                      "destination": "BLR",
+                      "duration_minutes": 70,
+                      "flight_number": "797",
+                      "origin": "GOI"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "6E",
+                      "departure_date": "2026-12-21",
+                      "destination": "BLR",
+                      "flight_number": "797",
+                      "origin": "GOI"
+                    }
+                  ],
+                  "stops": 0
+                },
+                {
+                  "airport_change": false,
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": null
+                  },
+                  "cabin_matches_request": true,
+                  "destination": "BLR",
+                  "duration_minutes": 75,
+                  "group": "top",
+                  "origin": "GOI",
+                  "price": {
+                    "amount": 4128,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Boeing 737MAX 8 Passenger",
+                      "airline": "IX",
+                      "airline_name": "Air India Express",
+                      "arrival_local": "2026-12-21T08:40:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-21T07:25:00",
+                      "destination": "BLR",
+                      "duration_minutes": 75,
+                      "flight_number": "2004",
+                      "origin": "GOI"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "IX",
+                      "departure_date": "2026-12-21",
+                      "destination": "BLR",
+                      "flight_number": "2004",
+                      "origin": "GOI"
+                    }
+                  ],
+                  "stops": 0
+                },
+                {
+                  "airport_change": false,
+                  "bags_included": {
+                    "carry_on": null,
+                    "checked": null
+                  },
+                  "cabin_matches_request": true,
+                  "destination": "BLR",
+                  "duration_minutes": 95,
+                  "group": "top",
+                  "origin": "GOI",
+                  "price": {
+                    "amount": null,
+                    "currency": null
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "ATR 72",
+                      "airline": "9I",
+                      "airline_name": "Alliance Air",
+                      "arrival_local": "2026-12-21T21:05:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-21T19:30:00",
+                      "destination": "BLR",
+                      "duration_minutes": 95,
+                      "flight_number": "548",
+                      "origin": "GOI"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "9I",
+                      "departure_date": "2026-12-21",
+                      "destination": "BLR",
+                      "flight_number": "548",
+                      "origin": "GOI"
+                    }
+                  ],
+                  "stops": 0
+                },
+                {
+                  "airport_change": false,
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": null
+                  },
+                  "cabin_matches_request": true,
+                  "destination": "BLR",
+                  "duration_minutes": 90,
+                  "group": "other",
+                  "origin": "GOI",
+                  "price": {
+                    "amount": 3912,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A321neo",
+                      "airline": "6E",
+                      "airline_name": "IndiGo",
+                      "arrival_local": "2026-12-22T00:25:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-21T22:55:00",
+                      "destination": "BLR",
+                      "duration_minutes": 90,
+                      "flight_number": "901",
+                      "origin": "GOI"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "6E",
+                      "departure_date": "2026-12-21",
+                      "destination": "BLR",
+                      "flight_number": "901",
+                      "origin": "GOI"
+                    }
+                  ],
+                  "stops": 0
+                },
+                {
+                  "airport_change": false,
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": null
+                  },
+                  "cabin_matches_request": true,
+                  "destination": "BLR",
+                  "duration_minutes": 80,
+                  "group": "other",
+                  "origin": "GOI",
+                  "price": {
+                    "amount": 4128,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A320",
+                      "airline": "IX",
+                      "airline_name": "Air India Express",
+                      "arrival_local": "2026-12-22T00:35:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-21T23:15:00",
+                      "destination": "BLR",
+                      "duration_minutes": 80,
+                      "flight_number": "1383",
+                      "origin": "GOI"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "IX",
+                      "departure_date": "2026-12-21",
+                      "destination": "BLR",
+                      "flight_number": "1383",
+                      "origin": "GOI"
+                    }
+                  ],
+                  "stops": 0
+                },
+                {
+                  "airport_change": false,
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": null
+                  },
+                  "cabin_matches_request": true,
+                  "destination": "BLR",
+                  "duration_minutes": 70,
+                  "group": "other",
+                  "origin": "GOI",
+                  "price": {
+                    "amount": 4332,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A321neo",
+                      "airline": "6E",
+                      "airline_name": "IndiGo",
+                      "arrival_local": "2026-12-21T19:15:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-21T18:05:00",
+                      "destination": "BLR",
+                      "duration_minutes": 70,
+                      "flight_number": "6754",
+                      "origin": "GOI"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "6E",
+                      "departure_date": "2026-12-21",
+                      "destination": "BLR",
+                      "flight_number": "6754",
+                      "origin": "GOI"
+                    }
+                  ],
+                  "stops": 0
+                },
+                {
+                  "airport_change": false,
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": null
+                  },
+                  "cabin_matches_request": true,
+                  "destination": "BLR",
+                  "duration_minutes": 80,
+                  "group": "other",
+                  "origin": "GOI",
+                  "price": {
+                    "amount": 4373,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Boeing 737MAX 8 Passenger",
+                      "airline": "IX",
+                      "airline_name": "Air India Express",
+                      "arrival_local": "2026-12-21T21:05:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-21T19:45:00",
+                      "destination": "BLR",
+                      "duration_minutes": 80,
+                      "flight_number": "1066",
+                      "origin": "GOI"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "IX",
+                      "departure_date": "2026-12-21",
+                      "destination": "BLR",
+                      "flight_number": "1066",
+                      "origin": "GOI"
+                    }
+                  ],
+                  "stops": 0
+                },
+                {
+                  "airport_change": false,
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": null
+                  },
+                  "cabin_matches_request": true,
+                  "destination": "BLR",
+                  "duration_minutes": 70,
+                  "group": "other",
+                  "origin": "GOI",
+                  "price": {
+                    "amount": 4542,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A321neo",
+                      "airline": "6E",
+                      "airline_name": "IndiGo",
+                      "arrival_local": "2026-12-21T14:25:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-21T13:15:00",
+                      "destination": "BLR",
+                      "duration_minutes": 70,
+                      "flight_number": "6584",
+                      "origin": "GOI"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "6E",
+                      "departure_date": "2026-12-21",
+                      "destination": "BLR",
+                      "flight_number": "6584",
+                      "origin": "GOI"
+                    }
+                  ],
+                  "stops": 0
+                },
+                {
+                  "airport_change": false,
+                  "bags_included": {
+                    "carry_on": 1,
+                    "checked": null
+                  },
+                  "cabin_matches_request": true,
+                  "destination": "BLR",
+                  "duration_minutes": 70,
+                  "group": "other",
+                  "origin": "GOI",
+                  "price": {
+                    "amount": 4542,
+                    "currency": "INR"
+                  },
+                  "price_with_requested_bags": null,
+                  "segments": [
+                    {
+                      "aircraft": "Airbus A320neo",
+                      "airline": "6E",
+                      "airline_name": "IndiGo",
+                      "arrival_local": "2026-12-21T20:05:00",
+                      "cabin_class": "economy",
+                      "departure_local": "2026-12-21T18:55:00",
+                      "destination": "BLR",
+                      "duration_minutes": 70,
+                      "flight_number": "6163",
+                      "origin": "GOI"
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "airline": "6E",
+                      "departure_date": "2026-12-21",
+                      "destination": "BLR",
+                      "flight_number": "6163",
+                      "origin": "GOI"
+                    }
+                  ],
+                  "stops": 0
+                }
+              ],
+              "notices": [],
+              "observed_at_ms": 1796466638509,
+              "price_scope": "one_way_total",
+              "query": {
+                "adults": 1,
+                "cabin_class": "economy",
+                "carry_on_bags": 0,
+                "checked_bags": 0,
+                "children": 0,
+                "currency": "INR",
+                "departure_date": "2026-12-21",
+                "destination": "BLR",
+                "infants_in_seat": 0,
+                "infants_on_lap": 0,
+                "limit": 10,
+                "market": "IN",
+                "max_stops": null,
+                "origin": "GOI",
+                "return_date": null,
+                "selected_outbound": []
+              },
+              "returned": 10,
+              "search_url": "https://www.google.com/travel/flights?OPAQUE-REMOVED-369&hl=en&gl=IN&curr=INR",
+              "selected_outbound": null,
+              "skipped_results": 0,
+              "stage": "one_way",
+              "truncated": true
+            },
+            "workflow": {
+              "version": "1.7.5",
+              "digest": "sha256:OPAQUE-REMOVED-3"
+            },
+            "records": 1,
+            "upstreamStatus": 200,
+            "alexandriaId": "OPAQUE-REMOVED-370",
+            "providerRequestId": "OPAQUE-REMOVED-371",
+            "workflowRunId": "OPAQUE-REMOVED-371",
+            "feedbackToken": "[REDACTED]",
+            "feedbackRef": "[REDACTED]",
+            "nextStep": {
+              "instruction": "Next step: before you answer the user, rate this result with POST /v2/feedback (good, partial or bad, and what was missing). It refunds 1 credit, once per call, up to a daily limit.",
+              "request": "POST /v2/feedback",
+              "body": {
+                "endpoint": "alexandria",
+                "rating": "<good|partial|bad>",
+                "requestedWebsite": {
+                  "url": "<website the data is about>",
+                  "requestedFunctionality": "<what you needed from it>"
+                },
+                "objective": "<the underlying goal>",
+                "rationale": "<what was right, wrong or missing>",
+                "tokens": "[REDACTED]"
+              }
+            }
+          }
+        ],
+        "creditsCost": 5
+      }
+    }
+  }
+}

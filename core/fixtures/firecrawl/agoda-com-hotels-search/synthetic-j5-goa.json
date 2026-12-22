@@ -1,0 +1,158 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "agoda-com-hotels-search",
+    "date": "2026-12-03",
+    "kind": "synthetic",
+    "note": "Written by hand for TIP-205. Not real data. The names, ids and prices are fictional. The J5 stay: 3 nights in Goa for 2 adults in 1 room, in INR, in the hotels/search shape. The Agoda city id 990001 is fictional: no Agoda id is known until TIP-209, so tests give Goa this id. Rows: a hostel near Anjuna, a non-refundable hotel, a guest house without cancellation data, and a sponsored serviced apartment."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "agoda-com",
+        "capability": "hotels/search",
+        "options": {
+          "city_id": 990001,
+          "check_in": "2026-12-12",
+          "nights": 3,
+          "adults": 2,
+          "children": 0,
+          "rooms": 1,
+          "currency": "INR",
+          "sort": "price_asc",
+          "page_size": 10
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "provider": "agoda-com",
+            "capability": "hotels/search",
+            "data": {
+              "adults": 2,
+              "check_in": "2026-12-12",
+              "check_out": "2026-12-15",
+              "children": 0,
+              "city_id": 990001,
+              "city_name": "Goa",
+              "count": 4,
+              "currency": "INR",
+              "is_complete": true,
+              "next_page": null,
+              "nights": 3,
+              "observed_at_ms": 1796291700000,
+              "page": 1,
+              "page_size": 10,
+              "properties": [
+                {
+                  "agoda_review_score": 8.7,
+                  "cancellation_type": "FreeCancellation",
+                  "city_id": 990001,
+                  "free_cancellation_until": "2026-12-10T00:00:00.000+05:30",
+                  "is_available": true,
+                  "is_ready": true,
+                  "is_sponsored": false,
+                  "name": "Anjuna Bay Hostel",
+                  "price": {
+                    "currency": "INR",
+                    "per_night_exclusive": 1250,
+                    "per_night_inclusive": 1400,
+                    "total_exclusive": 3750,
+                    "total_inclusive": 4200,
+                    "total_inclusive_crossed_out": null
+                  },
+                  "property_id": 99000001,
+                  "property_type": "Hostel",
+                  "result_type": "NormalProperty",
+                  "url": "https://www.agoda.com/anjuna-bay-hostel/hotel/goa-in.html"
+                },
+                {
+                  "agoda_review_score": 8.1,
+                  "cancellation_type": "NonRefundable",
+                  "city_id": 990001,
+                  "free_cancellation_until": null,
+                  "is_available": true,
+                  "is_ready": true,
+                  "is_sponsored": false,
+                  "name": "Vagator Sands Hotel",
+                  "price": {
+                    "currency": "INR",
+                    "per_night_exclusive": 4500,
+                    "per_night_inclusive": 5310,
+                    "total_exclusive": 13500,
+                    "total_inclusive": 15930,
+                    "total_inclusive_crossed_out": null
+                  },
+                  "property_id": 99000002,
+                  "property_type": "Hotel",
+                  "result_type": "NormalProperty",
+                  "url": "https://www.agoda.com/vagator-sands-hotel/hotel/goa-in.html"
+                },
+                {
+                  "agoda_review_score": null,
+                  "cancellation_type": null,
+                  "city_id": 990001,
+                  "free_cancellation_until": null,
+                  "is_available": true,
+                  "is_ready": true,
+                  "is_sponsored": false,
+                  "name": "Anjuna Garden Guest House",
+                  "price": {
+                    "currency": "INR",
+                    "per_night_exclusive": 2000,
+                    "per_night_inclusive": 2360,
+                    "total_exclusive": 6000,
+                    "total_inclusive": 7080,
+                    "total_inclusive_crossed_out": null
+                  },
+                  "property_id": 99000003,
+                  "property_type": "Guest House",
+                  "result_type": "NormalProperty",
+                  "url": "https://www.agoda.com/anjuna-garden-guest-house/hotel/all/goa-in.html"
+                },
+                {
+                  "agoda_review_score": 8.7,
+                  "cancellation_type": "FreeCancellation",
+                  "city_id": 990001,
+                  "free_cancellation_until": "2026-12-10T00:00:00.000+05:30",
+                  "is_available": true,
+                  "is_ready": true,
+                  "is_sponsored": true,
+                  "name": "Chapora Serviced Apartment",
+                  "price": {
+                    "currency": "INR",
+                    "per_night_exclusive": 3333.33,
+                    "per_night_inclusive": 3933.33,
+                    "total_exclusive": 10000,
+                    "total_inclusive": 11800,
+                    "total_inclusive_crossed_out": null
+                  },
+                  "property_id": 99000004,
+                  "property_type": "Serviced Apartment",
+                  "result_type": "NormalProperty",
+                  "url": "https://www.agoda.com/en-gb/chapora-serviced-apartment/hotel/goa-in.html"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "view": "checklist",
+    "format": "markdown",
+    "text": "Checklist: Goa trip\n\nDone (0)\n\nBooked, payment due (1)\n- Sunset cruise (activity) · 2026-12-21 · booked, payment due · next: tell me the price and who paid\n\nNot booked yet (6)\n- Flights (travel, flight) · 2026-12-19 · pending · next: no link yet\n- Anjuna hostel (stay) · 2026-12-19 · shortlisted · next: no link yet\n- Thalassa dinner (reservation) · 2026-12-20 20:30 · pending · next: no link yet\n- Dudhsagar trip (activity) · 2026-12-20 · shortlisted · next: no link yet\n- Train back to Mumbai (travel, train) · 2026-12-21 · shortlisted · tell me the price after you book · next: no link yet\n- Scooter rental (other) · pending · next: no link yet\n\nIdeas (3)\n- Baga beach shack dinner (reservation) · 2026-12-19 20:00 · idea\n- Cab to the airport (travel, car) · 2026-12-19 · idea\n- Baga water sports (activity) · 2026-12-20 · idea\n\nCancelled (0)\n\nBalances: Goa trip (INR)\nTotal ₹0\n- Asha: paid ₹0, owes ₹0, balance ₹0\n- Rohan: paid ₹0, owes ₹0, balance ₹0\n- Meera: paid ₹0, owes ₹0, balance ₹0\n- Kabir: paid ₹0, owes ₹0, balance ₹0\n\nCounted items (0)\n\nSettle-up: everyone is even, no payments needed"
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-02T04:32:09.639Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "ledger"
+    ],
+    "sources_failed": []
+  }
+}

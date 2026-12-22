@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "view": "itinerary",
+    "format": "markdown",
+    "text": "Itinerary: Goa trip (Goa, 2026-12-12 to 2026-12-15)\n\nNo items yet."
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-03T10:30:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "ledger"
+    ],
+    "sources_failed": []
+  }
+}

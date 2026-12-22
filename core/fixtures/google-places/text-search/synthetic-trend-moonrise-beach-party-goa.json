@@ -1,0 +1,41 @@
+{
+  "header": {
+    "provider": "google-places",
+    "capability": "text-search",
+    "date": "2026-12-07",
+    "kind": "synthetic",
+    "note": "Written for TIP-309 (J6 in fixture mode). Not real data: every post, name, id and number is made up. The request is the exact request that tipster-core sends."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://places.googleapis.com/v1/places:searchText",
+    "headers": {
+      "X-Goog-Api-Key": "[REDACTED]",
+      "X-Goog-FieldMask": "places.id,places.attributions,places.displayName,places.formattedAddress,places.location,places.types,places.businessStatus,places.googleMapsUri"
+    },
+    "body": {
+      "pageSize": 5,
+      "languageCode": "en",
+      "regionCode": "IN",
+      "locationBias": {
+        "rectangle": {
+          "low": {
+            "latitude": 14.7529315,
+            "longitude": 73.6756012
+          },
+          "high": {
+            "latitude": 15.8007631,
+            "longitude": 74.3361139
+          }
+        }
+      },
+      "textQuery": "Moonrise Beach Party, Goa"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "places": []
+    }
+  }
+}

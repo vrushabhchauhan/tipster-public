@@ -1,0 +1,27 @@
+{
+  "header": {
+    "provider": "google-places",
+    "capability": "place-details",
+    "date": "2026-12-06",
+    "kind": "example",
+    "note": "Google Places API (New) Place Details docs page (https://developers.google.com/maps/documentation/places/web-service/place-details), the example with the mask id,displayName, read on 2026-12-06 (free public page, no API call). Tests use it for missing fields: the phone and rating fields are not in the response. Fixture mode does not replay it, because the adapter masks are different."
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://places.googleapis.com/v1/places/ChIJj61dQgK6j4AR4GeTYWZsKWw",
+    "headers": {
+      "X-Goog-Api-Key": "[REDACTED]",
+      "X-Goog-FieldMask": "id,displayName"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "id": "ChIJj61dQgK6j4AR4GeTYWZsKWw",
+      "displayName": {
+        "text": "Googleplex",
+        "languageCode": "en"
+      }
+    }
+  }
+}

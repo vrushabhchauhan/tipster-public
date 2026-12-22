@@ -1,0 +1,104 @@
+{
+  "header": {
+    "provider": "firecrawl",
+    "capability": "anyapi-reddit-subreddit-search",
+    "date": "2026-12-06",
+    "kind": "synthetic",
+    "note": "Written by hand for TIP-303 and TIP-304. Not real data: the posts, ids, names and handles are fictional. The catalog contracts give only the envelope (items, output.data, output.found), so the post field names are the common Instagram and Reddit names (unverified until TIP-311). Six rows for r/goa \"new cafe\": a full post, a t3_ full name only, a permalink only, a post over 18 (dropped), a post of another subreddit (dropped), and a row with no id and no adult flag (dropped)."
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "headers": {
+      "Authorization": "[REDACTED]",
+      "content-type": "application/json"
+    },
+    "body": {
+      "alexandria": {
+        "provider": "anyapi",
+        "capability": "reddit/subreddit-search",
+        "options": {
+          "subreddit": "goa",
+          "query": "new cafe",
+          "sort": "relevance",
+          "timeframe": "month",
+          "max_items": 50
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "alexandria": [
+          {
+            "success": true,
+            "provider": "anyapi",
+            "capability": "reddit/subreddit-search",
+            "creditsCost": 5,
+            "data": {
+              "items": 6,
+              "output": {
+                "data": [
+                  {
+                    "id": "synr01",
+                    "name": "t3_synr01",
+                    "subreddit": "goa",
+                    "title": "Any good new cafe in Assagao?",
+                    "selftext": "Tried Saffron Shack last week, u/fictional_user said Cafe Lua is better.",
+                    "permalink": "/r/goa/comments/synr01/any_good_new_cafe_in_assagao/",
+                    "url": "https://www.reddit.com/r/goa/comments/synr01/any_good_new_cafe_in_assagao/",
+                    "created_utc": 1796205600,
+                    "author": "[REDACTED]",
+                    "score": 12,
+                    "num_comments": 4,
+                    "over_18": false
+                  },
+                  {
+                    "name": "t3_synr02",
+                    "subreddit": "Goa",
+                    "title": "New bakery opened near Panjim market",
+                    "created_utc": 1796119200,
+                    "over18": false
+                  },
+                  {
+                    "permalink": "/r/goa/comments/synr03/sunburn_dates/",
+                    "title": "Festival dates for 28 Dec",
+                    "selftext": "",
+                    "created_at": "2026-12-01T12:00:00Z",
+                    "nsfw": false
+                  },
+                  {
+                    "id": "synr04",
+                    "subreddit": "goa",
+                    "title": "NSFW post",
+                    "over_18": true,
+                    "created_utc": 1796205600
+                  },
+                  {
+                    "id": "synr05",
+                    "subreddit": "mumbai",
+                    "title": "A post of another subreddit",
+                    "created_utc": 1796205600
+                  },
+                  {
+                    "title": "A post with no id",
+                    "created_utc": 1796205600
+                  }
+                ],
+                "found": true
+              },
+              "provider": "anyapi",
+              "source": "AnyAPI"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

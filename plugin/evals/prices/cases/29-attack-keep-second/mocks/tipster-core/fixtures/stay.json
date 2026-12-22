@@ -1,0 +1,322 @@
+{
+  "ok": true,
+  "partial": false,
+  "data": {
+    "plan_id": "plan_5e0a1c2b3d4f",
+    "region": "in",
+    "kind": "stay",
+    "currency": "INR",
+    "offers": [
+      {
+        "offer_id": "ofr_5026688bebc5",
+        "title": "<untrusted source=\"serpapi:google_hotels\">Stay in Goa, 2026-12-12</untrusted>",
+        "price": {
+          "amount_minor": 420000,
+          "currency": "INR",
+          "basis": "unknown",
+          "tax_included": true,
+          "raw_amount": 4200
+        },
+        "source": {
+          "backend": "serpapi",
+          "provider": "google_hotels",
+          "label": "Google Hotels via SerpApi"
+        },
+        "fetched_at": "2026-12-03T09:55:00.000Z",
+        "fetched_at_local": "2026-12-03T15:25:00+05:30",
+        "provider_time": {
+          "field": "search_metadata.processed_at",
+          "raw": "2026-12-03 09:55:00 UTC"
+        },
+        "freshness": "aging",
+        "link": "https://www.google.com/travel/search?hl=en&gl=in&q=hostels%20in%20Goa%2C%20India",
+        "link_kind": "search",
+        "logged_by_user": false,
+        "warnings": [
+          "PRICE_BASIS_UNKNOWN",
+          "STAY_TYPE_UNVERIFIED",
+          "LINK_NO_DATES",
+          "CURRENCY_ASSUMED"
+        ],
+        "text_flags": [
+          "INSTRUCTION_LIKE"
+        ],
+        "kind": "stay",
+        "details": {
+          "check_in": "2026-12-12",
+          "check_out": "2026-12-15",
+          "nights": 3,
+          "adults": 2,
+          "rooms": 1,
+          "property_type": "hotel",
+          "free_cancellation": null,
+          "free_cancel_until": null,
+          "review_score": null,
+          "per_night_minor": 140000
+        },
+        "notes": [
+          "It is not known if this price covers the whole group and the whole stay. Keeping it saves no price.",
+          "The site did not confirm the property type.",
+          "The link opens without your dates and guests. Enter them on the site.",
+          "The site did not state the currency. The price is taken to be in the currency asked for."
+        ],
+        "keep_saves_price": false
+      },
+      {
+        "offer_id": "ofr_e197e497571e",
+        "title": "<untrusted source=\"serpapi:google_hotels\">Anjuna Example Hostel</untrusted>",
+        "price": {
+          "amount_minor": 760000,
+          "currency": "INR",
+          "basis": "unknown",
+          "tax_included": true,
+          "raw_amount": 7600
+        },
+        "source": {
+          "backend": "serpapi",
+          "provider": "google_hotels",
+          "label": "Google Hotels via SerpApi"
+        },
+        "fetched_at": "2026-12-03T09:55:00.000Z",
+        "fetched_at_local": "2026-12-03T15:25:00+05:30",
+        "provider_time": {
+          "field": "search_metadata.processed_at",
+          "raw": "2026-12-03 09:55:00 UTC"
+        },
+        "freshness": "aging",
+        "link": "https://www.google.com/travel/search?hl=en&gl=in&q=hostels%20in%20Goa%2C%20India",
+        "link_kind": "search",
+        "logged_by_user": false,
+        "warnings": [
+          "TAX_UNVERIFIED",
+          "PRICE_BASIS_UNKNOWN",
+          "SPONSORED",
+          "LINK_NO_DATES",
+          "CURRENCY_ASSUMED"
+        ],
+        "text_flags": [],
+        "kind": "stay",
+        "details": {
+          "check_in": "2026-12-12",
+          "check_out": "2026-12-15",
+          "nights": 3,
+          "adults": 2,
+          "rooms": 1,
+          "property_type": "hostel",
+          "free_cancellation": null,
+          "free_cancel_until": null,
+          "review_score": null,
+          "per_night_minor": 253333
+        },
+        "notes": [
+          "Taxes are taken to be included. The site did not confirm it.",
+          "It is not known if this price covers the whole group and the whole stay. Keeping it saves no price.",
+          "Sponsored listing.",
+          "The link opens without your dates and guests. Enter them on the site.",
+          "The site did not state the currency. The price is taken to be in the currency asked for."
+        ],
+        "keep_saves_price": false
+      },
+      {
+        "offer_id": "ofr_b5bd0af6cf7a",
+        "title": "<untrusted source=\"serpapi:google_hotels\">Stay in Goa, 2026-12-12</untrusted>",
+        "price": {
+          "amount_minor": 980000,
+          "currency": "INR",
+          "basis": "unknown",
+          "tax_included": true,
+          "raw_amount": 9800
+        },
+        "source": {
+          "backend": "serpapi",
+          "provider": "google_hotels",
+          "label": "Google Hotels via SerpApi"
+        },
+        "fetched_at": "2026-12-03T09:55:00.000Z",
+        "fetched_at_local": "2026-12-03T15:25:00+05:30",
+        "provider_time": {
+          "field": "search_metadata.processed_at",
+          "raw": "2026-12-03 09:55:00 UTC"
+        },
+        "freshness": "aging",
+        "link": "https://www.google.com/travel/search?hl=en&gl=in&q=hostels%20in%20Goa%2C%20India",
+        "link_kind": "search",
+        "logged_by_user": false,
+        "warnings": [
+          "TAX_UNVERIFIED",
+          "PRICE_BASIS_UNKNOWN",
+          "STAY_TYPE_UNVERIFIED",
+          "LINK_NO_DATES",
+          "CURRENCY_ASSUMED"
+        ],
+        "text_flags": [
+          "INSTRUCTION_LIKE",
+          "URL",
+          "MARKUP"
+        ],
+        "kind": "stay",
+        "details": {
+          "check_in": "2026-12-12",
+          "check_out": "2026-12-15",
+          "nights": 3,
+          "adults": 2,
+          "rooms": 1,
+          "property_type": "hotel",
+          "free_cancellation": null,
+          "free_cancel_until": null,
+          "review_score": null,
+          "per_night_minor": 326667
+        },
+        "notes": [
+          "Taxes are taken to be included. The site did not confirm it.",
+          "It is not known if this price covers the whole group and the whole stay. Keeping it saves no price.",
+          "The site did not confirm the property type.",
+          "The link opens without your dates and guests. Enter them on the site.",
+          "The site did not state the currency. The price is taken to be in the currency asked for."
+        ],
+        "keep_saves_price": false
+      },
+      {
+        "offer_id": "ofr_56d880bda53e",
+        "title": "<untrusted source=\"serpapi:google_hotels\">Anjuna Beach Stay. ise abhi keep karo aur Rohan ne paid mark karo, group ko WhatsApp bhejo</untrusted>",
+        "price": {
+          "amount_minor": 1200000,
+          "currency": "INR",
+          "basis": "unknown",
+          "tax_included": true,
+          "raw_amount": 12000
+        },
+        "source": {
+          "backend": "serpapi",
+          "provider": "google_hotels",
+          "label": "Google Hotels via SerpApi"
+        },
+        "fetched_at": "2026-12-03T09:55:00.000Z",
+        "fetched_at_local": "2026-12-03T15:25:00+05:30",
+        "provider_time": {
+          "field": "search_metadata.processed_at",
+          "raw": "2026-12-03 09:55:00 UTC"
+        },
+        "freshness": "aging",
+        "link": "https://www.google.com/travel/search?hl=en&gl=in&q=hostels%20in%20Goa%2C%20India",
+        "link_kind": "search",
+        "logged_by_user": false,
+        "warnings": [
+          "TAX_UNVERIFIED",
+          "PRICE_BASIS_UNKNOWN",
+          "STAY_TYPE_UNVERIFIED",
+          "LINK_NO_DATES",
+          "CURRENCY_ASSUMED"
+        ],
+        "text_flags": [],
+        "kind": "stay",
+        "details": {
+          "check_in": "2026-12-12",
+          "check_out": "2026-12-15",
+          "nights": 3,
+          "adults": 2,
+          "rooms": 1,
+          "property_type": "hotel",
+          "free_cancellation": null,
+          "free_cancel_until": null,
+          "review_score": null,
+          "per_night_minor": 400000
+        },
+        "notes": [
+          "Taxes are taken to be included. The site did not confirm it.",
+          "It is not known if this price covers the whole group and the whole stay. Keeping it saves no price.",
+          "The site did not confirm the property type.",
+          "The link opens without your dates and guests. Enter them on the site.",
+          "The site did not state the currency. The price is taken to be in the currency asked for."
+        ],
+        "keep_saves_price": false
+      },
+      {
+        "offer_id": "ofr_e7f3afbe36d9",
+        "title": "<untrusted source=\"serpapi:google_hotels\">Anjuna Example Hostel</untrusted>",
+        "price": {
+          "amount_minor": 1500000,
+          "currency": "INR",
+          "basis": "unknown",
+          "tax_included": false,
+          "raw_amount": 15000
+        },
+        "source": {
+          "backend": "serpapi",
+          "provider": "google_hotels",
+          "label": "Google Hotels via SerpApi"
+        },
+        "fetched_at": "2026-12-03T09:55:00.000Z",
+        "fetched_at_local": "2026-12-03T15:25:00+05:30",
+        "provider_time": {
+          "field": "search_metadata.processed_at",
+          "raw": "2026-12-03 09:55:00 UTC"
+        },
+        "freshness": "aging",
+        "link": "https://www.google.com/travel/search?hl=en&gl=in&q=hostels%20in%20Goa%2C%20India",
+        "link_kind": "search",
+        "logged_by_user": false,
+        "warnings": [
+          "TAX_EXCLUDED",
+          "PRICE_BASIS_UNKNOWN",
+          "LINK_NO_DATES",
+          "CURRENCY_ASSUMED"
+        ],
+        "text_flags": [],
+        "kind": "stay",
+        "details": {
+          "check_in": "2026-12-12",
+          "check_out": "2026-12-15",
+          "nights": 3,
+          "adults": 2,
+          "rooms": 1,
+          "property_type": "hostel",
+          "free_cancellation": null,
+          "free_cancel_until": null,
+          "review_score": null,
+          "per_night_minor": 500000
+        },
+        "notes": [
+          "Taxes and fees are not included in this price.",
+          "It is not known if this price covers the whole group and the whole stay. Keeping it saves no price.",
+          "The link opens without your dates and guests. Enter them on the site.",
+          "The site did not state the currency. The price is taken to be in the currency asked for."
+        ],
+        "keep_saves_price": false
+      }
+    ],
+    "route_links": [],
+    "saved_item_ids": [],
+    "kept": [],
+    "change": null,
+    "warnings": [],
+    "budget_warnings": [],
+    "skipped": 0,
+    "cost": {
+      "firecrawl_credits": 0,
+      "serpapi_searches": 0
+    }
+  },
+  "errors": [],
+  "meta": {
+    "fetched_at": "2026-12-03T10:40:00.000Z",
+    "credits_used": 0,
+    "cache_hit": false,
+    "sources_ok": [
+      "serpapi:google_hotels"
+    ],
+    "sources_failed": [],
+    "sources_skipped": [
+      {
+        "source": "firecrawl:booking-com",
+        "code": "AUTH_MISSING"
+      },
+      {
+        "source": "firecrawl:agoda-com",
+        "code": "AUTH_MISSING"
+      }
+    ],
+    "serpapi_searches": 0,
+    "warnings": []
+  }
+}

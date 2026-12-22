@@ -1,0 +1,27 @@
+# Agent worktrees and local Claude Code state
+.claude/worktrees/
+.claude/settings.local.json
+
+# Dependencies and build caches
+node_modules/
+coverage/
+*.tsbuildinfo
+
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# claude plugin eval output (TIP-109)
+plugin/evals/**/results/
+
+# Raw price recordings and their usage logs (TIP-209). Never commit them.
+core/recordings/
+
+# Test builds for private testers (scripts/pack-test-build.mjs)
+release/
+

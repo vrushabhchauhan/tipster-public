@@ -1,0 +1,129 @@
+{
+  "header": {
+    "provider": "trvl",
+    "capability": "hotels",
+    "date": "2026-12-04",
+    "kind": "synthetic",
+    "note": "J5 stay written by hand in the trvl hotel shape: a hostel in Goa, 2026-12-12 to 2026-12-15 for 2 adults, INR. Two good rows, then a resort, a booking.com link, a monthly rent and a USD row."
+  },
+  "request": {
+    "command": "trvl",
+    "args": [
+      "hotels",
+      "Goa, India",
+      "--checkin",
+      "2026-12-12",
+      "--checkout",
+      "2026-12-15",
+      "--guests",
+      "2",
+      "--currency",
+      "INR",
+      "--sort",
+      "cheapest",
+      "--enrich-rooms=false",
+      "--format",
+      "json",
+      "--property-type",
+      "hostel"
+    ]
+  },
+  "response": {
+    "exit_code": 0,
+    "stdout": {
+      "success": true,
+      "count": 6,
+      "hotels": [
+        {
+          "name": "Anjuna Beach Hostel",
+          "hotel_id": "/g/11anjunahostel",
+          "rating": 4.3,
+          "review_count": 120,
+          "stars": 0,
+          "price": 900,
+          "currency": "INR",
+          "address": "Anjuna, Goa",
+          "lat": 15.58,
+          "lon": 73.74,
+          "property_type": "hostel",
+          "price_basis": "lead_in",
+          "booking_url": "https://www.google.com/travel/hotels/Goa%2C%20India?q=Goa%2C+India+hotels&dates=2026-12-12,2026-12-15"
+        },
+        {
+          "name": "Vagator Backpackers",
+          "hotel_id": "/g/11vagatorbp",
+          "rating": 4.3,
+          "review_count": 120,
+          "stars": 0,
+          "price": 1100,
+          "currency": "INR",
+          "address": "Anjuna, Goa",
+          "lat": 15.58,
+          "lon": 73.74,
+          "price_basis": "lead_in",
+          "booking_url": "https://www.google.com/travel/hotels/Goa%2C%20India?q=Goa%2C+India+hotels&dates=2026-12-12,2026-12-15"
+        },
+        {
+          "name": "Anjuna Palms Resort",
+          "hotel_id": "/g/11anjunapalms",
+          "rating": 4.3,
+          "review_count": 120,
+          "stars": 0,
+          "price": 5400,
+          "currency": "INR",
+          "address": "Anjuna, Goa",
+          "lat": 15.58,
+          "lon": 73.74,
+          "property_type": "resort",
+          "price_basis": "lead_in",
+          "booking_url": "https://www.google.com/travel/hotels/Goa%2C%20India?q=Goa%2C+India+hotels&dates=2026-12-12,2026-12-15"
+        },
+        {
+          "name": "Chapora Bunk House",
+          "hotel_id": "/g/11chaporabunk",
+          "rating": 4.3,
+          "review_count": 120,
+          "stars": 0,
+          "price": 950,
+          "currency": "INR",
+          "address": "Anjuna, Goa",
+          "lat": 15.58,
+          "lon": 73.74,
+          "property_type": "hostel",
+          "price_basis": "lead_in",
+          "booking_url": "https://www.booking.com/hotel/in/chapora-bunk-house.html"
+        },
+        {
+          "name": "Assagao Monthly Rooms",
+          "hotel_id": "/g/11assagaomonth",
+          "rating": 4.3,
+          "review_count": 120,
+          "stars": 0,
+          "price": 30000,
+          "currency": "INR",
+          "address": "Anjuna, Goa",
+          "lat": 15.58,
+          "lon": 73.74,
+          "property_type": "hostel",
+          "price_basis": "monthly",
+          "booking_url": "https://www.google.com/travel/hotels/Goa%2C%20India?q=Goa%2C+India+hotels&dates=2026-12-12,2026-12-15"
+        },
+        {
+          "name": "Siolim Surf Hostel",
+          "hotel_id": "/g/11siolimsurf",
+          "rating": 4.3,
+          "review_count": 120,
+          "stars": 0,
+          "price": 12,
+          "currency": "USD",
+          "address": "Anjuna, Goa",
+          "lat": 15.58,
+          "lon": 73.74,
+          "property_type": "hostel",
+          "price_basis": "lead_in",
+          "booking_url": "https://www.google.com/travel/hotels/Goa%2C%20India?q=Goa%2C+India+hotels&dates=2026-12-12,2026-12-15"
+        }
+      ]
+    }
+  }
+}
