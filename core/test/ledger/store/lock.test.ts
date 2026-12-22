@@ -838,18 +838,19 @@ describe("round 3: the fence, claims and leftovers", () => {
     const y2 = rule((op, target) => op === "unlink" && target.endsWith(".lock"));
     const x1 = rule((op, target) => op === "unlink" && target.endsWith(".lock"));
     const xIn = rule(() => false);
-    const y = withLockFile(real("Y", [y1, y2]), file, holder());
+    // Handlers at creation: a writer can answer "busy" before the test waits for it (seen on Linux).
+    const y = withLockFile(real("Y", [y1, y2]), file, holder()).catch(() => undefined);
     await within(y1);
-    const x = withLockFile(real("X", [x1]), file, holder(xIn));
+    const x = withLockFile(real("X", [x1]), file, holder(xIn)).catch(() => undefined);
     await within(x1);
     y1.open();
     await within(y2);
     x1.open();
     await within(xIn);
     y2.open();
-    await y.catch(() => undefined);
+    await y;
     xIn.open();
-    await x.catch(() => undefined);
+    await x;
     expect(most).toBe(1);
     expect(await nodeFs.readdir(dir)).toEqual([]);
   });

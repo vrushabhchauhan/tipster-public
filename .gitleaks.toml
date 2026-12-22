@@ -51,3 +51,13 @@ regexes = [
   # High-entropy test tokens for findSuspectTokens (core/test/scrub-fixture-review.test.ts).
   '''Zx81Qw72Er63Ty54(?:Ui45Op36As27Df18Gh09)?''',
 ]
+
+# TIP-511: made-up values in the tests. No regexTarget, so these test the secret alone, and each
+# is anchored: only the whole value is allowed, never a line or a key that contains it.
+[[allowlists]]
+description = "Made-up lock tokens, usage keys and a saved-test-file reference"
+regexes = [
+  '''^0123456789abcdef(?:0123456789abcdef)?$''',
+  '''^fedcba9876543210fedcba9876543210$''',
+  '''^J5_FIXTURES\.serpapi$''',
+]
